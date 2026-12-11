@@ -30,7 +30,8 @@
       <nav class="nav" aria-label="Secciones">
         <a href="#ruta">Ruta</a>
         <a href="#como">Cómo funciona</a>
-        <a href="https://jmsocuellamos.github.io/ML4legos/" target="_blank" rel="noopener">Librería ML4legos</a>
+        <a href="#profesorado">Profesorado</a>
+        <a href="#titulo-libreria">ML4legos</a>
       </nav>
       <button class="boton-icono" id="tema" type="button" aria-label="Cambiar entre tema claro y oscuro">
         <svg class="ico solo-claro"><use href="#i-moon"/></svg>
@@ -47,7 +48,27 @@
           <p class="antetitulo"><svg class="ico"><use href="#i-sparkles"/></svg> Curso 2026-2027 · IA4LEGOS</p>
           <h1>Machine Learning con Python y <span class="resalte">ML4legos</span></h1>
           <p class="entradilla">Aprende aprendizaje automático paso a paso con cuadernos de Google Colab: del análisis exploratorio a los modelos supervisados, sus laboratorios y un proyecto final con datos reales.</p>
-          <div class="siguiente" id="siguiente"></div>
+          <p class="entradilla-2">Trabajaremos con <strong>ML4legos</strong>, una librería de Python creada para este curso que permite construir modelos de machine learning <strong>por piezas</strong> sobre scikit-learn, con funciones como <code>compare_models</code> inspiradas en PyCaret.</p>
+
+          <div class="libreria" aria-labelledby="titulo-libreria">
+            <div class="libreria-cabecera">
+              <span class="libreria-icono"><svg class="ico"><use href="#i-package"/></svg></span>
+              <div>
+                <span class="siguiente-etiqueta">La librería del curso</span>
+                <h2 id="titulo-libreria" class="libreria-titulo">ML4legos</h2>
+              </div>
+            </div>
+            <p class="libreria-texto">Instálala en la primera celda de cada cuaderno de Colab:</p>
+            <div class="instalar">
+              <code id="orden-instalar">!pip install ML4legos</code>
+              <button class="boton-copiar" type="button" id="copiar-instalar" aria-label="Copiar la orden de instalación"><svg class="ico"><use href="#i-copy"/></svg><span>Copiar</span></button>
+            </div>
+            <div class="libreria-enlaces">
+              <a class="boton primario" href="https://jmsocuellamos.github.io/ML4legos/" target="_blank" rel="noopener"><svg class="ico"><use href="#i-book-marked"/></svg> Documentación</a>
+              <a class="boton secundario" href="https://pypi.org/project/ML4legos/" target="_blank" rel="noopener"><svg class="ico"><use href="#i-download"/></svg> PyPI</a>
+              <a class="boton secundario" href="https://github.com/jmsocuellamos/ML4legos" target="_blank" rel="noopener"><svg class="ico"><use href="#i-code-xml"/></svg> Código</a>
+            </div>
+          </div>
         </div>
 
         <aside class="panel-progreso" aria-labelledby="titulo-progreso">
@@ -65,6 +86,7 @@
             <li><svg class="ico azul"><use href="#i-book-open"/></svg><span><strong id="n-quedan">0</strong> por completar</span></li>
             <li><svg class="ico ambar"><use href="#i-flag"/></svg><span><strong id="n-hitos">0</strong> puntos de control superados</span></li>
           </ul>
+          <div class="siguiente" id="siguiente"></div>
           <p class="nota-local"><svg class="ico"><use href="#i-info"/></svg> Tu progreso se guarda solo en este navegador.</p>
         </aside>
       </div>
@@ -92,16 +114,6 @@
         <li><span class="paso-icono"><svg class="ico"><use href="#i-flag"/></svg></span><h3>4. Supera los puntos de control</h3><p>Al terminar los bloques, completa al menos un laboratorio para confirmar que estás listo para seguir avanzando.</p></li>
       </ol>
 
-      <div class="leyenda">
-        <h3>Qué significa cada elemento</h3>
-        <ul>
-          <li><span class="muestra muestra-bloque"><svg class="ico"><use href="#i-book-open"/></svg></span><span><strong>Bloque</strong>: un tema del curso con sus cuadernos obligatorios.</span></li>
-          <li><span class="muestra muestra-control"><svg class="ico"><use href="#i-flask-conical"/></svg></span><span><strong>Punto de control</strong>: laboratorio o proyecto para aplicar lo aprendido.</span></li>
-          <li><span class="muestra muestra-apoyo"><svg class="ico"><use href="#i-package"/></svg></span><span><strong>Material de apoyo</strong>: recursos opcionales que no cuentan para el progreso.</span></li>
-          <li><span class="chip chip-ml4legos"><svg class="ico"><use href="#i-sparkles"/></svg> ML4legos</span><span>El cuaderno usa la librería <a href="https://jmsocuellamos.github.io/ML4legos/" target="_blank" rel="noopener">ML4legos</a>.</span></li>
-        </ul>
-      </div>
-
       <div class="copia" id="copia">
         <h3>Tu progreso en otro ordenador</h3>
         <p>Tu progreso se guarda en este navegador. Descarga una copia para llevarla a otro ordenador o navegador y cárgala allí.</p>
@@ -112,6 +124,22 @@
           <button class="boton peligro" id="reiniciar" type="button"><svg class="ico"><use href="#i-rotate-ccw"/></svg> Reiniciar progreso</button>
         </div>
         <p class="mensaje" id="mensaje-copia" role="status" aria-live="polite"></p>
+      </div>
+    </section>
+    <section class="contenedor" id="profesorado" aria-labelledby="titulo-profesorado">
+      <h2 id="titulo-profesorado" class="titulo-seccion"><svg class="ico"><use href="#i-users"/></svg> Profesorado</h2>
+      <div class="profesores">
+        <article class="profesor">
+          <span class="avatar" aria-hidden="true">JM</span>
+          <div>
+            <h3>Javier Morales</h3>
+            <p class="profesor-cargo">Universidad Miguel Hernández de Elche · IA4LEGOS</p>
+            <ul class="profesor-contacto">
+              <li><svg class="ico"><use href="#i-mail"/></svg><a href="mailto:j.morales@umh.es">j.morales@umh.es</a></li>
+              <li><span class="orcid" aria-hidden="true">iD</span><a href="https://orcid.org/0000-0000-0000-0000" target="_blank" rel="noopener">ORCID 0000-0000-0000-0000</a></li>
+            </ul>
+          </div>
+        </article>
       </div>
     </section>
   </main>

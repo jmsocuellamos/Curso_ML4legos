@@ -6,6 +6,7 @@ window.CURSO = {
  "secciones": [
   {
    "id": "b1",
+   "corto": "Fundamentos",
    "tipo": "bloque",
    "numero": 1,
    "icono": "sigma",
@@ -23,6 +24,7 @@ window.CURSO = {
      "colab": "https://colab.research.google.com/github/jmsocuellamos/Curso_ML4legos/blob/main/Bloque%2001.%20Fundamentos%20matema%CC%81ticas%20y%20AA/A-01.%20Fundamentos%20de%20matema%CC%81ticas%20para%20machine%20learnig",
      "github": "https://github.com/jmsocuellamos/Curso_ML4legos/blob/main/Bloque%2001.%20Fundamentos%20matema%CC%81ticas%20y%20AA/A-01.%20Fundamentos%20de%20matema%CC%81ticas%20para%20machine%20learnig",
      "ml4legos": false,
+     "dificultad": null,
      "sin_extension": true
     },
     {
@@ -34,6 +36,7 @@ window.CURSO = {
      "colab": "https://colab.research.google.com/github/jmsocuellamos/Curso_ML4legos/blob/main/Bloque%2001.%20Fundamentos%20matema%CC%81ticas%20y%20AA/A-02.%20Introduccio%CC%81n_al_aprendizaje_automa%CC%81tico.ipynb",
      "github": "https://github.com/jmsocuellamos/Curso_ML4legos/blob/main/Bloque%2001.%20Fundamentos%20matema%CC%81ticas%20y%20AA/A-02.%20Introduccio%CC%81n_al_aprendizaje_automa%CC%81tico.ipynb",
      "ml4legos": false,
+     "dificultad": null,
      "sin_extension": false
     }
    ],
@@ -41,6 +44,7 @@ window.CURSO = {
   },
   {
    "id": "b2",
+   "corto": "scikit-learn",
    "tipo": "bloque",
    "numero": 2,
    "icono": "blocks",
@@ -58,6 +62,7 @@ window.CURSO = {
      "colab": "https://colab.research.google.com/github/jmsocuellamos/Curso_ML4legos/blob/main/Bloque%2002.%20Introduccio%CC%81n%20a%20scikit-learn/B-01.%20Introduccio%CC%81n%20a%20%20scikit-learn.ipynb",
      "github": "https://github.com/jmsocuellamos/Curso_ML4legos/blob/main/Bloque%2002.%20Introduccio%CC%81n%20a%20scikit-learn/B-01.%20Introduccio%CC%81n%20a%20%20scikit-learn.ipynb",
      "ml4legos": false,
+     "dificultad": null,
      "sin_extension": false
     },
     {
@@ -69,6 +74,7 @@ window.CURSO = {
      "colab": "https://colab.research.google.com/github/jmsocuellamos/Curso_ML4legos/blob/main/Bloque%2002.%20Introduccio%CC%81n%20a%20scikit-learn/B-02.%20Scikit-learn%20para%20modelos%20de%20clasificacio%CC%81n.ipynb",
      "github": "https://github.com/jmsocuellamos/Curso_ML4legos/blob/main/Bloque%2002.%20Introduccio%CC%81n%20a%20scikit-learn/B-02.%20Scikit-learn%20para%20modelos%20de%20clasificacio%CC%81n.ipynb",
      "ml4legos": false,
+     "dificultad": null,
      "sin_extension": false
     },
     {
@@ -80,6 +86,7 @@ window.CURSO = {
      "colab": "https://colab.research.google.com/github/jmsocuellamos/Curso_ML4legos/blob/main/Bloque%2002.%20Introduccio%CC%81n%20a%20scikit-learn/B-03.%20Estudios%20de%20caso.ipynb",
      "github": "https://github.com/jmsocuellamos/Curso_ML4legos/blob/main/Bloque%2002.%20Introduccio%CC%81n%20a%20scikit-learn/B-03.%20Estudios%20de%20caso.ipynb",
      "ml4legos": false,
+     "dificultad": null,
      "sin_extension": false
     }
    ],
@@ -87,6 +94,7 @@ window.CURSO = {
   },
   {
    "id": "b3",
+   "corto": "No supervisado",
    "tipo": "bloque",
    "numero": 3,
    "icono": "chart-scatter",
@@ -104,6 +112,7 @@ window.CURSO = {
      "colab": "https://colab.research.google.com/github/jmsocuellamos/Curso_ML4legos/blob/main/Bloque%2003.%20Aprendizaje%20no%20supervisado/C-01.%20Componentes_principales_lineales.ipynb",
      "github": "https://github.com/jmsocuellamos/Curso_ML4legos/blob/main/Bloque%2003.%20Aprendizaje%20no%20supervisado/C-01.%20Componentes_principales_lineales.ipynb",
      "ml4legos": false,
+     "dificultad": null,
      "sin_extension": false
     },
     {
@@ -115,6 +124,7 @@ window.CURSO = {
      "colab": "https://colab.research.google.com/github/jmsocuellamos/Curso_ML4legos/blob/main/Bloque%2003.%20Aprendizaje%20no%20supervisado/C-02.%20Estudios%20de%20caso%20PCA%20lineales.ipynb",
      "github": "https://github.com/jmsocuellamos/Curso_ML4legos/blob/main/Bloque%2003.%20Aprendizaje%20no%20supervisado/C-02.%20Estudios%20de%20caso%20PCA%20lineales.ipynb",
      "ml4legos": false,
+     "dificultad": null,
      "sin_extension": false
     },
     {
@@ -126,6 +136,7 @@ window.CURSO = {
      "colab": "https://colab.research.google.com/github/jmsocuellamos/Curso_ML4legos/blob/main/Bloque%2003.%20Aprendizaje%20no%20supervisado/C-03.%20Otros%20me%CC%81todos%20de%20CP.ipynb",
      "github": "https://github.com/jmsocuellamos/Curso_ML4legos/blob/main/Bloque%2003.%20Aprendizaje%20no%20supervisado/C-03.%20Otros%20me%CC%81todos%20de%20CP.ipynb",
      "ml4legos": false,
+     "dificultad": null,
      "sin_extension": false
     },
     {
@@ -137,6 +148,7 @@ window.CURSO = {
      "colab": "https://colab.research.google.com/github/jmsocuellamos/Curso_ML4legos/blob/main/Bloque%2003.%20Aprendizaje%20no%20supervisado/C-04-Me%CC%81todos%20de%20escalado%20multidimensional%20%28MDS%29.ipynb",
      "github": "https://github.com/jmsocuellamos/Curso_ML4legos/blob/main/Bloque%2003.%20Aprendizaje%20no%20supervisado/C-04-Me%CC%81todos%20de%20escalado%20multidimensional%20%28MDS%29.ipynb",
      "ml4legos": false,
+     "dificultad": null,
      "sin_extension": false
     },
     {
@@ -148,6 +160,7 @@ window.CURSO = {
      "colab": "https://colab.research.google.com/github/jmsocuellamos/Curso_ML4legos/blob/main/Bloque%2003.%20Aprendizaje%20no%20supervisado/C-05.%20Me%CC%81todos%20avanzados%20de%20escalado%20multidimensional.ipynb",
      "github": "https://github.com/jmsocuellamos/Curso_ML4legos/blob/main/Bloque%2003.%20Aprendizaje%20no%20supervisado/C-05.%20Me%CC%81todos%20avanzados%20de%20escalado%20multidimensional.ipynb",
      "ml4legos": false,
+     "dificultad": null,
      "sin_extension": false
     },
     {
@@ -159,6 +172,7 @@ window.CURSO = {
      "colab": "https://colab.research.google.com/github/jmsocuellamos/Curso_ML4legos/blob/main/Bloque%2003.%20Aprendizaje%20no%20supervisado/C-06.%20Cluster%20Algoritmo%20de%20K%20medias%20y%20variantes.ipynb",
      "github": "https://github.com/jmsocuellamos/Curso_ML4legos/blob/main/Bloque%2003.%20Aprendizaje%20no%20supervisado/C-06.%20Cluster%20Algoritmo%20de%20K%20medias%20y%20variantes.ipynb",
      "ml4legos": false,
+     "dificultad": null,
      "sin_extension": false
     },
     {
@@ -170,6 +184,7 @@ window.CURSO = {
      "colab": "https://colab.research.google.com/github/jmsocuellamos/Curso_ML4legos/blob/main/Bloque%2003.%20Aprendizaje%20no%20supervisado/C-07.%20Cluster%20jera%CC%81rquico.ipynb",
      "github": "https://github.com/jmsocuellamos/Curso_ML4legos/blob/main/Bloque%2003.%20Aprendizaje%20no%20supervisado/C-07.%20Cluster%20jera%CC%81rquico.ipynb",
      "ml4legos": false,
+     "dificultad": null,
      "sin_extension": false
     },
     {
@@ -181,6 +196,7 @@ window.CURSO = {
      "colab": "https://colab.research.google.com/github/jmsocuellamos/Curso_ML4legos/blob/main/Bloque%2003.%20Aprendizaje%20no%20supervisado/C-08.%20Otros%20modelos%20de%20cluster.ipynb",
      "github": "https://github.com/jmsocuellamos/Curso_ML4legos/blob/main/Bloque%2003.%20Aprendizaje%20no%20supervisado/C-08.%20Otros%20modelos%20de%20cluster.ipynb",
      "ml4legos": false,
+     "dificultad": null,
      "sin_extension": false
     }
    ],
@@ -188,6 +204,7 @@ window.CURSO = {
   },
   {
    "id": "lab-ns",
+   "corto": "No supervisado",
    "tipo": "laboratorio",
    "requiere": 1,
    "icono": "flask-conical",
@@ -205,6 +222,7 @@ window.CURSO = {
      "colab": "https://colab.research.google.com/github/jmsocuellamos/Curso_ML4legos/blob/main/Laboratorios%20de%20casos%20pra%CC%81cticos/Aprendizaje%20no%20supervisado/LAB01_Amazon_Beauty.ipynb",
      "github": "https://github.com/jmsocuellamos/Curso_ML4legos/blob/main/Laboratorios%20de%20casos%20pra%CC%81cticos/Aprendizaje%20no%20supervisado/LAB01_Amazon_Beauty.ipynb",
      "ml4legos": false,
+     "dificultad": null,
      "sin_extension": false
     },
     {
@@ -216,6 +234,7 @@ window.CURSO = {
      "colab": "https://colab.research.google.com/github/jmsocuellamos/Curso_ML4legos/blob/main/Laboratorios%20de%20casos%20pra%CC%81cticos/Aprendizaje%20no%20supervisado/LAB02_Patrones_Ventas.ipynb",
      "github": "https://github.com/jmsocuellamos/Curso_ML4legos/blob/main/Laboratorios%20de%20casos%20pra%CC%81cticos/Aprendizaje%20no%20supervisado/LAB02_Patrones_Ventas.ipynb",
      "ml4legos": false,
+     "dificultad": null,
      "sin_extension": false
     },
     {
@@ -227,6 +246,7 @@ window.CURSO = {
      "colab": "https://colab.research.google.com/github/jmsocuellamos/Curso_ML4legos/blob/main/Laboratorios%20de%20casos%20pra%CC%81cticos/Aprendizaje%20no%20supervisado/LAB03._Segmentacion_Turistas.ipynb",
      "github": "https://github.com/jmsocuellamos/Curso_ML4legos/blob/main/Laboratorios%20de%20casos%20pra%CC%81cticos/Aprendizaje%20no%20supervisado/LAB03._Segmentacion_Turistas.ipynb",
      "ml4legos": false,
+     "dificultad": null,
      "sin_extension": false
     },
     {
@@ -238,6 +258,7 @@ window.CURSO = {
      "colab": "https://colab.research.google.com/github/jmsocuellamos/Curso_ML4legos/blob/main/Laboratorios%20de%20casos%20pra%CC%81cticos/Aprendizaje%20no%20supervisado/LAB04_Severidad_Cancer_Pulmon.ipynb",
      "github": "https://github.com/jmsocuellamos/Curso_ML4legos/blob/main/Laboratorios%20de%20casos%20pra%CC%81cticos/Aprendizaje%20no%20supervisado/LAB04_Severidad_Cancer_Pulmon.ipynb",
      "ml4legos": false,
+     "dificultad": null,
      "sin_extension": false
     },
     {
@@ -249,6 +270,7 @@ window.CURSO = {
      "colab": "https://colab.research.google.com/github/jmsocuellamos/Curso_ML4legos/blob/main/Laboratorios%20de%20casos%20pra%CC%81cticos/Aprendizaje%20no%20supervisado/LAB05_Variedades_Datil.ipynb",
      "github": "https://github.com/jmsocuellamos/Curso_ML4legos/blob/main/Laboratorios%20de%20casos%20pra%CC%81cticos/Aprendizaje%20no%20supervisado/LAB05_Variedades_Datil.ipynb",
      "ml4legos": false,
+     "dificultad": null,
      "sin_extension": false
     }
    ],
@@ -256,6 +278,7 @@ window.CURSO = {
   },
   {
    "id": "b4",
+   "corto": "Supervisado inicial",
    "tipo": "bloque",
    "numero": 4,
    "icono": "target",
@@ -273,6 +296,7 @@ window.CURSO = {
      "colab": "https://colab.research.google.com/github/jmsocuellamos/Curso_ML4legos/blob/main/Bloque%2004.%20Aprendizaje%20supervisado%20inicial/D-01.%20Modelo%20de%20regresio%CC%81n%20logi%CC%81stica%20binaria.ipynb",
      "github": "https://github.com/jmsocuellamos/Curso_ML4legos/blob/main/Bloque%2004.%20Aprendizaje%20supervisado%20inicial/D-01.%20Modelo%20de%20regresio%CC%81n%20logi%CC%81stica%20binaria.ipynb",
      "ml4legos": false,
+     "dificultad": null,
      "sin_extension": false
     },
     {
@@ -284,6 +308,7 @@ window.CURSO = {
      "colab": "https://colab.research.google.com/github/jmsocuellamos/Curso_ML4legos/blob/main/Bloque%2004.%20Aprendizaje%20supervisado%20inicial/D-02.%20Modelo%20de%20regresio%CC%81n%20logi%CC%81stica%20multinomial.ipynb",
      "github": "https://github.com/jmsocuellamos/Curso_ML4legos/blob/main/Bloque%2004.%20Aprendizaje%20supervisado%20inicial/D-02.%20Modelo%20de%20regresio%CC%81n%20logi%CC%81stica%20multinomial.ipynb",
      "ml4legos": false,
+     "dificultad": null,
      "sin_extension": false
     },
     {
@@ -295,6 +320,7 @@ window.CURSO = {
      "colab": "https://colab.research.google.com/github/jmsocuellamos/Curso_ML4legos/blob/main/Bloque%2004.%20Aprendizaje%20supervisado%20inicial/D-03.%20Ana%CC%81lisis%20discriminante%20lineal%20%28LDA%29.ipynb",
      "github": "https://github.com/jmsocuellamos/Curso_ML4legos/blob/main/Bloque%2004.%20Aprendizaje%20supervisado%20inicial/D-03.%20Ana%CC%81lisis%20discriminante%20lineal%20%28LDA%29.ipynb",
      "ml4legos": false,
+     "dificultad": null,
      "sin_extension": false
     },
     {
@@ -306,6 +332,7 @@ window.CURSO = {
      "colab": "https://colab.research.google.com/github/jmsocuellamos/Curso_ML4legos/blob/main/Bloque%2004.%20Aprendizaje%20supervisado%20inicial/D-04.%20Ana%CC%81lisis%20discriminante%20no%20lineal%20%28QDA%20y%20RDA%29.ipynb",
      "github": "https://github.com/jmsocuellamos/Curso_ML4legos/blob/main/Bloque%2004.%20Aprendizaje%20supervisado%20inicial/D-04.%20Ana%CC%81lisis%20discriminante%20no%20lineal%20%28QDA%20y%20RDA%29.ipynb",
      "ml4legos": false,
+     "dificultad": null,
      "sin_extension": false
     },
     {
@@ -317,6 +344,7 @@ window.CURSO = {
      "colab": "https://colab.research.google.com/github/jmsocuellamos/Curso_ML4legos/blob/main/Bloque%2004.%20Aprendizaje%20supervisado%20inicial/D-05.%20Algoritmo%20de%20los%20k%20vecinos%20ma%CC%81s%20cercanos%20k-NN.ipynb",
      "github": "https://github.com/jmsocuellamos/Curso_ML4legos/blob/main/Bloque%2004.%20Aprendizaje%20supervisado%20inicial/D-05.%20Algoritmo%20de%20los%20k%20vecinos%20ma%CC%81s%20cercanos%20k-NN.ipynb",
      "ml4legos": false,
+     "dificultad": null,
      "sin_extension": false
     },
     {
@@ -328,6 +356,7 @@ window.CURSO = {
      "colab": "https://colab.research.google.com/github/jmsocuellamos/Curso_ML4legos/blob/main/Bloque%2004.%20Aprendizaje%20supervisado%20inicial/D-06.%20Algoritmo%20nai%CC%88ve%20Bayes.ipynb",
      "github": "https://github.com/jmsocuellamos/Curso_ML4legos/blob/main/Bloque%2004.%20Aprendizaje%20supervisado%20inicial/D-06.%20Algoritmo%20nai%CC%88ve%20Bayes.ipynb",
      "ml4legos": false,
+     "dificultad": null,
      "sin_extension": false
     },
     {
@@ -339,6 +368,7 @@ window.CURSO = {
      "colab": "https://colab.research.google.com/github/jmsocuellamos/Curso_ML4legos/blob/main/Bloque%2004.%20Aprendizaje%20supervisado%20inicial/D-07.%20Ma%CC%81quinas%20de%20vector%20soporte%20lineales.ipynb",
      "github": "https://github.com/jmsocuellamos/Curso_ML4legos/blob/main/Bloque%2004.%20Aprendizaje%20supervisado%20inicial/D-07.%20Ma%CC%81quinas%20de%20vector%20soporte%20lineales.ipynb",
      "ml4legos": false,
+     "dificultad": null,
      "sin_extension": false
     },
     {
@@ -350,6 +380,7 @@ window.CURSO = {
      "colab": "https://colab.research.google.com/github/jmsocuellamos/Curso_ML4legos/blob/main/Bloque%2004.%20Aprendizaje%20supervisado%20inicial/D-08.%20Ma%CC%81quinas%20de%20vector%20soporte%20no%20lineales.ipynb",
      "github": "https://github.com/jmsocuellamos/Curso_ML4legos/blob/main/Bloque%2004.%20Aprendizaje%20supervisado%20inicial/D-08.%20Ma%CC%81quinas%20de%20vector%20soporte%20no%20lineales.ipynb",
      "ml4legos": false,
+     "dificultad": null,
      "sin_extension": false
     },
     {
@@ -361,6 +392,7 @@ window.CURSO = {
      "colab": "https://colab.research.google.com/github/jmsocuellamos/Curso_ML4legos/blob/main/Bloque%2004.%20Aprendizaje%20supervisado%20inicial/D-09.%20A%CC%81rboles%20de%20decisio%CC%81n.ipynb",
      "github": "https://github.com/jmsocuellamos/Curso_ML4legos/blob/main/Bloque%2004.%20Aprendizaje%20supervisado%20inicial/D-09.%20A%CC%81rboles%20de%20decisio%CC%81n.ipynb",
      "ml4legos": false,
+     "dificultad": null,
      "sin_extension": false
     },
     {
@@ -372,6 +404,7 @@ window.CURSO = {
      "colab": "https://colab.research.google.com/github/jmsocuellamos/Curso_ML4legos/blob/main/Bloque%2004.%20Aprendizaje%20supervisado%20inicial/D-10.%20Ponderacio%CC%81n%20de%20modelos%20-%20Bagging%20inicial.ipynb",
      "github": "https://github.com/jmsocuellamos/Curso_ML4legos/blob/main/Bloque%2004.%20Aprendizaje%20supervisado%20inicial/D-10.%20Ponderacio%CC%81n%20de%20modelos%20-%20Bagging%20inicial.ipynb",
      "ml4legos": false,
+     "dificultad": null,
      "sin_extension": false
     }
    ],
@@ -379,6 +412,7 @@ window.CURSO = {
   },
   {
    "id": "b5",
+   "corto": "Supervisado avanzado",
    "tipo": "bloque",
    "numero": 5,
    "icono": "trees",
@@ -396,6 +430,7 @@ window.CURSO = {
      "colab": "https://colab.research.google.com/github/jmsocuellamos/Curso_ML4legos/blob/main/Bloque%2005.%20Aprendizaje%20supervisado%20avanzado/E-01.%20Bosques%20aleatorios.ipynb",
      "github": "https://github.com/jmsocuellamos/Curso_ML4legos/blob/main/Bloque%2005.%20Aprendizaje%20supervisado%20avanzado/E-01.%20Bosques%20aleatorios.ipynb",
      "ml4legos": false,
+     "dificultad": null,
      "sin_extension": false
     },
     {
@@ -407,6 +442,7 @@ window.CURSO = {
      "colab": "https://colab.research.google.com/github/jmsocuellamos/Curso_ML4legos/blob/main/Bloque%2005.%20Aprendizaje%20supervisado%20avanzado/E-02.%20Algoritmos%20de%20boosting.ipynb",
      "github": "https://github.com/jmsocuellamos/Curso_ML4legos/blob/main/Bloque%2005.%20Aprendizaje%20supervisado%20avanzado/E-02.%20Algoritmos%20de%20boosting.ipynb",
      "ml4legos": false,
+     "dificultad": null,
      "sin_extension": false
     },
     {
@@ -418,6 +454,7 @@ window.CURSO = {
      "colab": "https://colab.research.google.com/github/jmsocuellamos/Curso_ML4legos/blob/main/Bloque%2005.%20Aprendizaje%20supervisado%20avanzado/E-03.%20Deteccio%CC%81n%20de%20anomali%CC%81as%20con%20Isolation%20Forest.ipynb",
      "github": "https://github.com/jmsocuellamos/Curso_ML4legos/blob/main/Bloque%2005.%20Aprendizaje%20supervisado%20avanzado/E-03.%20Deteccio%CC%81n%20de%20anomali%CC%81as%20con%20Isolation%20Forest.ipynb",
      "ml4legos": false,
+     "dificultad": null,
      "sin_extension": false
     }
    ],
@@ -425,6 +462,7 @@ window.CURSO = {
   },
   {
    "id": "lab-s",
+   "corto": "Supervisado",
    "tipo": "laboratorio",
    "requiere": 1,
    "icono": "flask-conical",
@@ -442,6 +480,7 @@ window.CURSO = {
      "colab": "https://colab.research.google.com/github/jmsocuellamos/Curso_ML4legos/blob/main/Laboratorios%20de%20casos%20pra%CC%81cticos/Aprendizaje%20supervisado/AS_01.%20Cancer%20Pulmon.ipynb",
      "github": "https://github.com/jmsocuellamos/Curso_ML4legos/blob/main/Laboratorios%20de%20casos%20pra%CC%81cticos/Aprendizaje%20supervisado/AS_01.%20Cancer%20Pulmon.ipynb",
      "ml4legos": false,
+     "dificultad": null,
      "sin_extension": false
     },
     {
@@ -453,6 +492,7 @@ window.CURSO = {
      "colab": "https://colab.research.google.com/github/jmsocuellamos/Curso_ML4legos/blob/main/Laboratorios%20de%20casos%20pra%CC%81cticos/Aprendizaje%20supervisado/AS_02.%20Cardiotocografia.ipynb",
      "github": "https://github.com/jmsocuellamos/Curso_ML4legos/blob/main/Laboratorios%20de%20casos%20pra%CC%81cticos/Aprendizaje%20supervisado/AS_02.%20Cardiotocografia.ipynb",
      "ml4legos": false,
+     "dificultad": null,
      "sin_extension": false
     },
     {
@@ -464,6 +504,7 @@ window.CURSO = {
      "colab": "https://colab.research.google.com/github/jmsocuellamos/Curso_ML4legos/blob/main/Laboratorios%20de%20casos%20pra%CC%81cticos/Aprendizaje%20supervisado/AS_03.%20COVID19%20Mexico.ipynb",
      "github": "https://github.com/jmsocuellamos/Curso_ML4legos/blob/main/Laboratorios%20de%20casos%20pra%CC%81cticos/Aprendizaje%20supervisado/AS_03.%20COVID19%20Mexico.ipynb",
      "ml4legos": false,
+     "dificultad": null,
      "sin_extension": false
     },
     {
@@ -475,6 +516,7 @@ window.CURSO = {
      "colab": "https://colab.research.google.com/github/jmsocuellamos/Curso_ML4legos/blob/main/Laboratorios%20de%20casos%20pra%CC%81cticos/Aprendizaje%20supervisado/AS_04.%20Diabetes.ipynb",
      "github": "https://github.com/jmsocuellamos/Curso_ML4legos/blob/main/Laboratorios%20de%20casos%20pra%CC%81cticos/Aprendizaje%20supervisado/AS_04.%20Diabetes.ipynb",
      "ml4legos": false,
+     "dificultad": null,
      "sin_extension": false
     },
     {
@@ -486,6 +528,7 @@ window.CURSO = {
      "colab": "https://colab.research.google.com/github/jmsocuellamos/Curso_ML4legos/blob/main/Laboratorios%20de%20casos%20pra%CC%81cticos/Aprendizaje%20supervisado/AS_05.%20ERC_CKD.ipynb",
      "github": "https://github.com/jmsocuellamos/Curso_ML4legos/blob/main/Laboratorios%20de%20casos%20pra%CC%81cticos/Aprendizaje%20supervisado/AS_05.%20ERC_CKD.ipynb",
      "ml4legos": false,
+     "dificultad": null,
      "sin_extension": false
     },
     {
@@ -497,6 +540,7 @@ window.CURSO = {
      "colab": "https://colab.research.google.com/github/jmsocuellamos/Curso_ML4legos/blob/main/Laboratorios%20de%20casos%20pra%CC%81cticos/Aprendizaje%20supervisado/AS_06.%20Expresion%20Genica.ipynb",
      "github": "https://github.com/jmsocuellamos/Curso_ML4legos/blob/main/Laboratorios%20de%20casos%20pra%CC%81cticos/Aprendizaje%20supervisado/AS_06.%20Expresion%20Genica.ipynb",
      "ml4legos": false,
+     "dificultad": null,
      "sin_extension": false
     },
     {
@@ -508,6 +552,7 @@ window.CURSO = {
      "colab": "https://colab.research.google.com/github/jmsocuellamos/Curso_ML4legos/blob/main/Laboratorios%20de%20casos%20pra%CC%81cticos/Aprendizaje%20supervisado/AS_07.%20Fraude%20Sanitario.ipynb",
      "github": "https://github.com/jmsocuellamos/Curso_ML4legos/blob/main/Laboratorios%20de%20casos%20pra%CC%81cticos/Aprendizaje%20supervisado/AS_07.%20Fraude%20Sanitario.ipynb",
      "ml4legos": false,
+     "dificultad": null,
      "sin_extension": false
     },
     {
@@ -519,6 +564,7 @@ window.CURSO = {
      "colab": "https://colab.research.google.com/github/jmsocuellamos/Curso_ML4legos/blob/main/Laboratorios%20de%20casos%20pra%CC%81cticos/Aprendizaje%20supervisado/AS_08.%20Mamografia.ipynb",
      "github": "https://github.com/jmsocuellamos/Curso_ML4legos/blob/main/Laboratorios%20de%20casos%20pra%CC%81cticos/Aprendizaje%20supervisado/AS_08.%20Mamografia.ipynb",
      "ml4legos": false,
+     "dificultad": null,
      "sin_extension": false
     },
     {
@@ -530,6 +576,7 @@ window.CURSO = {
      "colab": "https://colab.research.google.com/github/jmsocuellamos/Curso_ML4legos/blob/main/Laboratorios%20de%20casos%20pra%CC%81cticos/Aprendizaje%20supervisado/AS_09.%20Salud%20Materna.ipynb",
      "github": "https://github.com/jmsocuellamos/Curso_ML4legos/blob/main/Laboratorios%20de%20casos%20pra%CC%81cticos/Aprendizaje%20supervisado/AS_09.%20Salud%20Materna.ipynb",
      "ml4legos": false,
+     "dificultad": null,
      "sin_extension": false
     },
     {
@@ -541,6 +588,7 @@ window.CURSO = {
      "colab": "https://colab.research.google.com/github/jmsocuellamos/Curso_ML4legos/blob/main/Laboratorios%20de%20casos%20pra%CC%81cticos/Aprendizaje%20supervisado/AS_10.%20Satisfaccion%20Aerolinea.ipynb",
      "github": "https://github.com/jmsocuellamos/Curso_ML4legos/blob/main/Laboratorios%20de%20casos%20pra%CC%81cticos/Aprendizaje%20supervisado/AS_10.%20Satisfaccion%20Aerolinea.ipynb",
      "ml4legos": false,
+     "dificultad": null,
      "sin_extension": false
     },
     {
@@ -552,6 +600,7 @@ window.CURSO = {
      "colab": "https://colab.research.google.com/github/jmsocuellamos/Curso_ML4legos/blob/main/Laboratorios%20de%20casos%20pra%CC%81cticos/Aprendizaje%20supervisado/AS_11.%20Tiroides.ipynb",
      "github": "https://github.com/jmsocuellamos/Curso_ML4legos/blob/main/Laboratorios%20de%20casos%20pra%CC%81cticos/Aprendizaje%20supervisado/AS_11.%20Tiroides.ipynb",
      "ml4legos": false,
+     "dificultad": null,
      "sin_extension": false
     },
     {
@@ -563,6 +612,7 @@ window.CURSO = {
      "colab": "https://colab.research.google.com/github/jmsocuellamos/Curso_ML4legos/blob/main/Laboratorios%20de%20casos%20pra%CC%81cticos/Aprendizaje%20supervisado/AS_12.%20Variedades%20Datil.ipynb",
      "github": "https://github.com/jmsocuellamos/Curso_ML4legos/blob/main/Laboratorios%20de%20casos%20pra%CC%81cticos/Aprendizaje%20supervisado/AS_12.%20Variedades%20Datil.ipynb",
      "ml4legos": false,
+     "dificultad": null,
      "sin_extension": false
     }
    ],
@@ -570,6 +620,7 @@ window.CURSO = {
   },
   {
    "id": "b6",
+   "corto": "Ética y despliegue",
    "tipo": "bloque",
    "numero": 6,
    "icono": "rocket",
@@ -587,6 +638,7 @@ window.CURSO = {
      "colab": "https://colab.research.google.com/github/jmsocuellamos/Curso_ML4legos/blob/main/Bloque%2006.%20Complementos/F-01.%20E%CC%81tica%20e%20IA%20responsable.ipynb",
      "github": "https://github.com/jmsocuellamos/Curso_ML4legos/blob/main/Bloque%2006.%20Complementos/F-01.%20E%CC%81tica%20e%20IA%20responsable.ipynb",
      "ml4legos": false,
+     "dificultad": null,
      "sin_extension": false
     },
     {
@@ -598,6 +650,7 @@ window.CURSO = {
      "colab": "https://colab.research.google.com/github/jmsocuellamos/Curso_ML4legos/blob/main/Bloque%2006.%20Complementos/F-02.%20Despliegue%20de%20modelos%20de%20aprendizaje%20automa%CC%81tico.ipynb",
      "github": "https://github.com/jmsocuellamos/Curso_ML4legos/blob/main/Bloque%2006.%20Complementos/F-02.%20Despliegue%20de%20modelos%20de%20aprendizaje%20automa%CC%81tico.ipynb",
      "ml4legos": false,
+     "dificultad": null,
      "sin_extension": false
     },
     {
@@ -609,6 +662,7 @@ window.CURSO = {
      "colab": "https://colab.research.google.com/github/jmsocuellamos/Curso_ML4legos/blob/main/Bloque%2006.%20Complementos/F-03.%20Despliegue%20con%20Streamlit.ipynb",
      "github": "https://github.com/jmsocuellamos/Curso_ML4legos/blob/main/Bloque%2006.%20Complementos/F-03.%20Despliegue%20con%20Streamlit.ipynb",
      "ml4legos": false,
+     "dificultad": null,
      "sin_extension": false
     },
     {
@@ -620,6 +674,7 @@ window.CURSO = {
      "colab": "https://colab.research.google.com/github/jmsocuellamos/Curso_ML4legos/blob/main/Bloque%2006.%20Complementos/F-04.%20Despliegue%20con%20Gradio.ipynb",
      "github": "https://github.com/jmsocuellamos/Curso_ML4legos/blob/main/Bloque%2006.%20Complementos/F-04.%20Despliegue%20con%20Gradio.ipynb",
      "ml4legos": false,
+     "dificultad": null,
      "sin_extension": false
     },
     {
@@ -631,6 +686,7 @@ window.CURSO = {
      "colab": "https://colab.research.google.com/github/jmsocuellamos/Curso_ML4legos/blob/main/Bloque%2006.%20Complementos/F-05.%20Despliegue%20con%20Dash.ipynb",
      "github": "https://github.com/jmsocuellamos/Curso_ML4legos/blob/main/Bloque%2006.%20Complementos/F-05.%20Despliegue%20con%20Dash.ipynb",
      "ml4legos": false,
+     "dificultad": null,
      "sin_extension": false
     }
    ],
@@ -644,6 +700,7 @@ window.CURSO = {
      "colab": "https://colab.research.google.com/github/jmsocuellamos/Curso_ML4legos/blob/main/Bloque%2006.%20Complementos/streamlit_colab_ngrok.ipynb",
      "github": "https://github.com/jmsocuellamos/Curso_ML4legos/blob/main/Bloque%2006.%20Complementos/streamlit_colab_ngrok.ipynb",
      "ml4legos": false,
+     "dificultad": null,
      "sin_extension": false
     },
     {
@@ -655,12 +712,14 @@ window.CURSO = {
      "colab": "https://colab.research.google.com/github/jmsocuellamos/Curso_ML4legos/blob/main/Laboratorios%20de%20casos%20pra%CC%81cticos/Aprendizaje%20no%20supervisado/LAB06.%20Ejemplos%20para%20generar%20aplicaciones.ipynb",
      "github": "https://github.com/jmsocuellamos/Curso_ML4legos/blob/main/Laboratorios%20de%20casos%20pra%CC%81cticos/Aprendizaje%20no%20supervisado/LAB06.%20Ejemplos%20para%20generar%20aplicaciones.ipynb",
      "ml4legos": false,
+     "dificultad": null,
      "sin_extension": false
     }
    ]
   },
   {
    "id": "proy",
+   "corto": "Core Analytics",
    "tipo": "proyecto",
    "requiere": 1,
    "icono": "trophy",
@@ -678,6 +737,7 @@ window.CURSO = {
      "colab": "https://colab.research.google.com/github/jmsocuellamos/Curso_ML4legos/blob/main/Proyectos%20Core%20analytics/core_analytics_encargos.ipynb",
      "github": "https://github.com/jmsocuellamos/Curso_ML4legos/blob/main/Proyectos%20Core%20analytics/core_analytics_encargos.ipynb",
      "ml4legos": false,
+     "dificultad": null,
      "sin_extension": false
     }
    ],

@@ -17,39 +17,45 @@ REPO = "jmsocuellamos/Curso_ML4legos"
 RAMA = "main"
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
+# Dificultad de cada cuaderno, de 1 (muy fácil) a 5 (muy difícil), por su código.
+# Los que no aparezcan se muestran como "dificultad por definir".
+DIFICULTAD = {
+    # "A-01": 2,
+}
+
 # tipo "bloque": cuadernos del temario (cuentan para el progreso).
 # tipo "laboratorio" / "proyecto": puntos de control. Se desbloquean al terminar
 # los bloques anteriores y se superan completando al menos `requiere` elementos.
 ESTRUCTURA = [
-    dict(id="b1", tipo="bloque", numero=1, carpeta="Bloque 01*", icono="sigma", color="indigo",
+    dict(id="b1", corto="Fundamentos", tipo="bloque", numero=1, carpeta="Bloque 01*", icono="sigma", color="indigo",
          titulo="Fundamentos de matemáticas y aprendizaje automático",
          resumen="Las bases matemáticas y conceptuales que necesitas antes de entrenar modelos."),
-    dict(id="b2", tipo="bloque", numero=2, carpeta="Bloque 02*", icono="blocks", color="sky",
+    dict(id="b2", corto="scikit-learn", tipo="bloque", numero=2, carpeta="Bloque 02*", icono="blocks", color="sky",
          titulo="Introducción a scikit-learn",
          resumen="Primeros pasos con el ecosistema de Python para machine learning."),
-    dict(id="b3", tipo="bloque", numero=3, carpeta="Bloque 03*", icono="chart-scatter", color="teal",
+    dict(id="b3", corto="No supervisado", tipo="bloque", numero=3, carpeta="Bloque 03*", icono="chart-scatter", color="teal",
          titulo="Aprendizaje no supervisado",
          resumen="Reducción de la dimensión (PCA, MDS) y modelos de agrupación."),
-    dict(id="lab-ns", tipo="laboratorio", carpeta="Laboratorios de casos prácticos/Aprendizaje no supervisado",
+    dict(id="lab-ns", corto="No supervisado", tipo="laboratorio", carpeta="Laboratorios de casos prácticos/Aprendizaje no supervisado",
          patron="LAB0[1-5]*", requiere=1, icono="flask-conical", color="amber",
          titulo="Laboratorio de aprendizaje no supervisado",
          resumen="Aplica lo aprendido a un caso real. Elige y completa al menos un laboratorio."),
-    dict(id="b4", tipo="bloque", numero=4, carpeta="Bloque 04*", icono="target", color="green",
+    dict(id="b4", corto="Supervisado inicial", tipo="bloque", numero=4, carpeta="Bloque 04*", icono="target", color="green",
          titulo="Aprendizaje supervisado inicial",
          resumen="Modelos clásicos de clasificación: de la regresión logística a los árboles."),
-    dict(id="b5", tipo="bloque", numero=5, carpeta="Bloque 05*", icono="trees", color="lime",
+    dict(id="b5", corto="Supervisado avanzado", tipo="bloque", numero=5, carpeta="Bloque 05*", icono="trees", color="lime",
          titulo="Aprendizaje supervisado avanzado",
          resumen="Métodos de ensamblado: bosques aleatorios, boosting y detección de anomalías."),
-    dict(id="lab-s", tipo="laboratorio", carpeta="Laboratorios de casos prácticos/Aprendizaje supervisado",
+    dict(id="lab-s", corto="Supervisado", tipo="laboratorio", carpeta="Laboratorios de casos prácticos/Aprendizaje supervisado",
          patron="AS_*", requiere=1, icono="flask-conical", color="amber",
          titulo="Laboratorio de aprendizaje supervisado",
          resumen="Construye, compara y despliega un clasificador. Elige y completa al menos un caso."),
-    dict(id="b6", tipo="bloque", numero=6, carpeta="Bloque 06*", icono="rocket", color="pink",
+    dict(id="b6", corto="Ética y despliegue", tipo="bloque", numero=6, carpeta="Bloque 06*", icono="rocket", color="pink",
          titulo="Complementos: ética y despliegue",
          resumen="IA responsable y cómo poner tus modelos en producción con Streamlit, Gradio y Dash.",
          recursos=[("Bloque 06*", "streamlit_colab_ngrok*"),
                    ("Laboratorios de casos prácticos/Aprendizaje no supervisado", "LAB06*")]),
-    dict(id="proy", tipo="proyecto", carpeta="Proyectos Core analytics", patron="*.ipynb", requiere=1,
+    dict(id="proy", corto="Core Analytics", tipo="proyecto", carpeta="Proyectos Core analytics", patron="*.ipynb", requiere=1,
          icono="trophy", color="rose",
          titulo="Proyecto final: Core Analytics",
          resumen="Resuelve un encargo de cliente de principio a fin con los datos del dosier."),
@@ -123,6 +129,7 @@ def item(ruta, tipo):
         colab=f"https://colab.research.google.com/github/{REPO}/blob/{RAMA}/{url}",
         github=f"https://github.com/{REPO}/blob/{RAMA}/{url}",
         ml4legos=usa_ml4legos(nb),
+        dificultad=DIFICULTAD.get(cod),
         sin_extension=not ruta.endswith(".ipynb"),
     )
 
