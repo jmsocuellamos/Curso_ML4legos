@@ -19,6 +19,9 @@ python scripts/generar_catalogo.py
 Ejecútalo cada vez que añadas, renombres o actualices cuadernos y sube el `curso.js` resultante.
 
 - **Orden del curso y puntos de control**: lista `ESTRUCTURA` de `scripts/generar_catalogo.py`. Para intercalar un laboratorio o proyecto nuevo, añade una entrada de tipo `laboratorio` o `proyecto` en la posición que corresponda; `requiere` indica cuántos casos debe completar el estudiante para superarlo.
+- **Dificultad (1 a 5 estrellas)**: diccionario `DIFICULTAD` de `scripts/generar_catalogo.py`, por código de cuaderno (por ejemplo `"C-05": 4`). Los que no aparecen se muestran como "Dificultad por definir".
+- **Nombre corto en el mapa**: campo `corto` de cada entrada de `ESTRUCTURA`.
+- **Profesorado**: sección `#profesorado` de `index.html`.
 - **Títulos**: se toman del primer encabezado de cada cuaderno.
 - **Distintivo ML4legos**: aparece solo cuando una celda de código instala o importa `ML4legos`.
 

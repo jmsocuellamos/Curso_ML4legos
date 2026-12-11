@@ -289,6 +289,52 @@ details[open] .chevron { transform: rotate(180deg); }
   .cuadernos { padding: 0 1rem 1rem; margin: 0; }
   .cuaderno { grid-template-columns: auto 1fr; }
   .cuaderno .codigo { display: none; }
+  .libreria, .profesor { padding: 1.1rem; }
+  .profesor { flex-direction: column; }
   .acciones { grid-column: 2; }
   .insignia { width: 48px; height: 48px; }
 }
+
+/* ---------- Librería ML4legos en la portada ---------- */
+.entradilla { margin-bottom: .8rem; }
+.entradilla-2 { font-size: 1.15rem; color: var(--texto-suave); max-width: 52ch; margin: 0 0 1.6rem; }
+.entradilla-2 code, .libreria code { font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; font-size: .95em; }
+.libreria { padding: 1.3rem 1.4rem; border-radius: var(--radio); background: var(--superficie); border: 1px solid var(--borde); box-shadow: var(--sombra); max-width: 640px; }
+.libreria-cabecera { display: flex; align-items: center; gap: .9rem; margin-bottom: .7rem; }
+.libreria-icono { display: grid; place-items: center; width: 52px; height: 52px; border-radius: 14px; background: linear-gradient(135deg, #6366f1, #06b6d4); color: #fff; }
+.libreria-icono .ico { width: 28px; height: 28px; }
+.libreria-titulo { font-size: 1.5rem; }
+.libreria-texto { margin: 0 0 .5rem; color: var(--texto-suave); }
+.instalar { display: flex; align-items: center; justify-content: space-between; gap: .8rem; padding: .55rem .6rem .55rem 1rem; border-radius: 12px; background: #151a2e; color: #e6e9ff; margin-bottom: 1rem; }
+.instalar code { font-size: 1.05rem; color: #a5f3fc; }
+.boton-copiar { display: inline-flex; align-items: center; gap: .4rem; padding: .4rem .75rem; border-radius: 9px; border: 1px solid #3a4166; background: #222844; color: #e6e9ff; font: 700 .95rem var(--fuente); cursor: pointer; }
+.boton-copiar:hover { background: #2d345a; }
+.libreria-enlaces { display: flex; flex-wrap: wrap; gap: .6rem; }
+
+/* Siguiente paso dentro del panel de progreso */
+.panel-progreso .siguiente { margin-top: 1rem; padding: .85rem 1rem; box-shadow: none; background: var(--superficie-2); border: 0; text-align: left; gap: .6rem; }
+.panel-progreso .siguiente-titulo { font-size: 1.02rem; color: var(--texto); text-decoration: none; }
+.panel-progreso .siguiente-titulo:hover { color: var(--primario); text-decoration: underline; }
+.panel-progreso .siguiente-texto { flex-basis: 100%; }
+.panel-progreso .siguiente .boton { min-height: 40px; padding: .45rem .8rem; font-size: .95rem; }
+
+/* ---------- Dificultad ---------- */
+.dificultad { display: inline-flex; align-items: center; gap: 1px; }
+.dificultad .ico { width: 1.05rem; height: 1.05rem; color: #f59e0b; }
+.dificultad .ico.vacia { color: color-mix(in srgb, var(--texto-suave) 40%, transparent); }
+.dificultad .ico.llena { fill: #f59e0b; }
+.dificultad.por-definir { opacity: .75; }
+.dificultad-texto { margin-left: .4rem; font-size: .88rem; color: var(--texto-suave); }
+
+/* Mapa: nombre corto bajo el número */
+.mapa .mapa-corto { font-size: .9rem; color: var(--texto-suave); line-height: 1.2; min-height: 2.4em; }
+
+/* ---------- Profesorado ---------- */
+.profesores { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 1rem; }
+.profesor { display: flex; gap: 1.2rem; align-items: flex-start; padding: 1.4rem; background: var(--superficie); border: 1px solid var(--borde); border-radius: var(--radio); box-shadow: var(--sombra); }
+.avatar { display: grid; place-items: center; width: 72px; height: 72px; flex: none; border-radius: 50%; background: linear-gradient(135deg, #6366f1, #06b6d4); color: #fff; font: 700 1.5rem var(--fuente-titulos); }
+.profesor h3 { font-size: 1.35rem; }
+.profesor-cargo { margin: .2rem 0 .7rem; color: var(--texto-suave); }
+.profesor-contacto { list-style: none; margin: 0; padding: 0; display: grid; gap: .4rem; }
+.profesor-contacto li { display: flex; align-items: center; gap: .6rem; }
+.orcid { display: grid; place-items: center; width: 1.3em; height: 1.3em; border-radius: 50%; background: #a6ce39; color: #fff; font: 700 .7rem var(--fuente); }

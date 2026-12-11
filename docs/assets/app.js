@@ -110,10 +110,19 @@
           '<span class="mapa-icono">' + ico(esBloque ? s.icono : (d.estado === 'bloqueado' ? 'lock' : s.icono)) +
             (hecho ? '<span class="marca-hecho">' + ico('circle-check-big') + '</span>' : '') + '</span>' +
           '<span class="mapa-nombre">' + nombre + '</span>' +
+          '<span class="mapa-corto">' + esc(s.corto || '') + '</span>' +
           (esBloque ? '<span class="barrita"><i style="width:' + (100 * d.hechos / d.total) + '%"></i></span>' : '') +
           '<span class="mapa-dato">' + dato + '</span>' +
         '</a></li>'));
     });
+  }
+
+  function estrellas(n) {
+    var html = '';
+    for (var i = 1; i <= 5; i++) html += ico('star', n && i <= n ? 'llena' : 'vacia');
+    return n
+      ? '<span class="dificultad" role="img" aria-label="Dificultad ' + n + ' de 5" title="Dificultad ' + n + ' de 5">' + html + '</span>'
+      : '<span class="dificultad por-definir" title="Dificultad por definir">' + html + '<span class="dificultad-texto">Dificultad por definir</span></span>';
   }
 
   function filaItem(s, it, esControl) {
@@ -123,7 +132,8 @@
       '<button class="marcar" type="button" data-clave="' + esc(k) + '" aria-pressed="' + hecho + '" aria-label="' + esc(etiquetaMarcar) + '" title="' + (hecho ? 'Completado. Pulsa para desmarcar' : 'Marcar como completado') + '">' + ico('circle-check-big') + '</button>' +
       '<span class="codigo">' + esc(it.codigo) + '</span>' +
       '<div><div class="cuaderno-titulo">' + esc(it.titulo) + '</div>' +
-        (it.ml4legos ? '<div class="cuaderno-meta"><span class="chip chip-ml4legos">' + ico('sparkles') + ' ML4legos</span></div>' : '') +
+        '<div class="cuaderno-meta">' + (esControl ? '' : estrellas(it.dificultad)) +
+          (it.ml4legos ? '<span class="chip chip-ml4legos">' + ico('sparkles') + ' ML4legos</span>' : '') + '</div>' +
       '</div>' +
       '<div class="acciones">' +
         '<a class="boton colab" href="' + esc(it.colab) + '" target="_blank" rel="noopener">' + ico('play') + ' Abrir en Colab</a>' +
@@ -213,15 +223,13 @@
     var empezado = p.completados > 0 || p.hitos > 0;
     if (it) {
       caja.innerHTML =
-        '<div class="siguiente-texto"><span class="siguiente-etiqueta">' + (empezado ? 'Continúa por aquí' : 'Empieza por aquí') + ' · Bloque ' + s.numero + '</span>' +
-        '<span class="siguiente-titulo">' + esc(it.codigo) + '. ' + esc(it.titulo) + '</span></div>' +
-        '<a class="boton primario" href="' + esc(it.colab) + '" target="_blank" rel="noopener">' + ico('play') + ' Abrir en Colab</a>' +
-        '<a class="boton secundario" href="#it-' + esc(clave(s, it).replace('/', '-')) + '" data-ir="' + s.id + '">' + ico('arrow-right') + ' Ver en la ruta</a>';
+        '<div class="siguiente-texto"><span class="siguiente-etiqueta">' + (empezado ? 'Siguiente cuaderno' : 'Empieza por') + '</span>' +
+        '<a class="siguiente-titulo" href="#it-' + esc(clave(s, it).replace('/', '-')) + '" data-ir="' + s.id + '">' + esc(it.codigo) + '. ' + esc(it.titulo) + '</a></div>' +
+        '<a class="boton primario" href="' + esc(it.colab) + '" target="_blank" rel="noopener">' + ico('play') + ' Abrir en Colab</a>';
     } else {
       caja.innerHTML =
         '<div class="siguiente-texto"><span class="siguiente-etiqueta">Siguiente paso · Punto de control</span>' +
-        '<span class="siguiente-titulo">' + esc(s.titulo) + '</span></div>' +
-        '<a class="boton primario" href="#sec-' + s.id + '" data-ir="' + s.id + '">' + ico(s.icono) + ' Elegir caso</a>';
+        '<a class="siguiente-titulo" href="#sec-' + s.id + '" data-ir="' + s.id + '">' + esc(s.titulo) + '</a></div>';
     }
   }
 
@@ -313,6 +321,19 @@
     reiniciar.classList.remove('confirmar');
     reiniciar.lastChild.textContent = ' Reiniciar progreso';
     msg.textContent = 'Progreso reiniciado.';
+  });
+
+  // Copiar la orden de instalación de ML4legos
+  var copiar = document.getElementById('copiar-instalar');
+  copiar.addEventListener('click', function () {
+    var orden = document.getElementById('orden-instalar').textContent;
+    (navigator.clipboard ? navigator.clipboard.writeText(orden) : Promise.reject()).then(function () {
+      copiar.lastChild.textContent = 'Copiado';
+      setTimeout(function () { copiar.lastChild.textContent = 'Copiar'; }, 2000);
+    }).catch(function () {
+      var r = document.createRange(); r.selectNodeContents(document.getElementById('orden-instalar'));
+      var sel = getSelection(); sel.removeAllRanges(); sel.addRange(r);
+    });
   });
 
   // Sincroniza si el estudiante tiene la web abierta en dos pestañas
