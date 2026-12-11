@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Machine Learning con ML4legos · Curso 2026-2027</title>
+  <meta name="description" content="Curso de machine learning con Python, scikit-learn y la librería ML4legos: cuadernos Colab, laboratorios y proyecto final.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Lexend:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/estilo.css">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%234f46e5' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z'/%3E%3Cpath d='M22 10v6'/%3E%3Cpath d='M6 12.5V16a6 3 0 0 0 12 0v-3.5'/%3E%3C/svg%3E">
+  <script>
+    // Aplica el tema guardado antes de pintar para evitar parpadeos
+    (function () {
+      var t = localStorage.getItem('ml4legos-tema');
+      if (t) document.documentElement.dataset.tema = t;
+    })();
+  </script>
+</head>
+<body>
+  <a class="saltar" href="#ruta">Saltar a la ruta del curso</a>
+
+  <header class="barra">
+    <div class="contenedor barra-int">
+      <a class="marca" href="#">
+        <span class="marca-icono"><svg class="ico"><use href="#i-graduation-cap"/></svg></span>
+        <span>ML con <strong>ML4legos</strong></span>
+      </a>
+      <nav class="nav" aria-label="Secciones">
+        <a href="#ruta">Ruta</a>
+        <a href="#como">Cómo funciona</a>
+        <a href="https://jmsocuellamos.github.io/ML4legos/" target="_blank" rel="noopener">Librería ML4legos</a>
+      </nav>
+      <button class="boton-icono" id="tema" type="button" aria-label="Cambiar entre tema claro y oscuro">
+        <svg class="ico solo-claro"><use href="#i-moon"/></svg>
+        <svg class="ico solo-oscuro"><use href="#i-sun"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- NIVEL 1: portada y progreso global -->
+    <section class="portada">
+      <div class="contenedor portada-int">
+        <div class="portada-texto">
+          <p class="antetitulo"><svg class="ico"><use href="#i-sparkles"/></svg> Curso 2026-2027 · IA4LEGOS</p>
+          <h1>Machine Learning con Python y <span class="resalte">ML4legos</span></h1>
+          <p class="entradilla">Aprende aprendizaje automático paso a paso con cuadernos de Google Colab: del análisis exploratorio a los modelos supervisados, sus laboratorios y un proyecto final con datos reales.</p>
+          <div class="siguiente" id="siguiente"></div>
+        </div>
+
+        <aside class="panel-progreso" aria-labelledby="titulo-progreso">
+          <h2 id="titulo-progreso" class="panel-titulo">Tu progreso</h2>
+          <div class="anillo" id="anillo" role="img">
+            <svg viewBox="0 0 120 120" aria-hidden="true">
+              <defs><linearGradient id="degradado-anillo" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#6366f1"/><stop offset="1" stop-color="#06b6d4"/></linearGradient></defs>
+              <circle class="anillo-fondo" cx="60" cy="60" r="52"/>
+              <circle class="anillo-valor" cx="60" cy="60" r="52" id="anillo-valor"/>
+            </svg>
+            <div class="anillo-texto"><span id="pct">0%</span><small>completado</small></div>
+          </div>
+          <ul class="cifras">
+            <li><svg class="ico verde"><use href="#i-circle-check-big"/></svg><span><strong id="n-hechos">0</strong> cuadernos trabajados</span></li>
+            <li><svg class="ico azul"><use href="#i-book-open"/></svg><span><strong id="n-quedan">0</strong> por completar</span></li>
+            <li><svg class="ico ambar"><use href="#i-flag"/></svg><span><strong id="n-hitos">0</strong> puntos de control superados</span></li>
+          </ul>
+          <p class="nota-local"><svg class="ico"><use href="#i-info"/></svg> Tu progreso se guarda solo en este navegador.</p>
+        </aside>
+      </div>
+    </section>
+
+    <!-- NIVEL 2: mapa rápido de la ruta -->
+    <section class="contenedor mapa-sec" aria-labelledby="titulo-mapa">
+      <h2 id="titulo-mapa" class="titulo-seccion"><svg class="ico"><use href="#i-map"/></svg> Mapa del curso</h2>
+      <ol class="mapa" id="mapa"></ol>
+    </section>
+
+    <!-- NIVEL 2-3: bloques, cuadernos y puntos de control -->
+    <section class="contenedor" id="ruta" aria-labelledby="titulo-ruta">
+      <h2 id="titulo-ruta" class="titulo-seccion"><svg class="ico"><use href="#i-list-checks"/></svg> Ruta del curso</h2>
+      <p class="ayuda">Abre cada cuaderno en Colab y, cuando lo hayas trabajado, márcalo como completado. Los <strong>puntos de control</strong> (laboratorios y proyecto) te indican si puedes avanzar al siguiente bloque.</p>
+      <div class="ruta" id="lista-ruta"></div>
+    </section>
+
+    <section class="contenedor como" id="como" aria-labelledby="titulo-como">
+      <h2 id="titulo-como" class="titulo-seccion"><svg class="ico"><use href="#i-info"/></svg> Cómo funciona</h2>
+      <ol class="pasos">
+        <li><span class="paso-icono"><svg class="ico"><use href="#i-play"/></svg></span><h3>1. Abre el cuaderno</h3><p>Pulsa <em>Abrir en Colab</em>. Se abre una copia en Google Colab que puedes ejecutar sin instalar nada. Guarda tu copia en Drive si quieres conservar tus cambios.</p></li>
+        <li><span class="paso-icono"><svg class="ico"><use href="#i-notebook-pen"/></svg></span><h3>2. Trabájalo</h3><p>Ejecuta las celdas en orden, lee las explicaciones y resuelve los ejercicios propuestos.</p></li>
+        <li><span class="paso-icono"><svg class="ico"><use href="#i-circle-check-big"/></svg></span><h3>3. Márcalo como hecho</h3><p>Pulsa el círculo junto al cuaderno. Tu progreso se actualiza y se desbloquean los puntos de control.</p></li>
+        <li><span class="paso-icono"><svg class="ico"><use href="#i-flag"/></svg></span><h3>4. Supera los puntos de control</h3><p>Al terminar los bloques, completa al menos un laboratorio para confirmar que estás listo para seguir avanzando.</p></li>
+      </ol>
+
+      <div class="leyenda">
+        <h3>Qué significa cada elemento</h3>
+        <ul>
+          <li><span class="muestra muestra-bloque"><svg class="ico"><use href="#i-book-open"/></svg></span><span><strong>Bloque</strong>: un tema del curso con sus cuadernos obligatorios.</span></li>
+          <li><span class="muestra muestra-control"><svg class="ico"><use href="#i-flask-conical"/></svg></span><span><strong>Punto de control</strong>: laboratorio o proyecto para aplicar lo aprendido.</span></li>
+          <li><span class="muestra muestra-apoyo"><svg class="ico"><use href="#i-package"/></svg></span><span><strong>Material de apoyo</strong>: recursos opcionales que no cuentan para el progreso.</span></li>
+          <li><span class="chip chip-ml4legos"><svg class="ico"><use href="#i-sparkles"/></svg> ML4legos</span><span>El cuaderno usa la librería <a href="https://jmsocuellamos.github.io/ML4legos/" target="_blank" rel="noopener">ML4legos</a>.</span></li>
+        </ul>
+      </div>
+
+      <div class="copia" id="copia">
+        <h3>Tu progreso en otro ordenador</h3>
+        <p>Tu progreso se guarda en este navegador. Descarga una copia para llevarla a otro ordenador o navegador y cárgala allí.</p>
+        <div class="copia-botones">
+          <button class="boton secundario" id="exportar" type="button"><svg class="ico"><use href="#i-download"/></svg> Descargar copia</button>
+          <label class="boton secundario" for="importar"><svg class="ico"><use href="#i-upload"/></svg> Cargar copia</label>
+          <input type="file" id="importar" accept="application/json,.json" hidden>
+          <button class="boton peligro" id="reiniciar" type="button"><svg class="ico"><use href="#i-rotate-ccw"/></svg> Reiniciar progreso</button>
+        </div>
+        <p class="mensaje" id="mensaje-copia" role="status" aria-live="polite"></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <div class="contenedor">
+      <p>Material desarrollado por los <a href="https://ia4legos.umh.es/" target="_blank" rel="noopener">equipos de trabajo de IA4LEGOS</a> · Licencia <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a></p>
+      <p><a href="https://github.com/jmsocuellamos/Curso_ML4legos" target="_blank" rel="noopener"><svg class="ico"><use href="#i-code-xml"/></svg> Repositorio del curso en GitHub</a></p>
+    </div>
+  </footer>
+
+  <script src="assets/iconos.js"></script>
+  <script src="data/curso.js"></script>
+  <script src="assets/app.js"></script>
+</body>
+</html>
