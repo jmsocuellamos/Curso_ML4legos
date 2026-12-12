@@ -402,3 +402,8 @@ details[open] .chevron { transform: rotate(180deg); }
 .profesor-cargo { line-height: 1.5; }
 .profesor-cargo a { color: var(--texto-suave); text-decoration-color: color-mix(in srgb, var(--texto-suave) 40%, transparent); }
 .profesor-cargo a:hover { color: var(--primario); }
+/* Bricks de completado algo más pequeños */
+.marcar { width: 42px; height: 34px; padding-top: 7px; }
+.brick-boton { width: 36px; height: 20px; border-radius: 3px; }
+.brick-boton::before, .brick-boton::after { top: -6px; width: 10px; height: 5px; }
+.brick-boton::before { left: 4px; } .brick-boton::after, .marcar[aria-pressed="true"] .brick-boton::after { right: 4px; }
