@@ -98,20 +98,13 @@
   // ---------- Pintado ----------
   // Vocabulario de construcción: cambiar aquí para renombrar en toda la web
   var VOCAB = window.VOCAB_CURSO || {
-    bloque: 'Set', pieza: 'brick', piezas: 'bricks',
+    bloque: 'Bloque', pieza: 'brick', piezas: 'bricks',
     laboratorio: 'Laboratorio', proyecto: 'Proyecto final', femenino: false
   };
 
   function nombreSeccion(s) {
     return s.tipo === 'bloque' ? VOCAB.bloque + ' ' + s.numero
       : s.tipo === 'proyecto' ? VOCAB.proyecto : VOCAB.laboratorio;
-  }
-
-  function bricks(s) {
-    return s.items.map(function (it) {
-      var hecho = hechos.has(clave(s, it));
-      return '<span class="brick' + (hecho ? ' puesto' : '') + '" title="' + esc(it.codigo + ' · ' + it.titulo) + (hecho ? ' (completado)' : '') + '"></span>';
-    }).join('');
   }
 
   function pintarMapa(p) {
@@ -122,18 +115,27 @@
       var d = p.info[s.id];
       var esBloque = s.tipo === 'bloque';
       var hecho = d.estado === 'completo' || d.estado === 'superado';
-      var aqui = sig && sig.seccion.id === s.id;
       var dato = esBloque ? d.hechos + ' de ' + d.total + ' ' + VOCAB.piezas
         : d.estado === 'superado' ? 'Superado' : d.estado === 'disponible' ? 'Disponible' : 'Bloqueado';
+      // Brick señalado con "Estás aquí": el siguiente cuaderno, o el primero del punto de control pendiente
+      var objetivo = sig && sig.seccion.id === s.id ? (sig.item || s.items[0]) : null;
+      var piezas = s.items.map(function (it) {
+        var k = clave(s, it), puesto = hechos.has(k);
+        return '<a class="brick' + (puesto ? ' puesto' : '') + (it === objetivo ? ' objetivo' : '') + '" href="#it-' + esc(k.replace('/', '-')) + '" data-ir="' + s.id + '"' +
+          ' title="' + esc(it.codigo + ' · ' + it.titulo) + (puesto ? ' (completado)' : '') + '"' +
+          ' aria-label="' + esc(it.codigo + ' ' + it.titulo + (puesto ? ', completado' : ', pendiente')) + '">' +
+          (it === objetivo ? '<span class="pin">Estás aquí</span>' : '') + '</a>';
+      }).join('');
       ol.appendChild(el(
-        '<li class="estacion c-' + s.color + (esBloque ? '' : ' control') + (hecho ? ' hecha' : '') + (aqui ? ' aqui' : '') + '">' +
-          '<a href="#sec-' + s.id + '" aria-label="' + esc(nombreSeccion(s) + ': ' + s.titulo + '. ' + dato) + '">' +
-            '<span class="pila">' + bricks(s) + (aqui ? '<span class="pin">Estás aquí</span>' : '') + '</span>' +
-            '<span class="poste" aria-hidden="true">' + ico(hecho ? 'check' : (!esBloque && d.estado === 'bloqueado' ? 'lock' : s.icono)) + '</span>' +
-            '<span class="rotulo"><span class="rotulo-nombre">' + nombreSeccion(s) + '</span>' +
-            '<span class="rotulo-corto">' + esc(s.corto || '') + '</span>' +
-            '<span class="rotulo-dato">' + dato + '</span></span>' +
-          '</a></li>'));
+        '<li class="tramo c-' + s.color + (esBloque ? '' : ' control') + (hecho ? ' hecho' : '') + (objetivo ? ' actual' : '') + '">' +
+          '<a class="cartel" href="#sec-' + s.id + '" data-ir="' + s.id + '">' +
+            '<span class="poste">' + ico(hecho ? 'check' : (!esBloque && d.estado === 'bloqueado' ? 'lock' : s.icono)) + '</span>' +
+            '<span class="cartel-texto"><span class="cartel-nombre">' + nombreSeccion(s) + '</span>' +
+            '<span class="cartel-corto">' + esc(s.corto || '') + '</span>' +
+            '<span class="cartel-dato">' + dato + '</span></span>' +
+          '</a>' +
+          '<div class="calzada">' + piezas + '</div>' +
+        '</li>'));
     });
   }
 

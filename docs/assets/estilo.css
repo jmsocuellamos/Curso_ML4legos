@@ -339,47 +339,50 @@ details[open] .chevron { transform: rotate(180deg); }
 .profesor-contacto li { display: flex; align-items: center; gap: .6rem; }
 .orcid { display: grid; place-items: center; width: 1.3em; height: 1.3em; border-radius: 50%; background: #a6ce39; color: #fff; font: 700 .7rem var(--fuente); }
 
-/* ---------- Mapa: carretera con estaciones y bricks ---------- */
-.carretera-marco { overflow-x: auto; padding: .5rem 0 1rem; scrollbar-width: thin; }
-.carretera { --alto-pila: 92px; list-style: none; margin: 0; padding: 0 1rem; position: relative; display: grid; grid-template-columns: repeat(9, minmax(116px, 1fr)); min-width: 1080px; }
-.carretera::before { /* asfalto */
-  content: ""; position: absolute; left: 0; right: 0; top: calc(var(--alto-pila) + 2.2rem + 6px); height: 34px; border-radius: 17px;
-  background: #3b4157; box-shadow: inset 0 3px 0 rgba(255,255,255,.08), 0 6px 14px rgba(20,24,50,.15); }
-.carretera::after { /* línea discontinua */
-  content: ""; position: absolute; left: 22px; right: 22px; top: calc(var(--alto-pila) + 2.2rem + 22px); height: 3px;
-  background: repeating-linear-gradient(90deg, #f8e38a 0 18px, transparent 18px 34px); }
-[data-tema="oscuro"] .carretera::before { background: #2a3046; }
-.estacion { position: relative; z-index: 1; }
-.estacion > a { display: flex; flex-direction: column; align-items: center; text-decoration: none; color: var(--texto); padding-top: 2.2rem; border-radius: var(--radio-s); }
-.estacion > a:hover .poste { transform: scale(1.08); }
-.estacion > a:hover .rotulo { box-shadow: var(--sombra-fuerte); }
+/* ---------- Mapa: carretera hecha de bricks ----------
+   Cada tramo es un bloque (o punto de control) y su calzada la forman sus
+   bricks, uno por cuaderno: los completados se ven de color. */
+.carretera-marco { padding: .5rem 0 1rem; }
+.carretera { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; row-gap: 2.2rem; }
+.tramo { display: flex; flex-direction: column; flex: 1 1 auto; min-width: 200px; }
 
-/* Pila de bricks (un brick por cuaderno) */
-.pila { height: calc(var(--alto-pila) + 2.2rem); margin-top: -2.2rem; width: 100%; display: flex; flex-wrap: wrap-reverse; align-content: flex-start; justify-content: center; gap: 7px 3px; padding: 0 8px 6px; }
-.brick { position: relative; width: 29px; height: 15px; border-radius: 3px; background: color-mix(in srgb, var(--acento) 14%, var(--superficie)); border: 2px dashed color-mix(in srgb, var(--acento) 45%, transparent); }
-.brick::before, .brick::after { content: ""; position: absolute; top: -6px; width: 8px; height: 4px; border-radius: 2px 2px 0 0; background: inherit; border: inherit; border-bottom: 0; }
-.brick::before { left: 3px; } .brick::after { right: 3px; }
-.brick.puesto { background: var(--acento); border: 2px solid color-mix(in srgb, var(--acento) 70%, #000); box-shadow: inset 0 -3px 0 rgba(0,0,0,.18), inset 0 2px 0 rgba(255,255,255,.3); }
-.brick.puesto::before, .brick.puesto::after { background: var(--acento); border-color: color-mix(in srgb, var(--acento) 70%, #000); box-shadow: inset 0 1px 0 rgba(255,255,255,.35); }
+.cartel { display: flex; align-items: center; gap: .7rem; margin: 0 .8rem .8rem 0; padding: .55rem .9rem .55rem .55rem; align-self: flex-start;
+  border-radius: 14px; background: var(--superficie); border: 1px solid var(--borde); border-left: 5px solid var(--acento);
+  box-shadow: var(--sombra); color: var(--texto); text-decoration: none; transition: box-shadow .15s, transform .15s; }
+.cartel:hover { box-shadow: var(--sombra-fuerte); transform: translateY(-2px); color: var(--texto); }
+.control .cartel { border-style: dashed; border-left-style: solid; background: linear-gradient(135deg, var(--acento-suave), var(--superficie) 70%); }
+.poste { display: grid; place-items: center; width: 44px; height: 44px; flex: none; border-radius: 12px; background: var(--acento-suave); color: var(--acento); }
+.poste .ico { width: 24px; height: 24px; }
+.tramo.hecho .poste { background: var(--acento); color: #fff; }
+[data-tema="oscuro"] .tramo.hecho .poste { color: #0f1222; }
+.control .poste { border-radius: 50%; border: 2px dashed var(--acento); }
+.cartel-texto { display: flex; flex-direction: column; line-height: 1.2; }
+.cartel-nombre { font-family: var(--fuente-titulos); font-weight: 600; font-size: .85rem; text-transform: uppercase; letter-spacing: .05em; color: var(--acento); }
+.cartel-corto { font-weight: 700; font-size: 1.1rem; }
+.cartel-dato { font-size: .9rem; color: var(--texto-suave); margin-top: .1rem; }
+.tramo.actual .cartel { margin-bottom: 2.8rem; }
 
-/* Poste de la estación sobre la carretera */
-.poste { display: grid; place-items: center; width: 46px; height: 46px; margin: 0 0 .7rem; border-radius: 50%; background: var(--superficie); color: var(--acento); border: 4px solid var(--acento); box-shadow: 0 4px 10px rgba(20,24,50,.25); transition: transform .15s; }
-.poste .ico { width: 22px; height: 22px; }
-.estacion.hecha .poste { background: var(--acento); color: #fff; }
-[data-tema="oscuro"] .estacion.hecha .poste { color: #0f1222; }
-.estacion.control .poste { border-radius: 10px; transform: rotate(45deg); width: 40px; height: 40px; margin-top: 3px; margin-bottom: calc(.7rem + 3px); }
-.estacion.control .poste .ico { transform: rotate(-45deg); }
-.estacion.control > a:hover .poste { transform: rotate(45deg) scale(1.08); }
+/* La calzada: bricks uno tras otro, unidos por la línea del camino */
+.calzada { position: relative; flex: 1; display: flex; flex-wrap: wrap; align-items: flex-end; gap: 14px 6px; padding: 10px 10px 12px 2px;
+  background: repeating-linear-gradient(90deg, color-mix(in srgb, var(--texto-suave) 40%, transparent) 0 10px, transparent 10px 20px) left calc(100% - 26px) / 100% 3px no-repeat; }
+.brick { position: relative; display: block; width: 50px; height: 28px; flex: none; border-radius: 4px;
+  background: color-mix(in srgb, var(--acento) 12%, var(--superficie));
+  border: 2px dashed color-mix(in srgb, var(--acento) 55%, transparent); transition: transform .15s; }
+.brick::before, .brick::after { content: ""; position: absolute; top: -8px; width: 13px; height: 6px; border-radius: 3px 3px 0 0; background: inherit; border: inherit; border-bottom: 0; }
+.brick::before { left: 6px; } .brick::after { right: 6px; }
+.brick:hover { transform: translateY(-3px); }
+.brick.puesto { background: var(--acento); border: 2px solid color-mix(in srgb, var(--acento) 70%, #000);
+  box-shadow: inset 0 -4px 0 rgba(0,0,0,.18), inset 0 3px 0 rgba(255,255,255,.3), 0 3px 6px rgba(20,24,50,.18); }
+.brick.puesto::before, .brick.puesto::after { background: var(--acento); border-color: color-mix(in srgb, var(--acento) 70%, #000); box-shadow: inset 0 2px 0 rgba(255,255,255,.35); }
+.brick.objetivo { border-style: solid; border-color: var(--acento); animation: latido 1.8s ease-in-out infinite; }
+@keyframes latido { 0%, 100% { box-shadow: 0 0 0 0 color-mix(in srgb, var(--acento) 45%, transparent); } 50% { box-shadow: 0 0 0 7px transparent; } }
 
-/* Rótulo bajo la carretera */
-.rotulo { display: flex; flex-direction: column; align-items: center; text-align: center; gap: .1rem; width: calc(100% - 10px); padding: .55rem .4rem .6rem; border-radius: 12px; background: var(--superficie); border: 1px solid var(--borde); border-top: 4px solid var(--acento); box-shadow: var(--sombra); transition: box-shadow .15s; }
-.rotulo-nombre { font-family: var(--fuente-titulos); font-weight: 600; font-size: .86rem; white-space: nowrap; color: var(--acento); }
-.rotulo-corto { font-weight: 700; font-size: .98rem; line-height: 1.2; min-height: 2.4em; display: grid; place-items: center; }
-.rotulo-dato { font-size: .85rem; color: var(--texto-suave); }
-.estacion.control .rotulo { border-style: dashed; border-top-style: solid; }
-
-/* Estás aquí */
-.pin { position: relative; flex: 0 0 auto; margin: 0 20px 4px; white-space: nowrap; padding: .2rem .65rem; border-radius: 999px; background: var(--primario); color: #fff; font-weight: 700; font-size: .82rem; box-shadow: 0 4px 10px color-mix(in srgb, var(--primario) 40%, transparent); animation: rebote 2.4s ease-in-out infinite; }
+.pin { position: absolute; bottom: calc(100% + 14px); left: 50%; transform: translateX(-50%); white-space: nowrap; padding: .2rem .65rem; border-radius: 999px;
+  background: var(--primario); color: #fff; font-weight: 700; font-size: .82rem; box-shadow: 0 4px 10px color-mix(in srgb, var(--primario) 40%, transparent); z-index: 2; pointer-events: none; }
 [data-tema="oscuro"] .pin { color: #0f1222; }
 .pin::after { content: ""; position: absolute; left: 50%; bottom: -5px; margin-left: -6px; border: 6px solid transparent; border-bottom: 0; border-top-color: var(--primario); }
-@keyframes rebote { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-3px); } }
+
+@media (max-width: 640px) {
+  .brick { width: 40px; height: 24px; }
+  .brick::before, .brick::after { width: 10px; }
+}
