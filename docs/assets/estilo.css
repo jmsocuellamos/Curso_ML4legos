@@ -363,14 +363,14 @@ details[open] .chevron { transform: rotate(180deg); }
 .tramo.actual .cartel { margin-bottom: 2.8rem; }
 
 /* La calzada: bricks uno tras otro, unidos por la línea del camino */
-.calzada { position: relative; flex: 1; display: flex; flex-wrap: wrap; align-items: flex-end; gap: 14px 6px; padding: 10px 10px 12px 2px;
-  background: repeating-linear-gradient(90deg, color-mix(in srgb, var(--texto-suave) 40%, transparent) 0 10px, transparent 10px 20px) left calc(100% - 26px) / 100% 3px no-repeat; }
-.brick { position: relative; display: block; width: 50px; height: 28px; flex: none; border-radius: 4px;
+.calzada { position: relative; flex: 1; display: flex; flex-wrap: wrap; align-items: flex-end; gap: 16px 0; padding: 14px 10px 12px 2px;
+  background: repeating-linear-gradient(90deg, color-mix(in srgb, var(--texto-suave) 40%, transparent) 0 10px, transparent 10px 20px) left calc(100% - 30px) / 100% 3px no-repeat; }
+.brick { position: relative; display: block; width: 64px; height: 36px; flex: none; border-radius: 4px;
   background: color-mix(in srgb, var(--acento) 12%, var(--superficie));
   border: 2px dashed color-mix(in srgb, var(--acento) 55%, transparent); transition: transform .15s; }
-.brick::before, .brick::after { content: ""; position: absolute; top: -8px; width: 13px; height: 6px; border-radius: 3px 3px 0 0; background: inherit; border: inherit; border-bottom: 0; }
-.brick::before { left: 6px; } .brick::after { right: 6px; }
-.brick:hover { transform: translateY(-3px); }
+.brick::before, .brick::after { content: ""; position: absolute; top: -10px; width: 17px; height: 8px; border-radius: 3px 3px 0 0; background: inherit; border: inherit; border-bottom: 0; }
+.brick::before { left: 8px; } .brick::after { right: 8px; }
+.brick:hover { transform: translateY(-3px); z-index: 1; }
 .brick.puesto { background: var(--acento); border: 2px solid color-mix(in srgb, var(--acento) 70%, #000);
   box-shadow: inset 0 -4px 0 rgba(0,0,0,.18), inset 0 3px 0 rgba(255,255,255,.3), 0 3px 6px rgba(20,24,50,.18); }
 .brick.puesto::before, .brick.puesto::after { background: var(--acento); border-color: color-mix(in srgb, var(--acento) 70%, #000); box-shadow: inset 0 2px 0 rgba(255,255,255,.35); }
@@ -383,6 +383,6 @@ details[open] .chevron { transform: rotate(180deg); }
 .pin::after { content: ""; position: absolute; left: 50%; bottom: -5px; margin-left: -6px; border: 6px solid transparent; border-bottom: 0; border-top-color: var(--primario); }
 
 @media (max-width: 640px) {
-  .brick { width: 40px; height: 24px; }
-  .brick::before, .brick::after { width: 10px; }
+  .brick { width: 48px; height: 28px; }
+  .brick::before, .brick::after { width: 13px; top: -8px; height: 6px; }
 }
