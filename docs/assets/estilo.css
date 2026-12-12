@@ -107,11 +107,10 @@ a:hover { color: var(--primario-oscuro); }
 [data-tema="oscuro"] .solo-claro { display: none; }
 
 /* ---------- Portada (nivel 1) ---------- */
-.portada { position: relative; isolation: isolate; padding: 3.5rem 0 2.5rem; }
-/* Mosaico de teselas de colores que se desvanece hacia abajo */
-.portada::before { content: ""; position: absolute; inset: 0; z-index: -1; background: url("mosaico.svg") repeat; opacity: .75;
-  -webkit-mask-image: linear-gradient(#000 40%, transparent); mask-image: linear-gradient(#000 40%, transparent); pointer-events: none; }
-:root[data-tema="oscuro"] .portada::before { opacity: .08; }
+.portada { padding: 3.5rem 0 2.5rem; }
+/* Mosaico de teselas de colores en toda la página (fijo, detrás del contenido) */
+body::before { content: ""; position: fixed; inset: 0; z-index: -1; background: url("mosaico.svg") repeat; opacity: .6; pointer-events: none; }
+:root[data-tema="oscuro"] body::before { opacity: .07; }
 .portada-int { display: grid; grid-template-columns: 1fr 340px; gap: 2.5rem; align-items: center; }
 .antetitulo { display: inline-flex; align-items: center; gap: .5rem; margin: 0 0 1rem; padding: .35rem .9rem; border-radius: 999px; background: var(--primario-suave); color: var(--primario); font-weight: 700; font-size: 1rem; }
 h1 { font-size: clamp(2.2rem, 4.6vw, 3.4rem); font-weight: 700; }
