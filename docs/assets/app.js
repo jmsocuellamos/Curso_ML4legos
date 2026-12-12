@@ -216,7 +216,7 @@
           aviso +
           '<ul class="cuadernos">' + s.items.map(function (it) { return filaItem(s, it, !esBloque); }).join('') + '</ul>' +
           apoyo + pie +
-          '<div class="volver"><a href="#mapa-curso">' + ico('map') + ' Volver al mapa del curso</a></div>' +
+          '<div class="volver"><a href="#mapa-curso">' + ico('map') + ' Volver a la estructura del curso</a></div>' +
         '</details>');
       cont.appendChild(nodo);
     });
