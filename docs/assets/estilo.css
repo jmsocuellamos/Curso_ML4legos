@@ -341,30 +341,30 @@ details[open] .chevron { transform: rotate(180deg); }
 
 /* ---------- Mapa: carretera hecha de bricks ----------
    Cada tramo es un bloque (o punto de control) y su calzada la forman sus
-   bricks, uno por cuaderno: los completados se ven de color. */
+   bricks, uno por cuaderno, pegados al tramo siguiente sin huecos. */
 .carretera-marco { padding: .5rem 0 1rem; }
-.carretera { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; row-gap: 2.2rem; }
-.tramo { display: flex; flex-direction: column; flex: 1 1 auto; min-width: 200px; }
+.carretera { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; row-gap: 2rem; }
+.tramo { display: flex; flex-direction: column; justify-content: flex-end; flex: 0 0 auto; }
 
-.cartel { display: flex; align-items: center; gap: .7rem; margin: 0 .8rem .8rem 0; padding: .55rem .9rem .55rem .55rem; align-self: flex-start;
-  border-radius: 14px; background: var(--superficie); border: 1px solid var(--borde); border-left: 5px solid var(--acento);
+/* Cartel estrecho para que el tramo mida lo que sus bricks */
+.cartel { display: flex; flex-direction: column; align-items: flex-start; gap: .35rem; width: 124px; margin: 0 4px .9rem 0; padding: .5rem .6rem;
+  border-radius: 12px; background: var(--superficie); border: 1px solid var(--borde); border-top: 5px solid var(--acento);
   box-shadow: var(--sombra); color: var(--texto); text-decoration: none; transition: box-shadow .15s, transform .15s; }
 .cartel:hover { box-shadow: var(--sombra-fuerte); transform: translateY(-2px); color: var(--texto); }
-.control .cartel { border-style: dashed; border-left-style: solid; background: linear-gradient(135deg, var(--acento-suave), var(--superficie) 70%); }
-.poste { display: grid; place-items: center; width: 44px; height: 44px; flex: none; border-radius: 12px; background: var(--acento-suave); color: var(--acento); }
-.poste .ico { width: 24px; height: 24px; }
+.control .cartel { border-style: dashed; border-top-style: solid; background: linear-gradient(160deg, var(--acento-suave), var(--superficie) 75%); }
+.poste { display: grid; place-items: center; width: 32px; height: 32px; flex: none; border-radius: 9px; background: var(--acento-suave); color: var(--acento); }
+.poste .ico { width: 19px; height: 19px; }
 .tramo.hecho .poste { background: var(--acento); color: #fff; }
 [data-tema="oscuro"] .tramo.hecho .poste { color: #0f1222; }
 .control .poste { border-radius: 50%; border: 2px dashed var(--acento); }
 .cartel-texto { display: flex; flex-direction: column; line-height: 1.2; }
-.cartel-nombre { font-family: var(--fuente-titulos); font-weight: 600; font-size: .85rem; text-transform: uppercase; letter-spacing: .05em; color: var(--acento); }
-.cartel-corto { font-weight: 700; font-size: 1.1rem; }
-.cartel-dato { font-size: .9rem; color: var(--texto-suave); margin-top: .1rem; }
-.tramo.actual .cartel { margin-bottom: 2.8rem; }
+.cartel-nombre { font-family: var(--fuente-titulos); font-weight: 600; font-size: .74rem; text-transform: uppercase; letter-spacing: .05em; color: var(--acento); }
+.cartel-corto { font-weight: 700; font-size: .95rem; }
+.cartel-dato { font-size: .8rem; color: var(--texto-suave); margin-top: .15rem; }
+.tramo.actual .cartel { margin-bottom: 2.9rem; }
 
-/* La calzada: bricks uno tras otro, unidos por la línea del camino */
-.calzada { position: relative; flex: 1; display: flex; flex-wrap: wrap; align-items: flex-end; gap: 16px 0; padding: 14px 10px 12px 2px;
-  background: repeating-linear-gradient(90deg, color-mix(in srgb, var(--texto-suave) 40%, transparent) 0 10px, transparent 10px 20px) left calc(100% - 30px) / 100% 3px no-repeat; }
+/* La calzada: los bricks, sin separación */
+.calzada { position: relative; display: flex; flex-wrap: nowrap; align-items: flex-end; padding-top: 10px; }
 .brick { position: relative; display: block; width: 64px; height: 36px; flex: none; border-radius: 4px;
   background: color-mix(in srgb, var(--acento) 12%, var(--superficie));
   border: 2px dashed color-mix(in srgb, var(--acento) 55%, transparent); transition: transform .15s; }
@@ -383,6 +383,12 @@ details[open] .chevron { transform: rotate(180deg); }
 .pin::after { content: ""; position: absolute; left: 50%; bottom: -5px; margin-left: -6px; border: 6px solid transparent; border-bottom: 0; border-top-color: var(--primario); }
 
 @media (max-width: 640px) {
+  .calzada { flex-wrap: wrap; row-gap: 14px; max-width: calc(100vw - 2.5rem); }
   .brick { width: 48px; height: 28px; }
   .brick::before, .brick::after { width: 13px; top: -8px; height: 6px; }
+  .cartel { width: 94px; padding: .45rem .4rem; }
+  .cartel-nombre { font-size: .62rem; }
+  .cartel-corto { font-size: .8rem; hyphens: auto; }
+  .cartel-dato { font-size: .72rem; }
+  .poste { width: 28px; height: 28px; }
 }
