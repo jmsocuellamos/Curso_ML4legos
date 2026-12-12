@@ -96,24 +96,44 @@
   };
 
   // ---------- Pintado ----------
+  // Vocabulario de construcción: cambiar aquí para renombrar en toda la web
+  var VOCAB = window.VOCAB_CURSO || {
+    bloque: 'Set', pieza: 'brick', piezas: 'bricks',
+    laboratorio: 'Laboratorio', proyecto: 'Proyecto final', femenino: false
+  };
+
+  function nombreSeccion(s) {
+    return s.tipo === 'bloque' ? VOCAB.bloque + ' ' + s.numero
+      : s.tipo === 'proyecto' ? VOCAB.proyecto : VOCAB.laboratorio;
+  }
+
+  function bricks(s) {
+    return s.items.map(function (it) {
+      var hecho = hechos.has(clave(s, it));
+      return '<span class="brick' + (hecho ? ' puesto' : '') + '" title="' + esc(it.codigo + ' · ' + it.titulo) + (hecho ? ' (completado)' : '') + '"></span>';
+    }).join('');
+  }
+
   function pintarMapa(p) {
     var ol = document.getElementById('mapa');
+    var sig = siguientePaso(p);
     ol.innerHTML = '';
     secciones.forEach(function (s) {
       var d = p.info[s.id];
       var esBloque = s.tipo === 'bloque';
       var hecho = d.estado === 'completo' || d.estado === 'superado';
-      var nombre = esBloque ? 'Bloque ' + s.numero : (s.tipo === 'proyecto' ? 'Proyecto' : 'Laboratorio');
-      var dato = esBloque ? d.hechos + '/' + d.total : (d.estado === 'superado' ? 'Superado' : d.estado === 'disponible' ? 'Disponible' : 'Bloqueado');
+      var aqui = sig && sig.seccion.id === s.id;
+      var dato = esBloque ? d.hechos + ' de ' + d.total + ' ' + VOCAB.piezas
+        : d.estado === 'superado' ? 'Superado' : d.estado === 'disponible' ? 'Disponible' : 'Bloqueado';
       ol.appendChild(el(
-        '<li class="c-' + s.color + (esBloque ? '' : ' control') + '"><a href="#sec-' + s.id + '" title="' + esc(s.titulo) + '">' +
-          '<span class="mapa-icono">' + ico(esBloque ? s.icono : (d.estado === 'bloqueado' ? 'lock' : s.icono)) +
-            (hecho ? '<span class="marca-hecho">' + ico('circle-check-big') + '</span>' : '') + '</span>' +
-          '<span class="mapa-nombre">' + nombre + '</span>' +
-          '<span class="mapa-corto">' + esc(s.corto || '') + '</span>' +
-          (esBloque ? '<span class="barrita"><i style="width:' + (100 * d.hechos / d.total) + '%"></i></span>' : '') +
-          '<span class="mapa-dato">' + dato + '</span>' +
-        '</a></li>'));
+        '<li class="estacion c-' + s.color + (esBloque ? '' : ' control') + (hecho ? ' hecha' : '') + (aqui ? ' aqui' : '') + '">' +
+          '<a href="#sec-' + s.id + '" aria-label="' + esc(nombreSeccion(s) + ': ' + s.titulo + '. ' + dato) + '">' +
+            '<span class="pila">' + bricks(s) + (aqui ? '<span class="pin">Estás aquí</span>' : '') + '</span>' +
+            '<span class="poste" aria-hidden="true">' + ico(hecho ? 'check' : (!esBloque && d.estado === 'bloqueado' ? 'lock' : s.icono)) + '</span>' +
+            '<span class="rotulo"><span class="rotulo-nombre">' + nombreSeccion(s) + '</span>' +
+            '<span class="rotulo-corto">' + esc(s.corto || '') + '</span>' +
+            '<span class="rotulo-dato">' + dato + '</span></span>' +
+          '</a></li>'));
     });
   }
 
@@ -150,25 +170,25 @@
     secciones.forEach(function (s) {
       var d = p.info[s.id];
       var esBloque = s.tipo === 'bloque';
-      var etiqueta = esBloque ? 'Bloque ' + s.numero + ' · ' + plural(d.total, 'cuaderno', 'cuadernos')
-        : 'Punto de control · ' + (s.tipo === 'proyecto' ? 'Proyecto' : 'Laboratorio');
+      var etiqueta = esBloque ? nombreSeccion(s) + ' · ' + plural(d.total, VOCAB.pieza, VOCAB.piezas)
+        : 'Punto de control · ' + nombreSeccion(s);
       var abierta = abiertas ? abiertas.has(s.id) : (sig && sig.seccion.id === s.id);
 
       var lado = esBloque
         ? '<span class="contador">' + d.hechos + ' <small>de ' + d.total + '</small></span>' +
-          '<span class="barra-progreso" role="progressbar" aria-label="Progreso del bloque ' + s.numero + '" aria-valuemin="0" aria-valuemax="' + d.total + '" aria-valuenow="' + d.hechos + '"><i style="width:' + (100 * d.hechos / d.total) + '%"></i></span>'
+          '<span class="barra-progreso" role="progressbar" aria-label="Progreso de ' + nombreSeccion(s) + '" aria-valuemin="0" aria-valuemax="' + d.total + '" aria-valuenow="' + d.hechos + '"><i style="width:' + (100 * d.hechos / d.total) + '%"></i></span>'
         : '<span class="estado ' + d.estado + '">' + TEXTO_ESTADO[d.estado][0] + '</span>';
 
       var aviso = '';
       if (esBloque && d.estado === 'espera') {
-        aviso = '<div class="aviso">' + ico('flag') + '<span>Antes de empezar este bloque, supera el <a href="#sec-' + d.bloqueadoPor.id + '">' + esc(d.bloqueadoPor.titulo.toLowerCase()) + '</a>. Puedes consultar los cuadernos, pero te recomendamos seguir el orden.</span></div>';
+        aviso = '<div class="aviso">' + ico('flag') + '<span>Antes de empezar ' + (VOCAB.femenino ? 'esta ' : 'este ') + VOCAB.bloque.toLowerCase() + ', supera el <a href="#sec-' + d.bloqueadoPor.id + '">' + esc(d.bloqueadoPor.titulo.toLowerCase()) + '</a>. Puedes consultar los cuadernos, pero te recomendamos seguir el orden.</span></div>';
       } else if (!esBloque) {
         if (d.estado === 'bloqueado') {
           aviso = '<div class="aviso">' + ico('lock') + '<span>Se desbloquea cuando completes los bloques anteriores. Te ' + (d.faltanPrevios === 1 ? 'falta 1 cuaderno' : 'faltan ' + d.faltanPrevios + ' cuadernos') + '.</span></div>';
         } else if (d.estado === 'disponible') {
           aviso = '<div class="aviso ok">' + ico('lock-open') + '<span>¡Ya puedes hacerlo! Elige ' + (d.requiere === 1 ? 'un caso' : d.requiere + ' casos') + ' y márcalo cuando lo termines para seguir avanzando.</span></div>';
         } else {
-          aviso = '<div class="aviso ok">' + ico('circle-check-big') + '<span>Punto de control superado: puedes continuar con el siguiente bloque.</span></div>';
+          aviso = '<div class="aviso ok">' + ico('circle-check-big') + '<span>Punto de control superado: puedes continuar con ' + (VOCAB.femenino ? 'la siguiente ' : 'el siguiente ') + VOCAB.bloque.toLowerCase() + '.</span></div>';
         }
       }
 
