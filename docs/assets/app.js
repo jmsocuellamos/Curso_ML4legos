@@ -98,8 +98,8 @@
   // ---------- Pintado ----------
   // Vocabulario de construcción: cambiar aquí para renombrar en toda la web
   var VOCAB = window.VOCAB_CURSO || {
-    bloque: 'Construcción', pieza: 'brick', piezas: 'bricks',
-    laboratorio: 'Laboratorio', proyecto: 'Proyecto final', femenino: true
+    bloque: 'Set', pieza: 'brick', piezas: 'bricks',
+    laboratorio: 'Laboratorio', proyecto: 'Proyecto final', femenino: false
   };
 
   function nombreSeccion(s) {
