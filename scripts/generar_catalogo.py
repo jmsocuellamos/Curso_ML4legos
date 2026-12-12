@@ -55,10 +55,11 @@ ESTRUCTURA = [
          resumen="IA responsable y cómo poner tus modelos en producción con Streamlit, Gradio y Dash.",
          recursos=[("Bloque 06*", "streamlit_colab_ngrok*"),
                    ("Laboratorios de casos prácticos/Aprendizaje no supervisado", "LAB06*")]),
-    dict(id="proy", corto="Core Analytics", tipo="proyecto", carpeta="Proyectos Core analytics", patron="*.ipynb", requiere=1,
+    dict(id="proy", corto="Core Analytics", tipo="proyecto", carpeta="Proyectos Core analytics", patron="*.csv", requiere=1,
+         dosier="*.ipynb", recursos=[("Proyectos Core analytics", "*.ipynb"), ("Proyectos Core analytics", "*.docx")],
          icono="trophy", color="rose",
          titulo="Proyecto final: Core Analytics",
-         resumen="Resuelve un encargo de cliente de principio a fin con los datos del dosier."),
+         resumen="Resuelve un encargo de cliente de principio a fin. Cada brick es un encargo del dosier, con su banco de datos."),
 ]
 
 
@@ -124,9 +125,10 @@ def item(ruta, tipo):
     url = quote(ruta)
     return dict(
         id=cod.lower(), codigo=cod, tipo=tipo,
-        titulo=titulo_de(nb) or nombre.rsplit(".", 1)[0],
+        titulo=titulo_de(nb) or ("Dosier de encargos (documento Word)" if nombre.endswith(".docx")
+                                  else nombre.rsplit(".", 1)[0]),
         archivo=nfc(ruta),
-        colab=f"https://colab.research.google.com/github/{REPO}/blob/{RAMA}/{url}",
+        colab=f"https://colab.research.google.com/github/{REPO}/blob/{RAMA}/{url}" if nb else None,
         github=f"https://github.com/{REPO}/blob/{RAMA}/{url}",
         ml4legos=usa_ml4legos(nb),
         dificultad=DIFICULTAD.get(cod),
@@ -134,16 +136,39 @@ def item(ruta, tipo):
     )
 
 
+def encargos(ruta_dosier):
+    """Nombre de cada encargo según el índice del dosier: {archivo.csv: (código, título)}."""
+    nb = leer(ruta_dosier) or {}
+    texto = "".join("".join(c["source"]) for c in nb.get("cells", []) if c.get("cell_type") == "markdown")
+    return {m.group(3): (m.group(1), m.group(2).strip()) for m in
+            re.finditer(r"\[([A-Z]*-?\d+) · ([^\]]+)\]\([^)]*\) · `([^`]+\.csv)`", texto)}
+
+
+def item_csv(ruta, nombres):
+    nombre = nfc(os.path.basename(ruta))
+    cod, titulo = nombres.get(nombre, (nombre.split("_")[0], nombre.rsplit(".", 1)[0]))
+    url = quote(ruta)
+    return dict(id=cod.lower(), codigo=cod, tipo="proyecto", titulo=titulo, archivo=nfc(ruta),
+                colab=None, github=f"https://github.com/{REPO}/blob/{RAMA}/{url}",
+                ml4legos=False, dificultad=DIFICULTAD.get(cod), sin_extension=False)
+
+
 secciones = []
 for s in ESTRUCTURA:
     s = dict(s)
     recursos = [p for c, pat in s.pop("recursos", []) for p in buscar(c, pat)]
-    rutas = [p for p in buscar(s.pop("carpeta"), s.pop("patron", "*"))
-             if p not in recursos and (p.endswith(".ipynb") or leer(p))]
+    s_carpeta = s.pop("carpeta")
+    rutas = [p for p in buscar(s_carpeta, s.pop("patron", "*"))
+             if p not in recursos and (p.endswith((".ipynb", ".csv")) or leer(p))]
     s["carpeta_url"] = (f"https://github.com/{REPO}/tree/{RAMA}/" + quote(rutas[0].rsplit("/", 1)[0])
                         if rutas and s["tipo"] != "bloque" else None)
     tipo_item = {"bloque": "cuaderno", "laboratorio": "laboratorio", "proyecto": "proyecto"}[s["tipo"]]
-    s["items"] = [item(p, tipo_item) for p in rutas]
+    dosier = s.pop("dosier", None)
+    if dosier:  # proyecto: un brick por encargo (CSV) del dosier
+        nombres = encargos(buscar(s_carpeta, dosier)[0])
+        s["items"] = [item_csv(p, nombres) for p in rutas]
+    else:
+        s["items"] = [item(p, tipo_item) for p in rutas]
     s["recursos"] = [item(p, "recurso") for p in recursos]
     secciones.append(s)
 

@@ -725,13 +725,147 @@ window.CURSO = {
    "icono": "trophy",
    "color": "rose",
    "titulo": "Proyecto final: Core Analytics",
-   "resumen": "Resuelve un encargo de cliente de principio a fin con los datos del dosier.",
+   "resumen": "Resuelve un encargo de cliente de principio a fin. Cada brick es un encargo del dosier, con su banco de datos.",
    "carpeta_url": "https://github.com/jmsocuellamos/Curso_ML4legos/tree/main/Proyectos%20Core%20analytics",
    "items": [
     {
+     "id": "01",
+     "codigo": "01",
+     "tipo": "proyecto",
+     "titulo": "Consorcio de Atención Primaria Vega Norte",
+     "archivo": "Proyectos Core analytics/01_salud_pacientes.csv",
+     "colab": null,
+     "github": "https://github.com/jmsocuellamos/Curso_ML4legos/blob/main/Proyectos%20Core%20analytics/01_salud_pacientes.csv",
+     "ml4legos": false,
+     "dificultad": null,
+     "sin_extension": false
+    },
+    {
+     "id": "02",
+     "codigo": "02",
+     "tipo": "proyecto",
+     "titulo": "Cooperativa Agraria San Isidro",
+     "archivo": "Proyectos Core analytics/02_agricultura_parcelas.csv",
+     "colab": null,
+     "github": "https://github.com/jmsocuellamos/Curso_ML4legos/blob/main/Proyectos%20Core%20analytics/02_agricultura_parcelas.csv",
+     "ml4legos": false,
+     "dificultad": null,
+     "sin_extension": false
+    },
+    {
+     "id": "03",
+     "codigo": "03",
+     "tipo": "proyecto",
+     "titulo": "Observatorio de Inclusión Financiera Meridiano",
+     "archivo": "Proyectos Core analytics/03_economia_hogares.csv",
+     "colab": null,
+     "github": "https://github.com/jmsocuellamos/Curso_ML4legos/blob/main/Proyectos%20Core%20analytics/03_economia_hogares.csv",
+     "ml4legos": false,
+     "dificultad": null,
+     "sin_extension": false
+    },
+    {
+     "id": "04",
+     "codigo": "04",
+     "tipo": "proyecto",
+     "titulo": "Agencia Regional de Medio Ambiente (ARMA)",
+     "archivo": "Proyectos Core analytics/04_medioambiente_estaciones.csv",
+     "colab": null,
+     "github": "https://github.com/jmsocuellamos/Curso_ML4legos/blob/main/Proyectos%20Core%20analytics/04_medioambiente_estaciones.csv",
+     "ml4legos": false,
+     "dificultad": null,
+     "sin_extension": false
+    },
+    {
+     "id": "05",
+     "codigo": "05",
+     "tipo": "proyecto",
+     "titulo": "Instituto de Biodiversidad y Museo de Ciencias Naturales",
+     "archivo": "Proyectos Core analytics/05_biologia_morfometria.csv",
+     "colab": null,
+     "github": "https://github.com/jmsocuellamos/Curso_ML4legos/blob/main/Proyectos%20Core%20analytics/05_biologia_morfometria.csv",
+     "ml4legos": false,
+     "dificultad": null,
+     "sin_extension": false
+    },
+    {
+     "id": "su-01",
+     "codigo": "SU-01",
+     "tipo": "proyecto",
+     "titulo": "Dirección de Atención Primaria Vega Norte",
+     "archivo": "Proyectos Core analytics/SU01_salud_diabetes.csv",
+     "colab": null,
+     "github": "https://github.com/jmsocuellamos/Curso_ML4legos/blob/main/Proyectos%20Core%20analytics/SU01_salud_diabetes.csv",
+     "ml4legos": false,
+     "dificultad": null,
+     "sin_extension": false
+    },
+    {
+     "id": "su-02",
+     "codigo": "SU-02",
+     "tipo": "proyecto",
+     "titulo": "ARMA, Servicio de Calidad del Aire",
+     "archivo": "Proyectos Core analytics/SU02_medioambiente_ozono.csv",
+     "colab": null,
+     "github": "https://github.com/jmsocuellamos/Curso_ML4legos/blob/main/Proyectos%20Core%20analytics/SU02_medioambiente_ozono.csv",
+     "ml4legos": false,
+     "dificultad": null,
+     "sin_extension": false
+    },
+    {
+     "id": "su-03",
+     "codigo": "SU-03",
+     "tipo": "proyecto",
+     "titulo": "Autoridad Portuaria",
+     "archivo": "Proyectos Core analytics/SU03_biologia_invasora.csv",
+     "colab": null,
+     "github": "https://github.com/jmsocuellamos/Curso_ML4legos/blob/main/Proyectos%20Core%20analytics/SU03_biologia_invasora.csv",
+     "ml4legos": false,
+     "dificultad": null,
+     "sin_extension": false
+    },
+    {
+     "id": "su-04",
+     "codigo": "SU-04",
+     "tipo": "proyecto",
+     "titulo": "Financiera Castnor",
+     "archivo": "Proyectos Core analytics/SU04_economia_impago.csv",
+     "colab": null,
+     "github": "https://github.com/jmsocuellamos/Curso_ML4legos/blob/main/Proyectos%20Core%20analytics/SU04_economia_impago.csv",
+     "ml4legos": false,
+     "dificultad": null,
+     "sin_extension": false
+    },
+    {
+     "id": "su-05",
+     "codigo": "SU-05",
+     "tipo": "proyecto",
+     "titulo": "Cooperativa Agraria San Isidro y Agroseguro",
+     "archivo": "Proyectos Core analytics/SU05_agricultura_plaga.csv",
+     "colab": null,
+     "github": "https://github.com/jmsocuellamos/Curso_ML4legos/blob/main/Proyectos%20Core%20analytics/SU05_agricultura_plaga.csv",
+     "ml4legos": false,
+     "dificultad": null,
+     "sin_extension": false
+    },
+    {
+     "id": "su-06",
+     "codigo": "SU-06",
+     "tipo": "proyecto",
+     "titulo": "Hospital Universitario Costa",
+     "archivo": "Proyectos Core analytics/SU06_salud_reingreso.csv",
+     "colab": null,
+     "github": "https://github.com/jmsocuellamos/Curso_ML4legos/blob/main/Proyectos%20Core%20analytics/SU06_salud_reingreso.csv",
+     "ml4legos": false,
+     "dificultad": null,
+     "sin_extension": false
+    }
+   ],
+   "recursos": [
+    {
      "id": "core",
      "codigo": "CORE",
-     "tipo": "proyecto",
+     "tipo": "recurso",
      "titulo": "Core Analytics — Dosier de encargos de cliente",
      "archivo": "Proyectos Core analytics/core_analytics_encargos.ipynb",
      "colab": "https://colab.research.google.com/github/jmsocuellamos/Curso_ML4legos/blob/main/Proyectos%20Core%20analytics/core_analytics_encargos.ipynb",
@@ -739,9 +873,20 @@ window.CURSO = {
      "ml4legos": false,
      "dificultad": null,
      "sin_extension": false
+    },
+    {
+     "id": "core",
+     "codigo": "CORE",
+     "tipo": "recurso",
+     "titulo": "Dosier de encargos (documento Word)",
+     "archivo": "Proyectos Core analytics/core-analytics-dosier-encargos.docx",
+     "colab": null,
+     "github": "https://github.com/jmsocuellamos/Curso_ML4legos/blob/main/Proyectos%20Core%20analytics/core-analytics-dosier-encargos.docx",
+     "ml4legos": false,
+     "dificultad": null,
+     "sin_extension": true
     }
-   ],
-   "recursos": []
+   ]
   }
  ]
 };

@@ -158,8 +158,10 @@
           (it.ml4legos ? '<span class="chip chip-ml4legos">' + ico('sparkles') + ' ML4legos</span>' : '') + '</div>' +
       '</div>' +
       '<div class="acciones">' +
-        '<a class="boton colab" href="' + esc(it.colab) + '" target="_blank" rel="noopener">' + ico('play') + ' Abrir en Colab</a>' +
-        '<a class="boton github" href="' + esc(it.github) + '" target="_blank" rel="noopener" title="Ver en GitHub" aria-label="Ver ' + esc(it.codigo) + ' en GitHub">' + ico('code-xml') + '</a>' +
+        (it.colab
+          ? '<a class="boton colab" href="' + esc(it.colab) + '" target="_blank" rel="noopener">' + ico('play') + ' Abrir en Colab</a>' +
+            '<a class="boton github" href="' + esc(it.github) + '" target="_blank" rel="noopener" title="Ver en GitHub" aria-label="Ver ' + esc(it.codigo) + ' en GitHub">' + ico('code-xml') + '</a>'
+          : '<a class="boton colab" href="' + esc(it.github) + '" target="_blank" rel="noopener">' + ico('download') + ' Ver datos</a>') +
       '</div>' +
     '</li>';
   }
@@ -198,7 +200,7 @@
         ? '<div class="apoyo"><h4>' + ico('package') + ' Material de apoyo</h4><ul>' +
           s.recursos.map(function (r) {
             return '<li><span>' + esc(r.titulo) + '</span><span class="acciones">' +
-              '<a class="boton colab" href="' + esc(r.colab) + '" target="_blank" rel="noopener">' + ico('play') + ' Abrir en Colab</a>' +
+              (r.colab ? '<a class="boton colab" href="' + esc(r.colab) + '" target="_blank" rel="noopener">' + ico('play') + ' Abrir en Colab</a>' : '') +
               '<a class="boton github" href="' + esc(r.github) + '" target="_blank" rel="noopener" title="Ver en GitHub" aria-label="Ver en GitHub">' + ico('code-xml') + '</a></span></li>';
           }).join('') + '</ul></div>'
         : '';
