@@ -246,7 +246,8 @@ details[open] .chevron { transform: rotate(180deg); }
 .pie-seccion { display: flex; flex-wrap: wrap; gap: .5rem 1rem; align-items: center; margin: 0 1.4rem 1.2rem 1.6rem; color: var(--texto-suave); font-size: 1rem; }
 
 /* ---------- Cómo funciona ---------- */
-.pasos { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 1rem; }
+.pasos { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
+@media (max-width: 700px) { .pasos { grid-template-columns: 1fr; } }
 .pasos li { background: var(--superficie); border: 1px solid var(--borde); border-radius: var(--radio); padding: 1.3rem; box-shadow: var(--sombra); }
 .paso-icono { display: grid; place-items: center; width: 50px; height: 50px; border-radius: 14px; background: var(--primario-suave); color: var(--primario); margin-bottom: .8rem; }
 .paso-icono .ico { width: 26px; height: 26px; }
