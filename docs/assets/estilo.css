@@ -409,3 +409,6 @@ details[open] .chevron { transform: rotate(180deg); }
 .brick-boton { width: 36px; height: 20px; border-radius: 3px; }
 .brick-boton::before, .brick-boton::after { top: -6px; width: 10px; height: 5px; }
 .brick-boton::before { left: 4px; } .brick-boton::after, .marcar[aria-pressed="true"] .brick-boton::after { right: 4px; }
+
+/* Textos que van directamente sobre el mosaico: color pleno para leerse mejor */
+.entradilla, .entradilla-2, .ayuda, .pie { color: var(--texto); }
