@@ -393,3 +393,9 @@ details[open] .chevron { transform: rotate(180deg); }
 .marcar[aria-pressed="true"] .brick-boton::after { right: 6px; }
 .brick-boton::before, .brick-boton::after { border-style: solid; border-width: 2px; border-color: color-mix(in srgb, var(--acento, var(--primario)) 60%, transparent); border-bottom: 0; }
 .marcar[aria-pressed="true"] .brick-boton::before, .marcar[aria-pressed="true"] .brick-boton::after { border-color: color-mix(in srgb, var(--acento, var(--primario)) 70%, #000); }
+
+/* Enlace para volver al mapa desde cada bloque */
+.volver { display: flex; justify-content: flex-end; margin: 0 1.4rem 1.1rem 1.6rem; }
+.volver a { display: inline-flex; align-items: center; gap: .45rem; padding: .45rem .9rem; border-radius: 10px; font-weight: 700; font-size: 1rem;
+  text-decoration: none; color: var(--acento, var(--primario)); background: var(--acento-suave, var(--primario-suave)); }
+.volver a:hover { filter: brightness(.96); text-decoration: underline; }
