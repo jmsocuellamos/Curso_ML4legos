@@ -36,3 +36,7 @@ Ejecútalo cada vez que añadas, renombres o actualices cuadernos y sube el `cur
 | `data/curso.js` | Catálogo generado: no editar a mano |
 
 El progreso de cada estudiante se guarda en su navegador (`localStorage`); no hay cuentas ni servidor. Desde la propia web puede descargar una copia y cargarla en otro ordenador.
+
+## Caché del navegador
+
+GitHub Pages deja que los navegadores guarden CSS y JS unos 10 minutos. Para que un cambio se vea al momento, `index.html` enlaza los recursos con `?v=AAAAMMDDhhmm`: cambia ese número en las cuatro líneas cada vez que modifiques `estilo.css`, `app.js`, `iconos.js` o `curso.js`.
