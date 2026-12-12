@@ -98,20 +98,13 @@
   // ---------- Pintado ----------
   // Vocabulario de construcción: cambiar aquí para renombrar en toda la web
   var VOCAB = window.VOCAB_CURSO || {
-    bloque: 'Set', pieza: 'brick', piezas: 'bricks',
+    bloque: 'Bloque', pieza: 'brick', piezas: 'bricks',
     laboratorio: 'Laboratorio', proyecto: 'Proyecto final', femenino: false
   };
 
   function nombreSeccion(s) {
     return s.tipo === 'bloque' ? VOCAB.bloque + ' ' + s.numero
       : s.tipo === 'proyecto' ? VOCAB.proyecto : VOCAB.laboratorio;
-  }
-
-  function bricks(s) {
-    return s.items.map(function (it) {
-      var hecho = hechos.has(clave(s, it));
-      return '<span class="brick' + (hecho ? ' puesto' : '') + '" title="' + esc(it.codigo + ' · ' + it.titulo) + (hecho ? ' (completado)' : '') + '"></span>';
-    }).join('');
   }
 
   function pintarMapa(p) {
@@ -123,17 +116,23 @@
       var esBloque = s.tipo === 'bloque';
       var hecho = d.estado === 'completo' || d.estado === 'superado';
       var aqui = sig && sig.seccion.id === s.id;
-      var dato = esBloque ? d.hechos + ' de ' + d.total + ' ' + VOCAB.piezas
-        : d.estado === 'superado' ? 'Superado' : d.estado === 'disponible' ? 'Disponible' : 'Bloqueado';
+      var piezas = s.items.map(function (it) {
+        var puesto = hechos.has(clave(s, it));
+        return '<span class="mini-brick' + (puesto ? ' puesto' : '') + '" title="' + esc(it.codigo + ' · ' + it.titulo) + '"></span>';
+      }).join('');
+      var resumen = esBloque || d.estado === 'superado'
+        ? d.hechos + ' de ' + d.total + ' completados'
+        : (d.estado === 'disponible' ? 'Disponible · ' : 'Bloqueado · ') + 'completa ' + (d.requiere === 1 ? '1 caso' : d.requiere + ' casos');
       ol.appendChild(el(
-        '<li class="estacion c-' + s.color + (esBloque ? '' : ' control') + (hecho ? ' hecha' : '') + (aqui ? ' aqui' : '') + '">' +
-          '<a href="#sec-' + s.id + '" aria-label="' + esc(nombreSeccion(s) + ': ' + s.titulo + '. ' + dato) + '">' +
-            '<span class="pila">' + bricks(s) + (aqui ? '<span class="pin">Estás aquí</span>' : '') + '</span>' +
-            '<span class="poste" aria-hidden="true">' + ico(hecho ? 'check' : (!esBloque && d.estado === 'bloqueado' ? 'lock' : s.icono)) + '</span>' +
-            '<span class="rotulo"><span class="rotulo-nombre">' + nombreSeccion(s) + '</span>' +
-            '<span class="rotulo-corto">' + esc(s.corto || '') + '</span>' +
-            '<span class="rotulo-dato">' + dato + '</span></span>' +
-          '</a></li>'));
+        '<li class="parada c-' + s.color + (esBloque ? '' : ' control') + (hecho ? ' hecha' : '') + (aqui ? ' aqui' : '') + '">' +
+          '<a href="#sec-' + s.id + '" data-ir="' + s.id + '" aria-label="' + esc(nombreSeccion(s) + ': ' + s.titulo + '. ' + resumen) + '">' +
+            '<span class="parada-icono">' + ico(hecho ? 'check' : (!esBloque && d.estado === 'bloqueado' ? 'lock' : s.icono)) + '</span>' +
+            '<span class="parada-texto"><span class="parada-num">' + (esBloque ? nombreSeccion(s) : 'Punto de control') + (aqui ? ' · <em>Estás aquí</em>' : '') + '</span>' +
+            '<span class="parada-titulo">' + esc(s.titulo) + '</span></span>' +
+            '<span class="parada-bricks" aria-hidden="true"><span class="fila-bricks">' + piezas + '</span>' +
+            '<span class="parada-dato">' + resumen + '</span></span>' +
+          '</a>' +
+        '</li>'));
     });
   }
 
@@ -149,15 +148,17 @@
     var k = clave(s, it), hecho = hechos.has(k);
     var etiquetaMarcar = (hecho ? 'Desmarcar ' : 'Marcar como completado: ') + it.codigo + ' ' + it.titulo;
     return '<li class="cuaderno' + (hecho ? ' hecho' : '') + '" id="it-' + esc(k.replace('/', '-')) + '">' +
-      '<button class="marcar" type="button" data-clave="' + esc(k) + '" aria-pressed="' + hecho + '" aria-label="' + esc(etiquetaMarcar) + '" title="' + (hecho ? 'Completado. Pulsa para desmarcar' : 'Marcar como completado') + '">' + ico('circle-check-big') + '</button>' +
+      '<button class="marcar" type="button" data-clave="' + esc(k) + '" aria-pressed="' + hecho + '" aria-label="' + esc(etiquetaMarcar) + '" title="' + (hecho ? 'Completado. Pulsa para desmarcar' : 'Marcar como completado') + '"><span class="brick-boton" aria-hidden="true"></span></button>' +
       '<span class="codigo">' + esc(it.codigo) + '</span>' +
       '<div><div class="cuaderno-titulo">' + esc(it.titulo) + '</div>' +
         '<div class="cuaderno-meta">' + (esControl ? '' : estrellas(it.dificultad)) +
           (it.ml4legos ? '<span class="chip chip-ml4legos">' + ico('sparkles') + ' ML4legos</span>' : '') + '</div>' +
       '</div>' +
       '<div class="acciones">' +
-        '<a class="boton colab" href="' + esc(it.colab) + '" target="_blank" rel="noopener">' + ico('play') + ' Abrir en Colab</a>' +
-        '<a class="boton github" href="' + esc(it.github) + '" target="_blank" rel="noopener" title="Ver en GitHub" aria-label="Ver ' + esc(it.codigo) + ' en GitHub">' + ico('code-xml') + '</a>' +
+        (it.colab
+          ? '<a class="boton colab" href="' + esc(it.colab) + '" target="_blank" rel="noopener">' + ico('play') + ' Abrir en Colab</a>' +
+            '<a class="boton github" href="' + esc(it.github) + '" target="_blank" rel="noopener" title="Ver en GitHub" aria-label="Ver ' + esc(it.codigo) + ' en GitHub">' + ico('code-xml') + '</a>'
+          : '<a class="boton colab" href="' + esc(it.github) + '" target="_blank" rel="noopener">' + ico('download') + ' Ver datos</a>') +
       '</div>' +
     '</li>';
   }
@@ -196,7 +197,7 @@
         ? '<div class="apoyo"><h4>' + ico('package') + ' Material de apoyo</h4><ul>' +
           s.recursos.map(function (r) {
             return '<li><span>' + esc(r.titulo) + '</span><span class="acciones">' +
-              '<a class="boton colab" href="' + esc(r.colab) + '" target="_blank" rel="noopener">' + ico('play') + ' Abrir en Colab</a>' +
+              (r.colab ? '<a class="boton colab" href="' + esc(r.colab) + '" target="_blank" rel="noopener">' + ico('play') + ' Abrir en Colab</a>' : '') +
               '<a class="boton github" href="' + esc(r.github) + '" target="_blank" rel="noopener" title="Ver en GitHub" aria-label="Ver en GitHub">' + ico('code-xml') + '</a></span></li>';
           }).join('') + '</ul></div>'
         : '';

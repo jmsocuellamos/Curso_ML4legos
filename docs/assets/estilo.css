@@ -339,47 +339,57 @@ details[open] .chevron { transform: rotate(180deg); }
 .profesor-contacto li { display: flex; align-items: center; gap: .6rem; }
 .orcid { display: grid; place-items: center; width: 1.3em; height: 1.3em; border-radius: 50%; background: #a6ce39; color: #fff; font: 700 .7rem var(--fuente); }
 
-/* ---------- Mapa: carretera con estaciones y bricks ---------- */
-.carretera-marco { overflow-x: auto; padding: .5rem 0 1rem; scrollbar-width: thin; }
-.carretera { --alto-pila: 92px; list-style: none; margin: 0; padding: 0 1rem; position: relative; display: grid; grid-template-columns: repeat(9, minmax(116px, 1fr)); min-width: 1080px; }
-.carretera::before { /* asfalto */
-  content: ""; position: absolute; left: 0; right: 0; top: calc(var(--alto-pila) + 2.2rem + 6px); height: 34px; border-radius: 17px;
-  background: #3b4157; box-shadow: inset 0 3px 0 rgba(255,255,255,.08), 0 6px 14px rgba(20,24,50,.15); }
-.carretera::after { /* línea discontinua */
-  content: ""; position: absolute; left: 22px; right: 22px; top: calc(var(--alto-pila) + 2.2rem + 22px); height: 3px;
-  background: repeating-linear-gradient(90deg, #f8e38a 0 18px, transparent 18px 34px); }
-[data-tema="oscuro"] .carretera::before { background: #2a3046; }
-.estacion { position: relative; z-index: 1; }
-.estacion > a { display: flex; flex-direction: column; align-items: center; text-decoration: none; color: var(--texto); padding-top: 2.2rem; border-radius: var(--radio-s); }
-.estacion > a:hover .poste { transform: scale(1.08); }
-.estacion > a:hover .rotulo { box-shadow: var(--sombra-fuerte); }
+/* ---------- Mapa: un bloque por fila con sus bricks a la derecha ---------- */
+.carretera-marco { padding: .25rem 0 .5rem; }
+.carretera { list-style: none; margin: 0; padding: 0; display: grid; gap: .6rem; position: relative; }
+.carretera::before { content: ""; position: absolute; left: 30px; top: 20px; bottom: 20px; width: 3px; border-radius: 3px; background: var(--borde); }
+.parada { position: relative; }
+.parada > a { display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: 1rem; padding: .7rem 1.1rem .7rem .7rem; border-radius: 14px;
+  background: var(--superficie); border: 1px solid var(--borde); border-left: 5px solid var(--acento); box-shadow: var(--sombra);
+  color: var(--texto); text-decoration: none; transition: box-shadow .15s, transform .15s; }
+.parada > a:hover { box-shadow: var(--sombra-fuerte); transform: translateX(3px); color: var(--texto); }
+.parada.control > a { border-style: dashed; border-left-style: solid; background: linear-gradient(100deg, var(--acento-suave), var(--superficie) 45%); }
+.parada.aqui > a { outline: 3px solid var(--acento); outline-offset: 2px; }
+.parada-icono { display: grid; place-items: center; width: 42px; height: 42px; flex: none; border-radius: 11px; background: var(--acento-suave); color: var(--acento); position: relative; z-index: 1; }
+.parada-icono .ico { width: 22px; height: 22px; }
+.parada.hecha .parada-icono { background: var(--acento); color: #fff; }
+[data-tema="oscuro"] .parada.hecha .parada-icono { color: #0f1222; }
+.parada.control .parada-icono { border-radius: 50%; }
+.parada-texto { display: flex; flex-direction: column; line-height: 1.25; min-width: 0; }
+.parada-num { font-family: var(--fuente-titulos); font-weight: 600; font-size: .8rem; text-transform: uppercase; letter-spacing: .06em; color: var(--acento); }
+.parada-num em { font-style: normal; color: var(--primario); }
+.parada-titulo { font-weight: 700; font-size: 1.08rem; }
+.parada-bricks { display: flex; flex-direction: column; align-items: flex-end; gap: .3rem; }
+.fila-bricks { display: flex; flex-wrap: wrap; justify-content: flex-end; max-width: 330px; row-gap: 9px; padding-top: 6px; }
+.parada-dato { font-size: .88rem; color: var(--texto-suave); white-space: nowrap; }
+.mini-brick { position: relative; width: 26px; height: 15px; border-radius: 3px; flex: none;
+  background: color-mix(in srgb, var(--acento) 10%, var(--superficie)); border: 1.5px dashed color-mix(in srgb, var(--acento) 60%, transparent); }
+.mini-brick::before, .mini-brick::after { content: ""; position: absolute; top: -5px; width: 7px; height: 3.5px; border-radius: 2px 2px 0 0;
+  background: inherit; border: 1.5px solid color-mix(in srgb, var(--acento) 60%, transparent); border-bottom: 0; }
+.mini-brick::before { left: 3px; } .mini-brick::after { right: 3px; }
+.mini-brick.puesto, .mini-brick.puesto::before, .mini-brick.puesto::after { background: var(--acento); border-style: solid; border-color: color-mix(in srgb, var(--acento) 70%, #000); }
+.mini-brick.puesto { box-shadow: inset 0 -2px 0 rgba(0,0,0,.18), inset 0 2px 0 rgba(255,255,255,.3); }
+.mini-brick.puesto::before, .mini-brick.puesto::after { border-bottom: 0; }
+@media (max-width: 640px) {
+  .parada > a { grid-template-columns: auto 1fr; }
+  .parada-bricks { grid-column: 1 / -1; align-items: flex-start; }
+  .fila-bricks { justify-content: flex-start; max-width: none; }
+  .carretera::before { display: none; }
+}
 
-/* Pila de bricks (un brick por cuaderno) */
-.pila { height: calc(var(--alto-pila) + 2.2rem); margin-top: -2.2rem; width: 100%; display: flex; flex-wrap: wrap-reverse; align-content: flex-start; justify-content: center; gap: 7px 3px; padding: 0 8px 6px; }
-.brick { position: relative; width: 29px; height: 15px; border-radius: 3px; background: color-mix(in srgb, var(--acento) 14%, var(--superficie)); border: 2px dashed color-mix(in srgb, var(--acento) 45%, transparent); }
-.brick::before, .brick::after { content: ""; position: absolute; top: -6px; width: 8px; height: 4px; border-radius: 2px 2px 0 0; background: inherit; border: inherit; border-bottom: 0; }
-.brick::before { left: 3px; } .brick::after { right: 3px; }
-.brick.puesto { background: var(--acento); border: 2px solid color-mix(in srgb, var(--acento) 70%, #000); box-shadow: inset 0 -3px 0 rgba(0,0,0,.18), inset 0 2px 0 rgba(255,255,255,.3); }
-.brick.puesto::before, .brick.puesto::after { background: var(--acento); border-color: color-mix(in srgb, var(--acento) 70%, #000); box-shadow: inset 0 1px 0 rgba(255,255,255,.35); }
-
-/* Poste de la estación sobre la carretera */
-.poste { display: grid; place-items: center; width: 46px; height: 46px; margin: 0 0 .7rem; border-radius: 50%; background: var(--superficie); color: var(--acento); border: 4px solid var(--acento); box-shadow: 0 4px 10px rgba(20,24,50,.25); transition: transform .15s; }
-.poste .ico { width: 22px; height: 22px; }
-.estacion.hecha .poste { background: var(--acento); color: #fff; }
-[data-tema="oscuro"] .estacion.hecha .poste { color: #0f1222; }
-.estacion.control .poste { border-radius: 10px; transform: rotate(45deg); width: 40px; height: 40px; margin-top: 3px; margin-bottom: calc(.7rem + 3px); }
-.estacion.control .poste .ico { transform: rotate(-45deg); }
-.estacion.control > a:hover .poste { transform: rotate(45deg) scale(1.08); }
-
-/* Rótulo bajo la carretera */
-.rotulo { display: flex; flex-direction: column; align-items: center; text-align: center; gap: .1rem; width: calc(100% - 10px); padding: .55rem .4rem .6rem; border-radius: 12px; background: var(--superficie); border: 1px solid var(--borde); border-top: 4px solid var(--acento); box-shadow: var(--sombra); transition: box-shadow .15s; }
-.rotulo-nombre { font-family: var(--fuente-titulos); font-weight: 600; font-size: .86rem; white-space: nowrap; color: var(--acento); }
-.rotulo-corto { font-weight: 700; font-size: .98rem; line-height: 1.2; min-height: 2.4em; display: grid; place-items: center; }
-.rotulo-dato { font-size: .85rem; color: var(--texto-suave); }
-.estacion.control .rotulo { border-style: dashed; border-top-style: solid; }
-
-/* Estás aquí */
-.pin { position: relative; flex: 0 0 auto; margin: 0 20px 4px; white-space: nowrap; padding: .2rem .65rem; border-radius: 999px; background: var(--primario); color: #fff; font-weight: 700; font-size: .82rem; box-shadow: 0 4px 10px color-mix(in srgb, var(--primario) 40%, transparent); animation: rebote 2.4s ease-in-out infinite; }
-[data-tema="oscuro"] .pin { color: #0f1222; }
-.pin::after { content: ""; position: absolute; left: 50%; bottom: -5px; margin-left: -6px; border: 6px solid transparent; border-bottom: 0; border-top-color: var(--primario); }
-@keyframes rebote { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-3px); } }
+/* ---------- Botón de completado con forma de brick ---------- */
+.marcar { width: 54px; height: 44px; border: 0; border-radius: 0; background: none; padding: 10px 0 0; display: grid; place-items: end center; }
+.marcar:hover { transform: translateY(-2px); background: none; }
+.brick-boton { position: relative; display: block; width: 48px; height: 28px; border-radius: 4px;
+  background: color-mix(in srgb, var(--acento, var(--primario)) 10%, var(--superficie));
+  border: 2px dashed color-mix(in srgb, var(--acento, var(--primario)) 60%, transparent); transition: background .15s, border-color .15s; }
+.brick-boton::before, .brick-boton::after { content: ""; position: absolute; top: -8px; width: 13px; height: 6px; border-radius: 3px 3px 0 0; background: inherit; border: inherit; border-bottom: 0; }
+.brick-boton::before { left: 6px; } .brick-boton::after { right: 6px; }
+.marcar:hover .brick-boton { border-style: solid; background: color-mix(in srgb, var(--acento, var(--primario)) 30%, var(--superficie)); }
+.marcar[aria-pressed="true"] { background: none; }
+.marcar[aria-pressed="true"] .brick-boton { background: var(--acento, var(--primario)); border: 2px solid color-mix(in srgb, var(--acento, var(--primario)) 70%, #000);
+  box-shadow: inset 0 -4px 0 rgba(0,0,0,.18), inset 0 3px 0 rgba(255,255,255,.3), 0 3px 6px rgba(20,24,50,.18); }
+.marcar[aria-pressed="true"] .brick-boton::before, .marcar[aria-pressed="true"] .brick-boton::after { box-shadow: inset 0 2px 0 rgba(255,255,255,.35); }
+.marcar[aria-pressed="true"] .brick-boton::after { right: 6px; }
+.brick-boton::before, .brick-boton::after { border-style: solid; border-width: 2px; border-color: color-mix(in srgb, var(--acento, var(--primario)) 60%, transparent); border-bottom: 0; }
+.marcar[aria-pressed="true"] .brick-boton::before, .marcar[aria-pressed="true"] .brick-boton::after { border-color: color-mix(in srgb, var(--acento, var(--primario)) 70%, #000); }
