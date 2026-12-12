@@ -111,30 +111,19 @@
     var ol = document.getElementById('mapa');
     var sig = siguientePaso(p);
     ol.innerHTML = '';
-    secciones.forEach(function (s) {
+    secciones.forEach(function (s, i) {
       var d = p.info[s.id];
       var esBloque = s.tipo === 'bloque';
       var hecho = d.estado === 'completo' || d.estado === 'superado';
-      var dato = esBloque ? d.hechos + ' de ' + d.total + ' ' + VOCAB.piezas
-        : d.estado === 'superado' ? 'Superado' : d.estado === 'disponible' ? 'Disponible' : 'Bloqueado';
-      // Brick señalado con "Estás aquí": el siguiente cuaderno, o el primero del punto de control pendiente
-      var objetivo = sig && sig.seccion.id === s.id ? (sig.item || s.items[0]) : null;
-      var piezas = s.items.map(function (it) {
-        var k = clave(s, it), puesto = hechos.has(k);
-        return '<a class="brick' + (puesto ? ' puesto' : '') + (it === objetivo ? ' objetivo' : '') + '" href="#it-' + esc(k.replace('/', '-')) + '" data-ir="' + s.id + '"' +
-          ' title="' + esc(it.codigo + ' · ' + it.titulo) + (puesto ? ' (completado)' : '') + '"' +
-          ' aria-label="' + esc(it.codigo + ' ' + it.titulo + (puesto ? ', completado' : ', pendiente')) + '">' +
-          (it === objetivo ? '<span class="pin">Estás aquí</span>' : '') + '</a>';
-      }).join('');
+      var aqui = sig && sig.seccion.id === s.id;
       ol.appendChild(el(
-        '<li class="tramo c-' + s.color + (esBloque ? '' : ' control') + (hecho ? ' hecho' : '') + (objetivo ? ' actual' : '') + '">' +
-          '<a class="cartel" href="#sec-' + s.id + '" data-ir="' + s.id + '">' +
-            '<span class="poste">' + ico(hecho ? 'check' : (!esBloque && d.estado === 'bloqueado' ? 'lock' : s.icono)) + '</span>' +
-            '<span class="cartel-texto"><span class="cartel-nombre">' + nombreSeccion(s) + '</span>' +
-            '<span class="cartel-corto">' + esc(s.corto || '') + '</span>' +
-            '<span class="cartel-dato">' + dato + '</span></span>' +
+        '<li class="parada c-' + s.color + (esBloque ? '' : ' control') + (hecho ? ' hecha' : '') + (aqui ? ' aqui' : '') + '">' +
+          '<a href="#sec-' + s.id + '" data-ir="' + s.id + '">' +
+            '<span class="parada-icono">' + ico(hecho ? 'check' : s.icono) + '</span>' +
+            '<span class="parada-texto">' + (esBloque ? '<span class="parada-num">' + nombreSeccion(s) + '</span>' : '') +
+            '<span class="parada-titulo">' + esc(s.titulo) + '</span></span>' +
           '</a>' +
-          '<div class="calzada">' + piezas + '</div>' +
+          (i < secciones.length - 1 ? '<span class="parada-flecha" aria-hidden="true">' + ico('arrow-right') + '</span>' : '') +
         '</li>'));
     });
   }
@@ -151,7 +140,7 @@
     var k = clave(s, it), hecho = hechos.has(k);
     var etiquetaMarcar = (hecho ? 'Desmarcar ' : 'Marcar como completado: ') + it.codigo + ' ' + it.titulo;
     return '<li class="cuaderno' + (hecho ? ' hecho' : '') + '" id="it-' + esc(k.replace('/', '-')) + '">' +
-      '<button class="marcar" type="button" data-clave="' + esc(k) + '" aria-pressed="' + hecho + '" aria-label="' + esc(etiquetaMarcar) + '" title="' + (hecho ? 'Completado. Pulsa para desmarcar' : 'Marcar como completado') + '">' + ico('circle-check-big') + '</button>' +
+      '<button class="marcar" type="button" data-clave="' + esc(k) + '" aria-pressed="' + hecho + '" aria-label="' + esc(etiquetaMarcar) + '" title="' + (hecho ? 'Completado. Pulsa para desmarcar' : 'Marcar como completado') + '"><span class="brick-boton" aria-hidden="true"></span></button>' +
       '<span class="codigo">' + esc(it.codigo) + '</span>' +
       '<div><div class="cuaderno-titulo">' + esc(it.titulo) + '</div>' +
         '<div class="cuaderno-meta">' + (esControl ? '' : estrellas(it.dificultad)) +
