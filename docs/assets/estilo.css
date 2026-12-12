@@ -399,3 +399,6 @@ details[open] .chevron { transform: rotate(180deg); }
 .volver a { display: inline-flex; align-items: center; gap: .45rem; padding: .45rem .9rem; border-radius: 10px; font-weight: 700; font-size: 1rem;
   text-decoration: none; color: var(--acento, var(--primario)); background: var(--acento-suave, var(--primario-suave)); }
 .volver a:hover { filter: brightness(.96); text-decoration: underline; }
+.profesor-cargo { line-height: 1.5; }
+.profesor-cargo a { color: var(--texto-suave); text-decoration-color: color-mix(in srgb, var(--texto-suave) 40%, transparent); }
+.profesor-cargo a:hover { color: var(--primario); }
