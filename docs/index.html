@@ -48,7 +48,7 @@
           <p class="antetitulo"><svg class="ico"><use href="#i-sparkles"/></svg> Curso 2026-2027 · IA4LEGOS</p>
           <h1>Machine Learning con Python y <span class="resalte">ML4legos</span></h1>
           <p class="entradilla">Aprende aprendizaje automático paso a paso con cuadernos de Google Colab: del análisis exploratorio a los modelos supervisados, sus laboratorios y un proyecto final con datos reales.</p>
-          <p class="entradilla-2">Trabajaremos con <strong>ML4legos</strong>, una librería de Python creada para este curso que permite construir modelos de machine learning <strong>por piezas</strong> sobre scikit-learn, con funciones como <code>compare_models</code> inspiradas en PyCaret.</p>
+          <p class="entradilla-2">Trabajaremos con <strong>ML4legos</strong>, una librería de Python creada para este curso que permite construir modelos de machine learning <strong>por piezas</strong> sobre scikit-learn. Aunque permite trabajar con cualquier tipo de algoritmo de machine learning, en este curso nos centraremos en los modelos de clasificación y mostraremos algún ejemplo de modelo de regresión.</p>
 
           <div class="libreria" aria-labelledby="titulo-libreria">
             <div class="libreria-cabecera">
@@ -95,13 +95,16 @@
     <!-- NIVEL 2: mapa rápido de la ruta -->
     <section class="contenedor mapa-sec" aria-labelledby="titulo-mapa">
       <h2 id="titulo-mapa" class="titulo-seccion"><svg class="ico"><use href="#i-map"/></svg> Mapa del curso</h2>
-      <ol class="mapa" id="mapa"></ol>
+      <p class="ayuda">Recorre la carretera estación a estación. Cada brick es un cuaderno: se colorea cuando lo completas.</p>
+      <div class="carretera-marco">
+      <ol class="carretera" id="mapa"></ol>
+      </div>
     </section>
 
     <!-- NIVEL 2-3: bloques, cuadernos y puntos de control -->
     <section class="contenedor" id="ruta" aria-labelledby="titulo-ruta">
       <h2 id="titulo-ruta" class="titulo-seccion"><svg class="ico"><use href="#i-list-checks"/></svg> Ruta del curso</h2>
-      <p class="ayuda">Abre cada cuaderno en Colab y, cuando lo hayas trabajado, márcalo como completado. Los <strong>puntos de control</strong> (laboratorios y proyecto) te indican si puedes avanzar al siguiente bloque.</p>
+      <p class="ayuda">Cada cuaderno es un <strong>brick</strong>: ábrelo en Colab y, cuando lo hayas trabajado, márcalo como completado para colocarlo en su construcción. Los <strong>puntos de control</strong> (laboratorios y proyecto) te indican si puedes avanzar a la siguiente construcción.</p>
       <div class="ruta" id="lista-ruta"></div>
     </section>
 
@@ -111,7 +114,7 @@
         <li><span class="paso-icono"><svg class="ico"><use href="#i-play"/></svg></span><h3>1. Abre el cuaderno</h3><p>Pulsa <em>Abrir en Colab</em>. Se abre una copia en Google Colab que puedes ejecutar sin instalar nada. Guarda tu copia en Drive si quieres conservar tus cambios.</p></li>
         <li><span class="paso-icono"><svg class="ico"><use href="#i-notebook-pen"/></svg></span><h3>2. Trabájalo</h3><p>Ejecuta las celdas en orden, lee las explicaciones y resuelve los ejercicios propuestos.</p></li>
         <li><span class="paso-icono"><svg class="ico"><use href="#i-circle-check-big"/></svg></span><h3>3. Márcalo como hecho</h3><p>Pulsa el círculo junto al cuaderno. Tu progreso se actualiza y se desbloquean los puntos de control.</p></li>
-        <li><span class="paso-icono"><svg class="ico"><use href="#i-flag"/></svg></span><h3>4. Supera los puntos de control</h3><p>Al terminar los bloques, completa al menos un laboratorio para confirmar que estás listo para seguir avanzando.</p></li>
+        <li><span class="paso-icono"><svg class="ico"><use href="#i-flag"/></svg></span><h3>4. Supera los puntos de control</h3><p>Al terminar cada tramo, completa al menos un laboratorio para confirmar que estás listo para seguir avanzando.</p></li>
       </ol>
 
       <div class="copia" id="copia">
