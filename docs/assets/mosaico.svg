@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="352" height="352" viewBox="0 0 352 352">
+<!-- Mosaico de teselas de la portada (fondo arena) -->
+<rect x="90" y="2" width="40" height="40" rx="6" fill="#c4daf7"/>
+<rect x="134" y="2" width="40" height="40" rx="6" fill="#c4daf7"/>
+<rect x="178" y="2" width="40" height="40" rx="6" fill="#c4daf7"/>
+<rect x="222" y="2" width="40" height="40" rx="6" fill="#d6caf5"/>
+<rect x="310" y="2" width="40" height="40" rx="6" fill="#c4daf7"/>
+<rect x="46" y="46" width="40" height="40" rx="6" fill="#c4daf7"/>
+<rect x="90" y="46" width="40" height="40" rx="6" fill="#c4daf7"/>
+<rect x="134" y="46" width="40" height="40" rx="6" fill="#f7d3c4"/>
+<rect x="178" y="46" width="40" height="40" rx="6" fill="#f7d3c4"/>
+<rect x="222" y="46" width="40" height="40" rx="6" fill="#c4daf7"/>
+<rect x="266" y="46" width="40" height="40" rx="6" fill="#c4daf7"/>
+<rect x="310" y="46" width="40" height="40" rx="6" fill="#d6caf5"/>
+<rect x="178" y="90" width="40" height="40" rx="6" fill="#d6caf5"/>
+<rect x="266" y="90" width="40" height="40" rx="6" fill="#d6caf5"/>
+<rect x="310" y="90" width="40" height="40" rx="6" fill="#f7d3c4"/>
+<rect x="2" y="134" width="40" height="40" rx="6" fill="#f7d3c4"/>
+<rect x="134" y="134" width="40" height="40" rx="6" fill="#eedfc0"/>
+<rect x="178" y="134" width="40" height="40" rx="6" fill="#eedfc0"/>
+<rect x="222" y="134" width="40" height="40" rx="6" fill="#eedfc0"/>
+<rect x="266" y="134" width="40" height="40" rx="6" fill="#d6caf5"/>
+<rect x="310" y="134" width="40" height="40" rx="6" fill="#d6caf5"/>
+<rect x="90" y="178" width="40" height="40" rx="6" fill="#c0e7d6"/>
+<rect x="134" y="178" width="40" height="40" rx="6" fill="#c0e7d6"/>
+<rect x="178" y="178" width="40" height="40" rx="6" fill="#c4daf7"/>
+<rect x="266" y="178" width="40" height="40" rx="6" fill="#c0e7d6"/>
+<rect x="2" y="222" width="40" height="40" rx="6" fill="#c4daf7"/>
+<rect x="46" y="222" width="40" height="40" rx="6" fill="#c4daf7"/>
+<rect x="90" y="222" width="40" height="40" rx="6" fill="#f7d3c4"/>
+<rect x="134" y="222" width="40" height="40" rx="6" fill="#c0e7d6"/>
+<rect x="222" y="222" width="40" height="40" rx="6" fill="#eedfc0"/>
+<rect x="266" y="222" width="40" height="40" rx="6" fill="#eedfc0"/>
+<rect x="90" y="266" width="40" height="40" rx="6" fill="#c4daf7"/>
+<rect x="178" y="266" width="40" height="40" rx="6" fill="#f7d3c4"/>
+<rect x="222" y="266" width="40" height="40" rx="6" fill="#eedfc0"/>
+<rect x="310" y="266" width="40" height="40" rx="6" fill="#c0e7d6"/>
+<rect x="46" y="310" width="40" height="40" rx="6" fill="#d6caf5"/>
+<rect x="90" y="310" width="40" height="40" rx="6" fill="#eedfc0"/>
+<rect x="178" y="310" width="40" height="40" rx="6" fill="#d6caf5"/>
+<rect x="222" y="310" width="40" height="40" rx="6" fill="#eedfc0"/>
+<rect x="266" y="310" width="40" height="40" rx="6" fill="#eedfc0"/>
+</svg>
