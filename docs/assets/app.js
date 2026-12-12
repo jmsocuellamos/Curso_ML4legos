@@ -111,19 +111,27 @@
     var ol = document.getElementById('mapa');
     var sig = siguientePaso(p);
     ol.innerHTML = '';
-    secciones.forEach(function (s, i) {
+    secciones.forEach(function (s) {
       var d = p.info[s.id];
       var esBloque = s.tipo === 'bloque';
       var hecho = d.estado === 'completo' || d.estado === 'superado';
       var aqui = sig && sig.seccion.id === s.id;
+      var piezas = s.items.map(function (it) {
+        var puesto = hechos.has(clave(s, it));
+        return '<span class="mini-brick' + (puesto ? ' puesto' : '') + '" title="' + esc(it.codigo + ' · ' + it.titulo) + '"></span>';
+      }).join('');
+      var resumen = esBloque || d.estado === 'superado'
+        ? d.hechos + ' de ' + d.total + ' completados'
+        : (d.estado === 'disponible' ? 'Disponible · ' : 'Bloqueado · ') + 'completa ' + (d.requiere === 1 ? '1 caso' : d.requiere + ' casos');
       ol.appendChild(el(
         '<li class="parada c-' + s.color + (esBloque ? '' : ' control') + (hecho ? ' hecha' : '') + (aqui ? ' aqui' : '') + '">' +
-          '<a href="#sec-' + s.id + '" data-ir="' + s.id + '">' +
-            '<span class="parada-icono">' + ico(hecho ? 'check' : s.icono) + '</span>' +
-            '<span class="parada-texto">' + (esBloque ? '<span class="parada-num">' + nombreSeccion(s) + '</span>' : '') +
+          '<a href="#sec-' + s.id + '" data-ir="' + s.id + '" aria-label="' + esc(nombreSeccion(s) + ': ' + s.titulo + '. ' + resumen) + '">' +
+            '<span class="parada-icono">' + ico(hecho ? 'check' : (!esBloque && d.estado === 'bloqueado' ? 'lock' : s.icono)) + '</span>' +
+            '<span class="parada-texto"><span class="parada-num">' + (esBloque ? nombreSeccion(s) : 'Punto de control') + (aqui ? ' · <em>Estás aquí</em>' : '') + '</span>' +
             '<span class="parada-titulo">' + esc(s.titulo) + '</span></span>' +
+            '<span class="parada-bricks" aria-hidden="true"><span class="fila-bricks">' + piezas + '</span>' +
+            '<span class="parada-dato">' + resumen + '</span></span>' +
           '</a>' +
-          (i < secciones.length - 1 ? '<span class="parada-flecha" aria-hidden="true">' + ico('arrow-right') + '</span>' : '') +
         '</li>'));
     });
   }

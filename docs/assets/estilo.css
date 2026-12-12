@@ -339,25 +339,43 @@ details[open] .chevron { transform: rotate(180deg); }
 .profesor-contacto li { display: flex; align-items: center; gap: .6rem; }
 .orcid { display: grid; place-items: center; width: 1.3em; height: 1.3em; border-radius: 50%; background: #a6ce39; color: #fff; font: 700 .7rem var(--fuente); }
 
-/* ---------- Mapa: nombres de los bloques, uno tras otro ---------- */
+/* ---------- Mapa: un bloque por fila con sus bricks a la derecha ---------- */
 .carretera-marco { padding: .25rem 0 .5rem; }
-.carretera { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; align-items: center; gap: .7rem 0; }
-.parada { display: flex; align-items: center; }
-.parada > a { display: flex; align-items: center; gap: .65rem; padding: .55rem 1rem .55rem .55rem; border-radius: 14px; background: var(--superficie);
-  border: 1px solid var(--borde); border-left: 5px solid var(--acento); box-shadow: var(--sombra); color: var(--texto); text-decoration: none; transition: box-shadow .15s, transform .15s; }
-.parada > a:hover { box-shadow: var(--sombra-fuerte); transform: translateY(-2px); color: var(--texto); }
-.parada.control > a { border-style: dashed; border-left-style: solid; background: linear-gradient(135deg, var(--acento-suave), var(--superficie) 70%); }
+.carretera { list-style: none; margin: 0; padding: 0; display: grid; gap: .6rem; position: relative; }
+.carretera::before { content: ""; position: absolute; left: 30px; top: 20px; bottom: 20px; width: 3px; border-radius: 3px; background: var(--borde); }
+.parada { position: relative; }
+.parada > a { display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: 1rem; padding: .7rem 1.1rem .7rem .7rem; border-radius: 14px;
+  background: var(--superficie); border: 1px solid var(--borde); border-left: 5px solid var(--acento); box-shadow: var(--sombra);
+  color: var(--texto); text-decoration: none; transition: box-shadow .15s, transform .15s; }
+.parada > a:hover { box-shadow: var(--sombra-fuerte); transform: translateX(3px); color: var(--texto); }
+.parada.control > a { border-style: dashed; border-left-style: solid; background: linear-gradient(100deg, var(--acento-suave), var(--superficie) 45%); }
 .parada.aqui > a { outline: 3px solid var(--acento); outline-offset: 2px; }
-.parada-icono { display: grid; place-items: center; width: 36px; height: 36px; flex: none; border-radius: 10px; background: var(--acento-suave); color: var(--acento); }
-.parada-icono .ico { width: 20px; height: 20px; }
+.parada-icono { display: grid; place-items: center; width: 42px; height: 42px; flex: none; border-radius: 11px; background: var(--acento-suave); color: var(--acento); position: relative; z-index: 1; }
+.parada-icono .ico { width: 22px; height: 22px; }
 .parada.hecha .parada-icono { background: var(--acento); color: #fff; }
 [data-tema="oscuro"] .parada.hecha .parada-icono { color: #0f1222; }
 .parada.control .parada-icono { border-radius: 50%; }
-.parada-texto { display: flex; flex-direction: column; line-height: 1.25; }
-.parada-num { font-family: var(--fuente-titulos); font-weight: 600; font-size: .78rem; text-transform: uppercase; letter-spacing: .06em; color: var(--acento); }
-.parada-titulo { font-weight: 700; font-size: 1.02rem; }
-.parada-flecha { display: grid; place-items: center; width: 30px; color: var(--texto-suave); }
-.parada-flecha .ico { width: 18px; height: 18px; }
+.parada-texto { display: flex; flex-direction: column; line-height: 1.25; min-width: 0; }
+.parada-num { font-family: var(--fuente-titulos); font-weight: 600; font-size: .8rem; text-transform: uppercase; letter-spacing: .06em; color: var(--acento); }
+.parada-num em { font-style: normal; color: var(--primario); }
+.parada-titulo { font-weight: 700; font-size: 1.08rem; }
+.parada-bricks { display: flex; flex-direction: column; align-items: flex-end; gap: .3rem; }
+.fila-bricks { display: flex; flex-wrap: wrap; justify-content: flex-end; max-width: 330px; row-gap: 9px; padding-top: 6px; }
+.parada-dato { font-size: .88rem; color: var(--texto-suave); white-space: nowrap; }
+.mini-brick { position: relative; width: 26px; height: 15px; border-radius: 3px; flex: none;
+  background: color-mix(in srgb, var(--acento) 10%, var(--superficie)); border: 1.5px dashed color-mix(in srgb, var(--acento) 60%, transparent); }
+.mini-brick::before, .mini-brick::after { content: ""; position: absolute; top: -5px; width: 7px; height: 3.5px; border-radius: 2px 2px 0 0;
+  background: inherit; border: 1.5px solid color-mix(in srgb, var(--acento) 60%, transparent); border-bottom: 0; }
+.mini-brick::before { left: 3px; } .mini-brick::after { right: 3px; }
+.mini-brick.puesto, .mini-brick.puesto::before, .mini-brick.puesto::after { background: var(--acento); border-style: solid; border-color: color-mix(in srgb, var(--acento) 70%, #000); }
+.mini-brick.puesto { box-shadow: inset 0 -2px 0 rgba(0,0,0,.18), inset 0 2px 0 rgba(255,255,255,.3); }
+.mini-brick.puesto::before, .mini-brick.puesto::after { border-bottom: 0; }
+@media (max-width: 640px) {
+  .parada > a { grid-template-columns: auto 1fr; }
+  .parada-bricks { grid-column: 1 / -1; align-items: flex-start; }
+  .fila-bricks { justify-content: flex-start; max-width: none; }
+  .carretera::before { display: none; }
+}
 
 /* ---------- Botón de completado con forma de brick ---------- */
 .marcar { width: 54px; height: 44px; border: 0; border-radius: 0; background: none; padding: 10px 0 0; display: grid; place-items: end center; }
