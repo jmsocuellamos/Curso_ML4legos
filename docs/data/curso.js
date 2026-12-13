@@ -116,18 +116,6 @@ window.CURSO = {
      "sin_extension": false
     },
     {
-     "id": "c-02",
-     "codigo": "C-02",
-     "tipo": "cuaderno",
-     "titulo": "Reducción de la dimensión: Componentes principales lineales",
-     "archivo": "Bloque 03. Aprendizaje no supervisado/C-02. Estudios de caso PCA lineales.ipynb",
-     "colab": "https://colab.research.google.com/github/jmsocuellamos/Curso_ML4legos/blob/main/Bloque%2003.%20Aprendizaje%20no%20supervisado/C-02.%20Estudios%20de%20caso%20PCA%20lineales.ipynb",
-     "github": "https://github.com/jmsocuellamos/Curso_ML4legos/blob/main/Bloque%2003.%20Aprendizaje%20no%20supervisado/C-02.%20Estudios%20de%20caso%20PCA%20lineales.ipynb",
-     "ml4legos": false,
-     "dificultad": null,
-     "sin_extension": false
-    },
-    {
      "id": "c-03",
      "codigo": "C-03",
      "tipo": "cuaderno",
