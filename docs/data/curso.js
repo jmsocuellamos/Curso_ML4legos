@@ -69,12 +69,12 @@ window.CURSO = {
      "id": "b-02",
      "codigo": "B-02",
      "tipo": "cuaderno",
-     "titulo": "Scikit-learn para modelos de clasificación",
-     "archivo": "Bloque 02. Introducción a scikit-learn/B-02. Scikit-learn para modelos de clasificación.ipynb",
-     "colab": "https://colab.research.google.com/github/jmsocuellamos/Curso_ML4legos/blob/main/Bloque%2002.%20Introduccio%CC%81n%20a%20scikit-learn/B-02.%20Scikit-learn%20para%20modelos%20de%20clasificacio%CC%81n.ipynb",
-     "github": "https://github.com/jmsocuellamos/Curso_ML4legos/blob/main/Bloque%2002.%20Introduccio%CC%81n%20a%20scikit-learn/B-02.%20Scikit-learn%20para%20modelos%20de%20clasificacio%CC%81n.ipynb",
-     "ml4legos": false,
-     "dificultad": null,
+     "titulo": "ML4legos para modelos de clasificación",
+     "archivo": "Bloque 02. Introducción a scikit-learn/B-02. ML4legos para modelos de clasificación.ipynb",
+     "colab": "https://colab.research.google.com/github/jmsocuellamos/Curso_ML4legos/blob/main/Bloque%2002.%20Introduccio%CC%81n%20a%20scikit-learn/B-02.%20ML4legos%20para%20modelos%20de%20clasificacio%CC%81n.ipynb",
+     "github": "https://github.com/jmsocuellamos/Curso_ML4legos/blob/main/Bloque%2002.%20Introduccio%CC%81n%20a%20scikit-learn/B-02.%20ML4legos%20para%20modelos%20de%20clasificacio%CC%81n.ipynb",
+     "ml4legos": true,
+     "dificultad": 2,
      "sin_extension": false
     },
     {
