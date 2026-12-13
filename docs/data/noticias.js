@@ -8,6 +8,12 @@
 //   enlaceTexto: opcional; texto del enlace
 window.NOTICIAS = [
   {
+    fecha: '2026-12-13', tipo: 'paquete',
+    titulo: 'Disponible el paquete ML4legos',
+    texto: 'La librería del curso ya está en PyPI (versión 0.1.1). Instálala en la primera celda de cada cuaderno de Colab con <code>!pip install -q ML4legos</code>.',
+    enlace: 'https://jmsocuellamos.github.io/ML4legos/', enlaceTexto: 'Documentación'
+  },
+  {
     fecha: '2026-12-13', tipo: 'cuaderno',
     titulo: 'Renovado el cuaderno A-02: Introducción al aprendizaje automático',
     texto: 'Nuevo estilo, ejemplos gráficos paso a paso y un miniproyecto final para practicar las métricas de evaluación con ML4legos.',
@@ -18,12 +24,6 @@ window.NOTICIAS = [
     titulo: 'Renovado el cuaderno A-01: Fundamentos de matemáticas',
     texto: 'Vectores, matrices y transformaciones explicados con ejemplos sencillos y gráficos de “antes y después”. Incluye glosario y ya carga ML4legos.',
     enlace: '#it-b1-a-01', enlaceTexto: 'Ver el cuaderno'
-  },
-  {
-    fecha: '2026-12-13', tipo: 'paquete',
-    titulo: 'ML4legos 0.1.1 disponible en PyPI',
-    texto: 'Nueva versión de la librería del curso. Instálala o actualízala en Colab con <code>!pip install -q ML4legos</code>.',
-    enlace: 'https://pypi.org/project/ML4legos/', enlaceTexto: 'Ver en PyPI'
   },
   {
     fecha: '2026-12-13', tipo: 'web',
