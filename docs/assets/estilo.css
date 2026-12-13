@@ -439,3 +439,18 @@ details[open] .chevron { transform: rotate(180deg); }
 .mas-noticias > summary .ico { transition: transform .2s; }
 .mas-noticias[open] > summary .ico { transform: rotate(180deg); }
 .mas-noticias[open] > .noticias { margin-top: 1rem; }
+
+/* Novedades compactas */
+.noticias { grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: .75rem; }
+.noticia { gap: .3rem; padding: .75rem .95rem .85rem; border-top-width: 3px; }
+.noticia-cabeza { font-size: .8rem; gap: .3rem .45rem; }
+.noticia-tipo { padding: .05rem .5rem; }
+.noticia-tipo .ico { width: 14px; height: 14px; }
+.noticia-nueva { padding: .05rem .45rem; font-size: .7rem; }
+.noticia time { font-size: .8rem; }
+.noticia h3 { font-size: .98rem; line-height: 1.25; }
+.noticia p { font-size: .9rem; line-height: 1.45; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+.noticia-enlace { font-size: .9rem; padding-top: .15rem; }
+.mas-noticias { margin-top: .6rem; }
+.mas-noticias > summary { padding: .35rem .75rem; font-size: .92rem; }
+#novedades .ayuda { margin-bottom: 1rem; }

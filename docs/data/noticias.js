@@ -10,25 +10,25 @@ window.NOTICIAS = [
   {
     fecha: '2026-12-13', tipo: 'paquete',
     titulo: 'Disponible el paquete ML4legos',
-    texto: 'La librería del curso ya está en PyPI (versión 0.1.1). Instálala en la primera celda de cada cuaderno de Colab con <code>!pip install -q ML4legos</code>.',
+    texto: 'La librería del curso ya está en PyPI (versión 0.1.1). Instálala en Colab con <code>!pip install ML4legos</code>.',
     enlace: 'https://jmsocuellamos.github.io/ML4legos/', enlaceTexto: 'Documentación'
   },
   {
     fecha: '2026-12-13', tipo: 'cuaderno',
     titulo: 'Renovado el cuaderno A-02: Introducción al aprendizaje automático',
-    texto: 'Nuevo estilo, ejemplos gráficos paso a paso y un miniproyecto final para practicar las métricas de evaluación con ML4legos.',
+    texto: 'Nuevo estilo, ejemplos gráficos y un miniproyecto final con las métricas de ML4legos.',
     enlace: '#it-b1-a-02', enlaceTexto: 'Ver el cuaderno'
   },
   {
     fecha: '2026-12-13', tipo: 'cuaderno',
     titulo: 'Renovado el cuaderno A-01: Fundamentos de matemáticas',
-    texto: 'Vectores, matrices y transformaciones explicados con ejemplos sencillos y gráficos de “antes y después”. Incluye glosario y ya carga ML4legos.',
+    texto: 'Vectores, matrices y transformaciones con ejemplos sencillos, gráficos y glosario.',
     enlace: '#it-b1-a-01', enlaceTexto: 'Ver el cuaderno'
   },
   {
     fecha: '2026-12-13', tipo: 'web',
     titulo: 'Requisitos previos y resultados del curso',
-    texto: 'La web incluye ahora qué conviene saber antes de empezar y qué sabrás hacer al terminar el curso.',
+    texto: 'Qué conviene saber antes de empezar y qué sabrás hacer al terminar.',
     enlace: '#requisitos', enlaceTexto: 'Ver requisitos'
   },
   {
