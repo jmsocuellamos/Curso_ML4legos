@@ -1,0 +1,45 @@
+// Novedades del curso. Para publicar una noticia, añádela ARRIBA de la lista
+// (la más reciente primero) y sube el número ?v= de index.html.
+//   fecha:  'AAAA-MM-DD'
+//   tipo:   'paquete' (ML4legos) · 'cuaderno' · 'material' · 'web'
+//   titulo: frase corta
+//   texto:  una o dos frases (admite <strong>, <em> y <a>)
+//   enlace: opcional; dirección web o '#sec-b1' / '#it-b1-a-01' para ir a un bloque o cuaderno
+//   enlaceTexto: opcional; texto del enlace
+window.NOTICIAS = [
+  {
+    fecha: '2026-12-13', tipo: 'paquete',
+    titulo: 'Disponible el paquete ML4legos',
+    texto: 'La librería del curso ya está en PyPI (versión 0.1.1). Instálala en la primera celda de cada cuaderno de Colab con <code>!pip install -q ML4legos</code>.',
+    enlace: 'https://jmsocuellamos.github.io/ML4legos/', enlaceTexto: 'Documentación'
+  },
+  {
+    fecha: '2026-12-13', tipo: 'cuaderno',
+    titulo: 'Renovado el cuaderno A-02: Introducción al aprendizaje automático',
+    texto: 'Nuevo estilo, ejemplos gráficos paso a paso y un miniproyecto final para practicar las métricas de evaluación con ML4legos.',
+    enlace: '#it-b1-a-02', enlaceTexto: 'Ver el cuaderno'
+  },
+  {
+    fecha: '2026-12-13', tipo: 'cuaderno',
+    titulo: 'Renovado el cuaderno A-01: Fundamentos de matemáticas',
+    texto: 'Vectores, matrices y transformaciones explicados con ejemplos sencillos y gráficos de “antes y después”. Incluye glosario y ya carga ML4legos.',
+    enlace: '#it-b1-a-01', enlaceTexto: 'Ver el cuaderno'
+  },
+  {
+    fecha: '2026-12-13', tipo: 'web',
+    titulo: 'Requisitos previos y resultados del curso',
+    texto: 'La web incluye ahora qué conviene saber antes de empezar y qué sabrás hacer al terminar el curso.',
+    enlace: '#requisitos', enlaceTexto: 'Ver requisitos'
+  },
+  {
+    fecha: '2026-12-11', tipo: 'paquete',
+    titulo: 'Primera versión de ML4legos (0.1.0)',
+    texto: 'Publicada la librería con la que construiremos los modelos por piezas sobre scikit-learn.',
+    enlace: 'https://jmsocuellamos.github.io/ML4legos/', enlaceTexto: 'Documentación'
+  },
+  {
+    fecha: '2026-12-11', tipo: 'web',
+    titulo: 'Estrenamos la web del curso',
+    texto: 'Todos los cuadernos, laboratorios y el proyecto final en un solo sitio, con el seguimiento de tu progreso brick a brick.'
+  }
+];
