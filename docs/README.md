@@ -40,3 +40,7 @@ El progreso de cada estudiante se guarda en su navegador (`localStorage`); no ha
 ## Caché del navegador
 
 GitHub Pages deja que los navegadores guarden CSS y JS unos 10 minutos. Para que un cambio se vea al momento, `index.html` enlaza los recursos con `?v=AAAAMMDDhhmm`: cambia ese número en las cuatro líneas cada vez que modifiques `estilo.css`, `app.js`, `iconos.js` o `curso.js`.
+
+## Novedades
+
+Las noticias del apartado «Novedades» están en `data/noticias.js`. Para publicar una, añádela arriba de la lista con su fecha, tipo (`paquete`, `cuaderno`, `material` o `web`), título, texto y, si quieres, un enlace; después sube el número `?v=` de `index.html`. Se muestran las cuatro más recientes y el resto queda en «Ver novedades anteriores». La etiqueta «Nuevo» aparece en las de la fecha más reciente.
