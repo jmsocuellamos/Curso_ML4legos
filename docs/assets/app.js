@@ -156,7 +156,7 @@
       '</div>' +
       '<div class="acciones">' +
         (it.colab
-          ? '<a class="boton colab" href="' + esc(it.colab) + '" target="_blank" rel="noopener">' + ico('play') + ' Abrir en Colab</a>' +
+          ? '<a class="badge-colab" href="' + esc(it.colab) + '" target="_blank" rel="noopener" title="Abrir en Google Colab">' + '<img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open In Colab" width="117" height="20" loading="lazy">' + '</a>' +
             '<a class="boton github" href="' + esc(it.github) + '" target="_blank" rel="noopener" title="Ver en GitHub" aria-label="Ver ' + esc(it.codigo) + ' en GitHub">' + ico('code-xml') + '</a>'
           : '<a class="boton colab" href="' + esc(it.github) + '" target="_blank" rel="noopener">' + ico('download') + ' Ver datos</a>') +
       '</div>' +
@@ -197,7 +197,7 @@
         ? '<div class="apoyo"><h4>' + ico('package') + ' Material de apoyo</h4><ul>' +
           s.recursos.map(function (r) {
             return '<li><span>' + esc(r.titulo) + '</span><span class="acciones">' +
-              (r.colab ? '<a class="boton colab" href="' + esc(r.colab) + '" target="_blank" rel="noopener">' + ico('play') + ' Abrir en Colab</a>' : '') +
+              (r.colab ? '<a class="badge-colab" href="' + esc(r.colab) + '" target="_blank" rel="noopener" title="Abrir en Google Colab">' + '<img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open In Colab" width="117" height="20" loading="lazy">' + '</a>' : '') +
               '<a class="boton github" href="' + esc(r.github) + '" target="_blank" rel="noopener" title="Ver en GitHub" aria-label="Ver en GitHub">' + ico('code-xml') + '</a></span></li>';
           }).join('') + '</ul></div>'
         : '';
@@ -247,7 +247,7 @@
       caja.innerHTML =
         '<div class="siguiente-texto"><span class="siguiente-etiqueta">' + (empezado ? 'Siguiente cuaderno' : 'Empieza por') + '</span>' +
         '<a class="siguiente-titulo" href="#it-' + esc(clave(s, it).replace('/', '-')) + '" data-ir="' + s.id + '">' + esc(it.codigo) + '. ' + esc(it.titulo) + '</a></div>' +
-        '<a class="boton primario" href="' + esc(it.colab) + '" target="_blank" rel="noopener">' + ico('play') + ' Abrir en Colab</a>';
+        '<a class="badge-colab grande" href="' + esc(it.colab) + '" target="_blank" rel="noopener" title="Abrir en Google Colab">' + '<img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open In Colab" width="117" height="20" loading="lazy">' + '</a>';
     } else {
       caja.innerHTML =
         '<div class="siguiente-texto"><span class="siguiente-etiqueta">Siguiente paso · Punto de control</span>' +

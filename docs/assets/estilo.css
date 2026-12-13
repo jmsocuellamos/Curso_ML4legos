@@ -454,3 +454,10 @@ details[open] .chevron { transform: rotate(180deg); }
 .mas-noticias { margin-top: .6rem; }
 .mas-noticias > summary { padding: .35rem .75rem; font-size: .92rem; }
 #novedades .ayuda { margin-bottom: 1rem; }
+
+/* Insignia oficial «Open in Colab» (la misma que en los cuadernos) */
+.badge-colab { display: inline-flex; align-items: center; flex: none; border-radius: 4px; line-height: 0; transition: transform .15s, box-shadow .15s; }
+.badge-colab img { height: 24px; width: auto; display: block; }
+.badge-colab.grande img { height: 30px; }
+.badge-colab:hover { transform: translateY(-1px); box-shadow: 0 3px 10px rgba(0,0,0,.15); }
+.badge-colab:focus-visible { outline: 3px solid var(--primario); outline-offset: 3px; }
