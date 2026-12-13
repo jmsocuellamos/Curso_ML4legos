@@ -20,7 +20,7 @@ RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 # Dificultad de cada cuaderno, de 1 (muy fácil) a 5 (muy difícil), por su código.
 # Los que no aparezcan se muestran como "dificultad por definir".
 DIFICULTAD = {
-    # "A-01": 2,
+    "A-01": 1,
 }
 
 # tipo "bloque": cuadernos del temario (cuentan para el progreso).
