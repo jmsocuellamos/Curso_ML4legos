@@ -22,6 +22,8 @@ RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DIFICULTAD = {
     "A-01": 1,
     "A-02": 1,
+    "B-01": 1,
+    # Decididas por Javier; se activan al rehacer cada cuaderno: "B-02": 2, "B-03": 1
 }
 
 # tipo "bloque": cuadernos del temario (cuentan para el progreso).
