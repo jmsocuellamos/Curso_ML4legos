@@ -30,6 +30,10 @@ DIFICULTAD = {
 # tipo "bloque": cuadernos del temario (cuentan para el progreso).
 # tipo "laboratorio" / "proyecto": puntos de control. Se desbloquean al terminar
 # los bloques anteriores y se superan completando al menos `requiere` elementos.
+# Cuadernos que siguen en el repositorio pero no se muestran en la web (por código).
+# C-02: su contenido está incluido en la sección final del C-01.
+EXCLUIR = {"C-02"}
+
 ESTRUCTURA = [
     dict(id="b1", corto="Fundamentos", tipo="bloque", numero=1, carpeta="Bloque 01*", icono="sigma", color="indigo",
          titulo="Fundamentos de matemáticas y aprendizaje automático",
@@ -163,7 +167,8 @@ for s in ESTRUCTURA:
     recursos = [p for c, pat in s.pop("recursos", []) for p in buscar(c, pat)]
     s_carpeta = s.pop("carpeta")
     rutas = [p for p in buscar(s_carpeta, s.pop("patron", "*"))
-             if p not in recursos and (p.endswith((".ipynb", ".csv")) or leer(p))]
+             if p not in recursos and (p.endswith((".ipynb", ".csv")) or leer(p))
+             and codigo_de(p.rsplit("/", 1)[-1]) not in EXCLUIR]
     s["carpeta_url"] = (f"https://github.com/{REPO}/tree/{RAMA}/" + quote(rutas[0].rsplit("/", 1)[0])
                         if rutas and s["tipo"] != "bloque" else None)
     tipo_item = {"bloque": "cuaderno", "laboratorio": "laboratorio", "proyecto": "proyecto"}[s["tipo"]]
