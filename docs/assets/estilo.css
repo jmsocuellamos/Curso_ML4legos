@@ -67,7 +67,7 @@
 [data-tema="oscuro"] .c-rose   { --acento: #fb7185; --acento-suave: #3d121c; }
 
 * { box-sizing: border-box; }
-html { scroll-behavior: smooth; scroll-padding-top: 90px; }
+html { font-size: 93.75%; scroll-behavior: smooth; scroll-padding-top: 90px; }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } *, *::before, *::after { transition: none !important; animation: none !important; } }
 
 body {
