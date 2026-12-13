@@ -24,7 +24,7 @@ DIFICULTAD = {
     "A-02": 1,
     "B-01": 1,
     "B-02": 2,
-    # Decidida por Javier; se activa al rehacer el cuaderno: "B-03": 1
+    "B-03": 1,
 }
 
 # tipo "bloque": cuadernos del temario (cuentan para el progreso).

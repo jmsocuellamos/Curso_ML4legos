@@ -85,8 +85,8 @@ window.CURSO = {
      "archivo": "Bloque 02. Introducción a scikit-learn/B-03. Estudios de caso.ipynb",
      "colab": "https://colab.research.google.com/github/jmsocuellamos/Curso_ML4legos/blob/main/Bloque%2002.%20Introduccio%CC%81n%20a%20scikit-learn/B-03.%20Estudios%20de%20caso.ipynb",
      "github": "https://github.com/jmsocuellamos/Curso_ML4legos/blob/main/Bloque%2002.%20Introduccio%CC%81n%20a%20scikit-learn/B-03.%20Estudios%20de%20caso.ipynb",
-     "ml4legos": false,
-     "dificultad": null,
+     "ml4legos": true,
+     "dificultad": 1,
      "sin_extension": false
     }
    ],
