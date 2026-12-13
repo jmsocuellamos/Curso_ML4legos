@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Lexend:wght@500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/estilo.css?v=202612121308">
+  <link rel="stylesheet" href="assets/estilo.css?v=202612130829">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%234f46e5' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z'/%3E%3Cpath d='M22 10v6'/%3E%3Cpath d='M6 12.5V16a6 3 0 0 0 12 0v-3.5'/%3E%3C/svg%3E">
   <script>
     // Aplica el tema guardado antes de pintar para evitar parpadeos
@@ -29,6 +29,8 @@
       </a>
       <nav class="nav" aria-label="Secciones">
         <a href="#como">Cómo funciona</a>
+        <a href="#requisitos">Requisitos</a>
+        <a href="#objetivos">Objetivos</a>
         <a href="#mapa-curso">Estructura</a>
         <a href="#ruta">Contenidos</a>
         <a href="#profesorado">Profesorado</a>
@@ -114,6 +116,31 @@
       </div>
     </section>
 
+    <section class="contenedor" id="requisitos" aria-labelledby="titulo-requisitos">
+      <h2 id="titulo-requisitos" class="titulo-seccion"><svg class="ico"><use href="#i-clipboard-check"/></svg> Requisitos previos</h2>
+      <p class="ayuda">No hace falta experiencia previa en machine learning. Para seguir el curso con comodidad conviene tener esta base:</p>
+      <ul class="pasos requisitos">
+        <li><span class="paso-icono"><svg class="ico"><use href="#i-code"/></svg></span><h3>Python básico</h3><p>Variables, listas, diccionarios, bucles, condicionales y funciones. Saber leer un fragmento de código y modificarlo.</p></li>
+        <li><span class="paso-icono"><svg class="ico"><use href="#i-sheet"/></svg></span><h3>Manejo de datos con pandas</h3><p>Cargar un CSV, seleccionar filas y columnas, calcular resúmenes y hacer gráficos sencillos. NumPy a nivel inicial.</p></li>
+        <li><span class="paso-icono"><svg class="ico"><use href="#i-calculator"/></svg></span><h3>Estadística y matemáticas</h3><p>Media, varianza, correlación, probabilidad básica y operaciones con vectores y matrices. El bloque 1 repasa lo necesario.</p></li>
+        <li><span class="paso-icono"><svg class="ico"><use href="#i-laptop"/></svg></span><h3>Herramientas</h3><p>Una cuenta de Google para usar Colab y guardar tus copias en Drive. No necesitas instalar nada en tu ordenador.</p></li>
+      </ul>
+    </section>
+
+    <section class="contenedor" id="objetivos" aria-labelledby="titulo-objetivos">
+      <h2 id="titulo-objetivos" class="titulo-seccion"><svg class="ico"><use href="#i-target"/></svg> ¿Qué sabrás hacer al finalizar el curso?</h2>
+      <ul class="logros">
+        <li><svg class="ico"><use href="#i-circle-check-big"/></svg><span>Preparar y explorar bancos de datos reales para aplicar modelos de machine learning.</span></li>
+        <li><svg class="ico"><use href="#i-circle-check-big"/></svg><span>Reducir la dimensión de los datos (PCA, MDS) y segmentarlos con modelos de agrupación.</span></li>
+        <li><svg class="ico"><use href="#i-circle-check-big"/></svg><span>Construir y ajustar modelos de clasificación: regresión logística, LDA y QDA, kNN, Naïve Bayes, SVM y árboles de decisión.</span></li>
+        <li><svg class="ico"><use href="#i-circle-check-big"/></svg><span>Mejorar tus modelos con métodos de ensamblado (bosques aleatorios y boosting) y detectar anomalías.</span></li>
+        <li><svg class="ico"><use href="#i-circle-check-big"/></svg><span>Evaluar y comparar modelos con métricas y validación cruzada para elegir el más adecuado.</span></li>
+        <li><svg class="ico"><use href="#i-circle-check-big"/></svg><span>Montar tus modelos por piezas con ML4legos sobre scikit-learn.</span></li>
+        <li><svg class="ico"><use href="#i-circle-check-big"/></svg><span>Desplegar un modelo como aplicación web con Streamlit, Gradio o Dash, con criterios de IA responsable.</span></li>
+        <li><svg class="ico"><use href="#i-circle-check-big"/></svg><span>Resolver un encargo real de principio a fin, desde los datos hasta las conclusiones para el cliente.</span></li>
+      </ul>
+    </section>
+
     <!-- NIVEL 2: mapa rápido de la ruta -->
     <section class="contenedor mapa-sec" id="mapa-curso" aria-labelledby="titulo-mapa">
       <h2 id="titulo-mapa" class="titulo-seccion"><svg class="ico"><use href="#i-map"/></svg> Estructura del curso</h2>
@@ -159,8 +186,8 @@
     </div>
   </footer>
 
-  <script src="assets/iconos.js?v=202612121308"></script>
-  <script src="data/curso.js?v=202612121308"></script>
-  <script src="assets/app.js?v=202612121308"></script>
+  <script src="assets/iconos.js?v=202612130829"></script>
+  <script src="data/curso.js?v=202612130829"></script>
+  <script src="assets/app.js?v=202612130829"></script>
 </body>
 </html>
