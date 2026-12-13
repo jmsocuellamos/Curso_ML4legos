@@ -32,10 +32,10 @@ window.CURSO = {
      "codigo": "A-02",
      "tipo": "cuaderno",
      "titulo": "Introducción al aprendizaje automático",
-     "archivo": "Bloque 01. Fundamentos matemáticas y AA/A-02. Introducción_al_aprendizaje_automático.ipynb",
-     "colab": "https://colab.research.google.com/github/jmsocuellamos/Curso_ML4legos/blob/main/Bloque%2001.%20Fundamentos%20matema%CC%81ticas%20y%20AA/A-02.%20Introduccio%CC%81n_al_aprendizaje_automa%CC%81tico.ipynb",
-     "github": "https://github.com/jmsocuellamos/Curso_ML4legos/blob/main/Bloque%2001.%20Fundamentos%20matema%CC%81ticas%20y%20AA/A-02.%20Introduccio%CC%81n_al_aprendizaje_automa%CC%81tico.ipynb",
-     "ml4legos": false,
+     "archivo": "Bloque 01. Fundamentos matemáticas y AA/A-02. Introducción al aprendizaje automático.ipynb",
+     "colab": "https://colab.research.google.com/github/jmsocuellamos/Curso_ML4legos/blob/main/Bloque%2001.%20Fundamentos%20matema%CC%81ticas%20y%20AA/A-02.%20Introduccio%CC%81n%20al%20aprendizaje%20automa%CC%81tico.ipynb",
+     "github": "https://github.com/jmsocuellamos/Curso_ML4legos/blob/main/Bloque%2001.%20Fundamentos%20matema%CC%81ticas%20y%20AA/A-02.%20Introduccio%CC%81n%20al%20aprendizaje%20automa%CC%81tico.ipynb",
+     "ml4legos": true,
      "dificultad": null,
      "sin_extension": false
     }
