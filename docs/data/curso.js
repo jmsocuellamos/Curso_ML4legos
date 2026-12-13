@@ -44,12 +44,12 @@ window.CURSO = {
   },
   {
    "id": "b2",
-   "corto": "scikit-learn",
+   "corto": "ML4legos",
    "tipo": "bloque",
    "numero": 2,
    "icono": "blocks",
    "color": "sky",
-   "titulo": "Introducción a scikit-learn",
+   "titulo": "Introducción a ML4legos",
    "resumen": "Primeros pasos con el ecosistema de Python para machine learning.",
    "carpeta_url": null,
    "items": [
