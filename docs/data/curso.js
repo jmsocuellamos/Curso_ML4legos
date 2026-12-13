@@ -62,7 +62,7 @@ window.CURSO = {
      "colab": "https://colab.research.google.com/github/jmsocuellamos/Curso_ML4legos/blob/main/Bloque%2002.%20Introduccio%CC%81n%20a%20scikit-learn/B-01.%20Introduccio%CC%81n%20a%20ML4legos.ipynb",
      "github": "https://github.com/jmsocuellamos/Curso_ML4legos/blob/main/Bloque%2002.%20Introduccio%CC%81n%20a%20scikit-learn/B-01.%20Introduccio%CC%81n%20a%20ML4legos.ipynb",
      "ml4legos": true,
-     "dificultad": null,
+     "dificultad": 1,
      "sin_extension": false
     },
     {
