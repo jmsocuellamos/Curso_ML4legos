@@ -36,7 +36,7 @@ window.CURSO = {
      "colab": "https://colab.research.google.com/github/jmsocuellamos/Curso_ML4legos/blob/main/Bloque%2001.%20Fundamentos%20matema%CC%81ticas%20y%20AA/A-02.%20Introduccio%CC%81n%20al%20aprendizaje%20automa%CC%81tico.ipynb",
      "github": "https://github.com/jmsocuellamos/Curso_ML4legos/blob/main/Bloque%2001.%20Fundamentos%20matema%CC%81ticas%20y%20AA/A-02.%20Introduccio%CC%81n%20al%20aprendizaje%20automa%CC%81tico.ipynb",
      "ml4legos": true,
-     "dificultad": null,
+     "dificultad": 1,
      "sin_extension": false
     }
    ],

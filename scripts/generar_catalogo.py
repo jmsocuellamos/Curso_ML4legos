@@ -21,6 +21,7 @@ RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 # Los que no aparezcan se muestran como "dificultad por definir".
 DIFICULTAD = {
     "A-01": 1,
+    "A-02": 1,
 }
 
 # tipo "bloque": cuadernos del temario (cuentan para el progreso).
