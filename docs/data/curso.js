@@ -19,13 +19,13 @@ window.CURSO = {
      "id": "a-01",
      "codigo": "A-01",
      "tipo": "cuaderno",
-     "titulo": "Fundamentos de matemáticas para machine learnig",
-     "archivo": "Bloque 01. Fundamentos matemáticas y AA/A-01. Fundamentos de matemáticas para machine learnig",
-     "colab": "https://colab.research.google.com/github/jmsocuellamos/Curso_ML4legos/blob/main/Bloque%2001.%20Fundamentos%20matema%CC%81ticas%20y%20AA/A-01.%20Fundamentos%20de%20matema%CC%81ticas%20para%20machine%20learnig",
-     "github": "https://github.com/jmsocuellamos/Curso_ML4legos/blob/main/Bloque%2001.%20Fundamentos%20matema%CC%81ticas%20y%20AA/A-01.%20Fundamentos%20de%20matema%CC%81ticas%20para%20machine%20learnig",
-     "ml4legos": false,
+     "titulo": "Fundamentos de matemáticas para machine learning",
+     "archivo": "Bloque 01. Fundamentos matemáticas y AA/A-01. Fundamentos de matemáticas para machine learning.ipynb",
+     "colab": "https://colab.research.google.com/github/jmsocuellamos/Curso_ML4legos/blob/main/Bloque%2001.%20Fundamentos%20matema%CC%81ticas%20y%20AA/A-01.%20Fundamentos%20de%20matema%CC%81ticas%20para%20machine%20learning.ipynb",
+     "github": "https://github.com/jmsocuellamos/Curso_ML4legos/blob/main/Bloque%2001.%20Fundamentos%20matema%CC%81ticas%20y%20AA/A-01.%20Fundamentos%20de%20matema%CC%81ticas%20para%20machine%20learning.ipynb",
+     "ml4legos": true,
      "dificultad": null,
-     "sin_extension": true
+     "sin_extension": false
     },
     {
      "id": "a-02",
