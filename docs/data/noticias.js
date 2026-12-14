@@ -8,6 +8,18 @@
 //   enlaceTexto: opcional; texto del enlace
 window.NOTICIAS = [
   {
+    fecha: '2026-12-14', tipo: 'paquete',
+    titulo: 'ML4legos 0.1.3',
+    texto: 'Todos los mensajes que muestra la librería al ejecutarse (avisos, tablas y gráficos) pasan a estar en inglés.',
+    enlace: 'https://github.com/jmsocuellamos/ML4legos/releases/tag/v0.1.3', enlaceTexto: 'Ver la release'
+  },
+  {
+    fecha: '2026-12-14', tipo: 'paquete',
+    titulo: 'ML4legos 0.1.2',
+    texto: 'Mejoras en la reducción de dimensión (<code>dimred</code>): el número de componentes por defecto es min(n, p) y la fiabilidad (trustworthiness) se calcula sobre una submuestra de 5 000 individuos, mucho más rápido.',
+    enlace: 'https://pypi.org/project/ML4legos/0.1.2/', enlaceTexto: 'Ver en PyPI'
+  },
+  {
     fecha: '2026-12-14', tipo: 'cuaderno',
     titulo: 'Renovado el cuaderno C-01: Componentes principales (PCA)',
     texto: 'El PCA con las funciones de ML4legos, del fundamento geométrico a las aplicaciones con dígitos, caras, vinos, viviendas y expresión génica. Incluye los estudios de caso del antiguo C-02.',
