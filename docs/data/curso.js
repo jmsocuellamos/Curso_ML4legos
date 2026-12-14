@@ -107,12 +107,12 @@ window.CURSO = {
      "id": "c-01",
      "codigo": "C-01",
      "tipo": "cuaderno",
-     "titulo": "Componentes Principales lineales (PCA)",
+     "titulo": "Componentes principales lineales (PCA)",
      "archivo": "Bloque 03. Aprendizaje no supervisado/C-01. Componentes_principales_lineales.ipynb",
      "colab": "https://colab.research.google.com/github/jmsocuellamos/Curso_ML4legos/blob/main/Bloque%2003.%20Aprendizaje%20no%20supervisado/C-01.%20Componentes_principales_lineales.ipynb",
      "github": "https://github.com/jmsocuellamos/Curso_ML4legos/blob/main/Bloque%2003.%20Aprendizaje%20no%20supervisado/C-01.%20Componentes_principales_lineales.ipynb",
-     "ml4legos": false,
-     "dificultad": null,
+     "ml4legos": true,
+     "dificultad": 2,
      "sin_extension": false
     },
     {

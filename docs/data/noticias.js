@@ -8,6 +8,18 @@
 //   enlaceTexto: opcional; texto del enlace
 window.NOTICIAS = [
   {
+    fecha: '2026-12-14', tipo: 'cuaderno',
+    titulo: 'Renovado el cuaderno C-01: Componentes principales (PCA)',
+    texto: 'El PCA con las funciones de ML4legos, del fundamento geométrico a las aplicaciones con dígitos, caras, vinos, viviendas y expresión génica. Incluye los estudios de caso del antiguo C-02.',
+    enlace: '#it-b3-c-01', enlaceTexto: 'Ver el cuaderno'
+  },
+  {
+    fecha: '2026-12-13', tipo: 'cuaderno',
+    titulo: 'Renovado el Bloque 02: Introducción a ML4legos',
+    texto: 'Tres cuadernos nuevos: los bloques de ML4legos y el análisis exploratorio (B-01), modelos de clasificación y equilibrado de muestras (B-02) y un catálogo de 27 estudios de caso (B-03).',
+    enlace: '#sec-b2', enlaceTexto: 'Ver el bloque'
+  },
+  {
     fecha: '2026-12-13', tipo: 'paquete',
     titulo: 'Disponible el paquete ML4legos',
     texto: 'La librería del curso ya está en PyPI (versión 0.1.1). Instálala en Colab con <code>!pip install ML4legos</code>.',
