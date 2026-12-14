@@ -123,8 +123,8 @@ window.CURSO = {
      "archivo": "Bloque 03. Aprendizaje no supervisado/C-03. Otros métodos de CP.ipynb",
      "colab": "https://colab.research.google.com/github/jmsocuellamos/Curso_ML4legos/blob/main/Bloque%2003.%20Aprendizaje%20no%20supervisado/C-03.%20Otros%20me%CC%81todos%20de%20CP.ipynb",
      "github": "https://github.com/jmsocuellamos/Curso_ML4legos/blob/main/Bloque%2003.%20Aprendizaje%20no%20supervisado/C-03.%20Otros%20me%CC%81todos%20de%20CP.ipynb",
-     "ml4legos": false,
-     "dificultad": null,
+     "ml4legos": true,
+     "dificultad": 3,
      "sin_extension": false
     },
     {
