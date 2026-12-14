@@ -9,6 +9,12 @@
 window.NOTICIAS = [
   {
     fecha: '2026-12-14', tipo: 'cuaderno',
+    titulo: 'Renovado el cuaderno C-04: Escalado multidimensional (MDS)',
+    texto: 'Del mapa de España reconstruido a partir de los kilómetros entre ciudades al MDS clásico, métrico y no métrico con ML4legos, con aplicaciones a vinos, ventas semanales y caras.',
+    enlace: '#it-b3-c-04', enlaceTexto: 'Ver el cuaderno'
+  },
+  {
+    fecha: '2026-12-14', tipo: 'cuaderno',
     titulo: 'Renovado el cuaderno C-03: Otros métodos de componentes principales',
     texto: 'PCA aleatorizado, PCA incremental, Kernel PCA y FastICA con las funciones de ML4legos, explicados con gráficos y aplicados a dígitos con ruido, caras y expresión génica.',
     enlace: '#it-b3-c-03', enlaceTexto: 'Ver el cuaderno'

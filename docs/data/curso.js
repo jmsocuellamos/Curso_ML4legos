@@ -131,12 +131,12 @@ window.CURSO = {
      "id": "c-04",
      "codigo": "C-04",
      "tipo": "cuaderno",
-     "titulo": "Métodos de escalado multidimensional (MDS)",
+     "titulo": "Escalado multidimensional (MDS)",
      "archivo": "Bloque 03. Aprendizaje no supervisado/C-04-Métodos de escalado multidimensional (MDS).ipynb",
      "colab": "https://colab.research.google.com/github/jmsocuellamos/Curso_ML4legos/blob/main/Bloque%2003.%20Aprendizaje%20no%20supervisado/C-04-Me%CC%81todos%20de%20escalado%20multidimensional%20%28MDS%29.ipynb",
      "github": "https://github.com/jmsocuellamos/Curso_ML4legos/blob/main/Bloque%2003.%20Aprendizaje%20no%20supervisado/C-04-Me%CC%81todos%20de%20escalado%20multidimensional%20%28MDS%29.ipynb",
-     "ml4legos": false,
-     "dificultad": null,
+     "ml4legos": true,
+     "dificultad": 2,
      "sin_extension": false
     },
     {
