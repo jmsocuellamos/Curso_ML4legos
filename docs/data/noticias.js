@@ -15,6 +15,12 @@ window.NOTICIAS = [
   },
   {
     fecha: '2026-12-14', tipo: 'paquete',
+    titulo: 'ML4legos 0.1.4',
+    texto: 'Toda la documentación de la librería pasa a inglés: web de documentación, README, ayuda de cada función (docstrings) y cuadernos de ejemplo.',
+    enlace: 'https://github.com/jmsocuellamos/ML4legos/releases/tag/v0.1.4', enlaceTexto: 'Ver la release'
+  },
+  {
+    fecha: '2026-12-14', tipo: 'paquete',
     titulo: 'ML4legos 0.1.3',
     texto: 'Todos los mensajes que muestra la librería al ejecutarse (avisos, tablas y gráficos) pasan a estar en inglés.',
     enlace: 'https://github.com/jmsocuellamos/ML4legos/releases/tag/v0.1.3', enlaceTexto: 'Ver la release'
