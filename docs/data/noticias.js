@@ -8,6 +8,18 @@
 //   enlaceTexto: opcional; texto del enlace
 window.NOTICIAS = [
   {
+    fecha: '2026-12-15', tipo: 'cuaderno',
+    titulo: 'Renovado el cuaderno C-05: Métodos avanzados de escalado multidimensional',
+    texto: 'Isomap, LLE y sus variantes, t-SNE y spectral embedding con <code>ml.dimred</code> y <code>ml.plot_projections</code>: de la espiral y el rollo suizo a los dígitos, las caras de Olivetti y el cáncer de mama.',
+    enlace: '#it-b3-c-05', enlaceTexto: 'Ver el cuaderno'
+  },
+  {
+    fecha: '2026-12-15', tipo: 'paquete',
+    titulo: 'ML4legos 0.1.5',
+    texto: 'En <code>dimred</code>, el nuevo argumento <code>model_params</code> permite elegir el número de vecinos de Isomap, LLE, spectral embedding y UMAP y la variante de LLE; además guarda el tiempo de ajuste. <code>plot_projections</code> compara un mismo método con distintos ajustes.',
+    enlace: 'https://github.com/jmsocuellamos/ML4legos/releases/tag/v0.1.5', enlaceTexto: 'Ver la release'
+  },
+  {
     fecha: '2026-12-14', tipo: 'cuaderno',
     titulo: 'Renovado el cuaderno C-04: Escalado multidimensional (MDS)',
     texto: 'Del mapa de España reconstruido a partir de los kilómetros entre ciudades al MDS clásico, métrico y no métrico con ML4legos, con aplicaciones a vinos, ventas semanales y caras.',
