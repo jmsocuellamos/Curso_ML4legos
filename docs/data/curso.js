@@ -179,12 +179,12 @@ window.CURSO = {
      "id": "c-08",
      "codigo": "C-08",
      "tipo": "cuaderno",
-     "titulo": "Otros modelos de cluster",
+     "titulo": "Otros modelos de cluster: GMM, DBSCAN, OPTICS y HDBSCAN",
      "archivo": "Bloque 03. Aprendizaje no supervisado/C-08. Otros modelos de cluster.ipynb",
      "colab": "https://colab.research.google.com/github/jmsocuellamos/Curso_ML4legos/blob/main/Bloque%2003.%20Aprendizaje%20no%20supervisado/C-08.%20Otros%20modelos%20de%20cluster.ipynb",
      "github": "https://github.com/jmsocuellamos/Curso_ML4legos/blob/main/Bloque%2003.%20Aprendizaje%20no%20supervisado/C-08.%20Otros%20modelos%20de%20cluster.ipynb",
-     "ml4legos": false,
-     "dificultad": null,
+     "ml4legos": true,
+     "dificultad": 3,
      "sin_extension": false
     }
    ],

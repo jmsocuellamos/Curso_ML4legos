@@ -8,6 +8,12 @@
 //   enlaceTexto: opcional; texto del enlace
 window.NOTICIAS = [
   {
+    fecha: '2026-12-15', tipo: 'cuaderno',
+    titulo: 'Renovado el cuaderno C-08: Otros modelos de cluster (GMM, DBSCAN, OPTICS y HDBSCAN)',
+    texto: 'Mezclas gaussianas con el algoritmo EM paso a paso, BIC y AIC, y agrupación por densidad con DBSCAN, OPTICS y HDBSCAN. Los métodos se comparan con <em>compare_clusterings</em> de ML4legos y los grupos de los vinos se validan y caracterizan con <em>validate_clusters</em> y sus gráficos de estrella.',
+    enlace: '#it-b3-c-08', enlaceTexto: 'Ver el cuaderno'
+  },
+  {
     fecha: '2026-12-14', tipo: 'cuaderno',
     titulo: 'Renovado el cuaderno C-04: Escalado multidimensional (MDS)',
     texto: 'Del mapa de España reconstruido a partir de los kilómetros entre ciudades al MDS clásico, métrico y no métrico con ML4legos, con aplicaciones a vinos, ventas semanales y caras.',
