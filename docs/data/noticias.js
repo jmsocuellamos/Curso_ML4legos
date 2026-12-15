@@ -15,6 +15,12 @@ window.NOTICIAS = [
   },
   {
     fecha: '2026-12-15', tipo: 'cuaderno',
+    titulo: 'Renovado el cuaderno C-06: K-medias y sus variantes',
+    texto: 'El algoritmo de Lloyd paso a paso, k-means++, la elección del número de grupos y la validación de los grupos con las funciones de ML4legos (<code>Kmeans_selected_k</code>, <code>silhouette_plot</code>, <code>validate_clusters</code>), con gráficos de estrella por grupo y aplicaciones a vinos, lirios, dígitos y colores de una fotografía.',
+    enlace: '#it-b3-c-06', enlaceTexto: 'Ver el cuaderno'
+  },
+  {
+    fecha: '2026-12-15', tipo: 'cuaderno',
     titulo: 'Renovado el cuaderno C-05: Métodos avanzados de escalado multidimensional',
     texto: 'Isomap, LLE y sus variantes, t-SNE y spectral embedding con <code>ml.dimred</code> y <code>ml.plot_projections</code>: de la espiral y el rollo suizo a los dígitos, las caras de Olivetti y el cáncer de mama.',
     enlace: '#it-b3-c-05', enlaceTexto: 'Ver el cuaderno'

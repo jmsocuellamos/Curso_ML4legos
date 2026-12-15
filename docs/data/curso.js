@@ -155,12 +155,12 @@ window.CURSO = {
      "id": "c-06",
      "codigo": "C-06",
      "tipo": "cuaderno",
-     "titulo": "Modelos de agrupación: K-medias y sus variantes",
+     "titulo": "Modelos de cluster: K-medias, miniBatch K-means y Bisecting K-means",
      "archivo": "Bloque 03. Aprendizaje no supervisado/C-06. Cluster Algoritmo de K medias y variantes.ipynb",
      "colab": "https://colab.research.google.com/github/jmsocuellamos/Curso_ML4legos/blob/main/Bloque%2003.%20Aprendizaje%20no%20supervisado/C-06.%20Cluster%20Algoritmo%20de%20K%20medias%20y%20variantes.ipynb",
      "github": "https://github.com/jmsocuellamos/Curso_ML4legos/blob/main/Bloque%2003.%20Aprendizaje%20no%20supervisado/C-06.%20Cluster%20Algoritmo%20de%20K%20medias%20y%20variantes.ipynb",
-     "ml4legos": false,
-     "dificultad": null,
+     "ml4legos": true,
+     "dificultad": 2,
      "sin_extension": false
     },
     {
