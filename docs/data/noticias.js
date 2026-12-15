@@ -9,6 +9,12 @@
 window.NOTICIAS = [
   {
     fecha: '2026-12-15', tipo: 'cuaderno',
+    titulo: 'Renovado el cuaderno C-07: Cluster jerárquico',
+    texto: 'Distancias, métodos de enlace, dendrogramas y elección del número de grupos con las funciones de ML4legos (plot_dendrogram, hclust_selected_k, validate_clusters), con restricciones de conectividad, agrupación de variables y aplicaciones a vinos y opiniones de Google.',
+    enlace: '#it-b3-c-07', enlaceTexto: 'Ver el cuaderno'
+  },
+  {
+    fecha: '2026-12-15', tipo: 'cuaderno',
     titulo: 'Renovado el cuaderno C-06: K-medias y sus variantes',
     texto: 'El algoritmo de Lloyd paso a paso, k-means++, la elección del número de grupos y la validación de los grupos con las funciones de ML4legos (<code>Kmeans_selected_k</code>, <code>silhouette_plot</code>, <code>validate_clusters</code>), con gráficos de estrella por grupo y aplicaciones a vinos, lirios, dígitos y colores de una fotografía.',
     enlace: '#it-b3-c-06', enlaceTexto: 'Ver el cuaderno'
