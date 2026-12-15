@@ -143,12 +143,12 @@ window.CURSO = {
      "id": "c-05",
      "codigo": "C-05",
      "tipo": "cuaderno",
-     "titulo": "Métodos avanzados de escalado multidimensional",
+     "titulo": "Métodos avanzados de MDS: Isomap, LLE, t-SNE y Spectral embedding",
      "archivo": "Bloque 03. Aprendizaje no supervisado/C-05. Métodos avanzados de escalado multidimensional.ipynb",
      "colab": "https://colab.research.google.com/github/jmsocuellamos/Curso_ML4legos/blob/main/Bloque%2003.%20Aprendizaje%20no%20supervisado/C-05.%20Me%CC%81todos%20avanzados%20de%20escalado%20multidimensional.ipynb",
      "github": "https://github.com/jmsocuellamos/Curso_ML4legos/blob/main/Bloque%2003.%20Aprendizaje%20no%20supervisado/C-05.%20Me%CC%81todos%20avanzados%20de%20escalado%20multidimensional.ipynb",
-     "ml4legos": false,
-     "dificultad": null,
+     "ml4legos": true,
+     "dificultad": 3,
      "sin_extension": false
     },
     {
