@@ -8,6 +8,12 @@
 //   enlaceTexto: opcional; texto del enlace
 window.NOTICIAS = [
   {
+    fecha: '2026-12-15', tipo: 'cuaderno',
+    titulo: 'Renovado el cuaderno C-07: Cluster jerárquico',
+    texto: 'Distancias, métodos de enlace, dendrogramas y elección del número de grupos con las funciones de ML4legos (plot_dendrogram, hclust_selected_k, validate_clusters), con restricciones de conectividad, agrupación de variables y aplicaciones a vinos y opiniones de Google.',
+    enlace: '#it-b3-c-07', enlaceTexto: 'Ver el cuaderno'
+  },
+  {
     fecha: '2026-12-14', tipo: 'cuaderno',
     titulo: 'Renovado el cuaderno C-04: Escalado multidimensional (MDS)',
     texto: 'Del mapa de España reconstruido a partir de los kilómetros entre ciudades al MDS clásico, métrico y no métrico con ML4legos, con aplicaciones a vinos, ventas semanales y caras.',

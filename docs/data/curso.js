@@ -167,12 +167,12 @@ window.CURSO = {
      "id": "c-07",
      "codigo": "C-07",
      "tipo": "cuaderno",
-     "titulo": "Modelos de agrupación: Clustering jerárquico",
+     "titulo": "Cluster jerárquico",
      "archivo": "Bloque 03. Aprendizaje no supervisado/C-07. Cluster jerárquico.ipynb",
      "colab": "https://colab.research.google.com/github/jmsocuellamos/Curso_ML4legos/blob/main/Bloque%2003.%20Aprendizaje%20no%20supervisado/C-07.%20Cluster%20jera%CC%81rquico.ipynb",
      "github": "https://github.com/jmsocuellamos/Curso_ML4legos/blob/main/Bloque%2003.%20Aprendizaje%20no%20supervisado/C-07.%20Cluster%20jera%CC%81rquico.ipynb",
-     "ml4legos": false,
-     "dificultad": null,
+     "ml4legos": true,
+     "dificultad": 3,
      "sin_extension": false
     },
     {
