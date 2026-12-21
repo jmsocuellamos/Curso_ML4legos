@@ -9,6 +9,12 @@
 window.NOTICIAS = [
   {
     fecha: '2026-12-21', tipo: 'cuaderno',
+    titulo: 'Renovado el cuaderno D-03: Análisis discriminante lineal (LDA)',
+    texto: 'La regla de Bayes, la distancia de Mahalanobis, la frontera lineal, las variables canónicas de Fisher y la contracción de la covarianza, con ejemplos resueltos paso a paso. El flujo de ML4legos se aplica a los vinos, a dos ejemplos simulados, a la potabilidad del agua (previas iguales, umbral y equilibrado con SMOTE, sobremuestreo, submuestreo y NearMiss) y al sexo de los abulones, con gráficos de estrella para caracterizar las clases y el peso de cada predictora en las funciones discriminantes.',
+    enlace: '#it-b4-d-03', enlaceTexto: 'Ver el cuaderno'
+  },
+  {
+    fecha: '2026-12-21', tipo: 'cuaderno',
     titulo: 'Renovado el cuaderno D-02: Modelo de regresión logística multinomial',
     texto: 'La regresión logística con más de dos clases: uno contra el resto y la función <em>softmax</em>, odds ratios entre clases, entropía cruzada y métricas <em>macro</em>, <em>weighted</em> y <em>micro</em>, con ejemplos resueltos paso a paso. El flujo de ML4legos se aplica a los cultivares de vino, a la edad de los abulones (pesos de clase, regla de decisión y equilibrado con SMOTE, sobremuestreo, submuestreo y NearMiss) y a los dígitos manuscritos, con gráficos de estrella para caracterizar cada clase y el peso de cada predictora.',
     enlace: '#it-b4-d-02', enlaceTexto: 'Ver el cuaderno'

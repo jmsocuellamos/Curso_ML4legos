@@ -307,8 +307,8 @@ window.CURSO = {
      "archivo": "Bloque 04. Aprendizaje supervisado inicial/D-03. Análisis discriminante lineal (LDA).ipynb",
      "colab": "https://colab.research.google.com/github/jmsocuellamos/Curso_ML4legos/blob/main/Bloque%2004.%20Aprendizaje%20supervisado%20inicial/D-03.%20Ana%CC%81lisis%20discriminante%20lineal%20%28LDA%29.ipynb",
      "github": "https://github.com/jmsocuellamos/Curso_ML4legos/blob/main/Bloque%2004.%20Aprendizaje%20supervisado%20inicial/D-03.%20Ana%CC%81lisis%20discriminante%20lineal%20%28LDA%29.ipynb",
-     "ml4legos": false,
-     "dificultad": null,
+     "ml4legos": true,
+     "dificultad": 2,
      "sin_extension": false
     },
     {
