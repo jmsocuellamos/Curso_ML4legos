@@ -9,6 +9,12 @@
 window.NOTICIAS = [
   {
     fecha: '2026-12-21', tipo: 'cuaderno',
+    titulo: 'Renovado el cuaderno D-02: Modelo de regresión logística multinomial',
+    texto: 'La regresión logística con más de dos clases: uno contra el resto y la función <em>softmax</em>, odds ratios entre clases, entropía cruzada y métricas <em>macro</em>, <em>weighted</em> y <em>micro</em>, con ejemplos resueltos paso a paso. El flujo de ML4legos se aplica a los cultivares de vino, a la edad de los abulones (pesos de clase, regla de decisión y equilibrado con SMOTE, sobremuestreo, submuestreo y NearMiss) y a los dígitos manuscritos, con gráficos de estrella para caracterizar cada clase y el peso de cada predictora.',
+    enlace: '#it-b4-d-02', enlaceTexto: 'Ver el cuaderno'
+  },
+  {
+    fecha: '2026-12-21', tipo: 'cuaderno',
     titulo: 'Renovado el cuaderno D-01: Modelo de regresión logística binaria',
     texto: 'Empieza el aprendizaje supervisado: la función logística, los odds ratios, la máxima verosimilitud y la regularización, con ejemplos resueltos paso a paso. El flujo completo de ML4legos (<code>model_train</code>, <code>evaluate_predict</code>, <code>cv_models</code>, <code>variable_selection</code>, <code>optimize_model</code>, <code>predict_model</code>) se aplica al diagnóstico del cáncer de mama y al riesgo de ictus, con elección del umbral, pesos de clase, equilibrado de muestras (SMOTE, sobremuestreo y submuestreo aleatorios, NearMiss) y gráficos de estrella para caracterizar las clases y el peso de cada predictora.',
     enlace: '#it-b4-d-01', enlaceTexto: 'Ver el cuaderno'

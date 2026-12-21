@@ -291,12 +291,12 @@ window.CURSO = {
      "id": "d-02",
      "codigo": "D-02",
      "tipo": "cuaderno",
-     "titulo": "Regresión logística para clasificación múltiple",
+     "titulo": "Modelo de regresión logística multinomial",
      "archivo": "Bloque 04. Aprendizaje supervisado inicial/D-02. Modelo de regresión logística multinomial.ipynb",
      "colab": "https://colab.research.google.com/github/jmsocuellamos/Curso_ML4legos/blob/main/Bloque%2004.%20Aprendizaje%20supervisado%20inicial/D-02.%20Modelo%20de%20regresio%CC%81n%20logi%CC%81stica%20multinomial.ipynb",
      "github": "https://github.com/jmsocuellamos/Curso_ML4legos/blob/main/Bloque%2004.%20Aprendizaje%20supervisado%20inicial/D-02.%20Modelo%20de%20regresio%CC%81n%20logi%CC%81stica%20multinomial.ipynb",
-     "ml4legos": false,
-     "dificultad": null,
+     "ml4legos": true,
+     "dificultad": 2,
      "sin_extension": false
     },
     {
