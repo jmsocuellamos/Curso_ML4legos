@@ -279,12 +279,12 @@ window.CURSO = {
      "id": "d-01",
      "codigo": "D-01",
      "tipo": "cuaderno",
-     "titulo": "Regresión logística para clasificación binaria",
+     "titulo": "Modelo de regresión logística binaria",
      "archivo": "Bloque 04. Aprendizaje supervisado inicial/D-01. Modelo de regresión logística binaria.ipynb",
      "colab": "https://colab.research.google.com/github/jmsocuellamos/Curso_ML4legos/blob/main/Bloque%2004.%20Aprendizaje%20supervisado%20inicial/D-01.%20Modelo%20de%20regresio%CC%81n%20logi%CC%81stica%20binaria.ipynb",
      "github": "https://github.com/jmsocuellamos/Curso_ML4legos/blob/main/Bloque%2004.%20Aprendizaje%20supervisado%20inicial/D-01.%20Modelo%20de%20regresio%CC%81n%20logi%CC%81stica%20binaria.ipynb",
-     "ml4legos": false,
-     "dificultad": null,
+     "ml4legos": true,
+     "dificultad": 2,
      "sin_extension": false
     },
     {
