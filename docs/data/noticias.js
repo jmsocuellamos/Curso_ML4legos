@@ -8,6 +8,12 @@
 //   enlaceTexto: opcional; texto del enlace
 window.NOTICIAS = [
   {
+    fecha: '2026-12-21', tipo: 'cuaderno',
+    titulo: 'Renovado el cuaderno D-01: Modelo de regresión logística binaria',
+    texto: 'Empieza el aprendizaje supervisado: la función logística, los odds ratios, la máxima verosimilitud y la regularización, con ejemplos resueltos paso a paso. El flujo completo de ML4legos (<code>model_train</code>, <code>evaluate_predict</code>, <code>cv_models</code>, <code>variable_selection</code>, <code>optimize_model</code>, <code>predict_model</code>) se aplica al diagnóstico del cáncer de mama y al riesgo de ictus, con elección del umbral, pesos de clase y gráficos de estrella.',
+    enlace: '#it-b4-d-01', enlaceTexto: 'Ver el cuaderno'
+  },
+  {
     fecha: '2026-12-15', tipo: 'cuaderno',
     titulo: 'Renovado el cuaderno C-08: Otros modelos de cluster (GMM, DBSCAN, OPTICS y HDBSCAN)',
     texto: 'Mezclas gaussianas con el algoritmo EM paso a paso, BIC y AIC, y agrupación por densidad con DBSCAN, OPTICS y HDBSCAN. Los métodos se comparan con <em>compare_clusterings</em> de ML4legos y los grupos de los vinos se validan y caracterizan con <em>validate_clusters</em> y sus gráficos de estrella.',
