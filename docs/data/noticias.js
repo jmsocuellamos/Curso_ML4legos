@@ -9,6 +9,12 @@
 window.NOTICIAS = [
   {
     fecha: '2026-12-22', tipo: 'cuaderno',
+    titulo: 'Renovado el cuaderno D-07: Máquinas de vector soporte lineales',
+    texto: 'El pasillo más ancho entre dos clases, calculado con lápiz y papel para el examen de seis estudiantes: margen, vectores soporte, holguras y el precio C. Compara la pérdida hinge con la de la regresión logística y convierte puntuaciones en probabilidades con el método de Platt. Con ML4legos se aplica al cáncer de mama, a los vinos y al sexo de los abulones, y cada puntuación se descompone de forma exacta.',
+    enlace: '#it-b4-d-07', enlaceTexto: 'Ver el cuaderno'
+  },
+  {
+    fecha: '2026-12-22', tipo: 'cuaderno',
     titulo: 'Renovado el cuaderno D-06: Algoritmo naïve Bayes',
     texto: 'El teorema de Bayes contando días, el supuesto ingenuo, el suavizado y las variantes gaussiana, categórica, multinomial y Bernoulli, con ejemplos resueltos paso a paso. Muestra el precio de las predictoras redundantes: probabilidades demasiado seguras. Con ML4legos se aplica al cáncer de mama, a un filtro de spam con bolsa de palabras y al sexo de los abulones, y cada predicción se descompone de forma exacta.',
     enlace: '#it-b4-d-06', enlaceTexto: 'Ver el cuaderno'

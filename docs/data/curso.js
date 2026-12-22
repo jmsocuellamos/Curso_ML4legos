@@ -355,8 +355,8 @@ window.CURSO = {
      "archivo": "Bloque 04. Aprendizaje supervisado inicial/D-07. Máquinas de vector soporte lineales.ipynb",
      "colab": "https://colab.research.google.com/github/jmsocuellamos/Curso_ML4legos/blob/main/Bloque%2004.%20Aprendizaje%20supervisado%20inicial/D-07.%20Ma%CC%81quinas%20de%20vector%20soporte%20lineales.ipynb",
      "github": "https://github.com/jmsocuellamos/Curso_ML4legos/blob/main/Bloque%2004.%20Aprendizaje%20supervisado%20inicial/D-07.%20Ma%CC%81quinas%20de%20vector%20soporte%20lineales.ipynb",
-     "ml4legos": false,
-     "dificultad": null,
+     "ml4legos": true,
+     "dificultad": 2,
      "sin_extension": false
     },
     {
