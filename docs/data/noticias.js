@@ -9,6 +9,12 @@
 window.NOTICIAS = [
   {
     fecha: '2026-12-22', tipo: 'cuaderno',
+    titulo: 'Renovado el cuaderno D-05: Algoritmo de los k vecinos más cercanos (k-NN)',
+    texto: 'Vecinos, votos, distancias y ponderaciones con ejemplos resueltos paso a paso, la maldición de la dimensión y la elección de k. Introduce los valores de Shapley (SHAP), calculados primero a mano, para explicar un modelo sin coeficientes. Con ML4legos se aplica a las dos lunas, al cáncer de mama (voto corregido, SMOTE, sobremuestreo, submuestreo y NearMiss) y al sexo de los abulones, y cada predicción se explica con sus vecinos.',
+    enlace: '#it-b4-d-05', enlaceTexto: 'Ver el cuaderno'
+  },
+  {
+    fecha: '2026-12-22', tipo: 'cuaderno',
     titulo: 'Renovado el cuaderno D-04: Análisis discriminante no lineal (QDA y RDA)',
     texto: 'Una covarianza para cada clase, las fronteras curvas, el compromiso entre sesgo y varianza y la regularización que conecta el QDA con el LDA, con ejemplos resueltos paso a paso. Es el primer cuaderno que usa ML4legos 0.1.6: el flujo de trabajo se aplica a dos ejemplos simulados, a la potabilidad del agua (previas iguales, umbral y equilibrado con SMOTE, sobremuestreo, submuestreo y NearMiss) y al sexo de los abulones, con importancia por permutación, selección de variables hacia delante y optimización.',
     enlace: '#it-b4-d-04', enlaceTexto: 'Ver el cuaderno'
