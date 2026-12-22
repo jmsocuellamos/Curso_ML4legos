@@ -9,6 +9,12 @@
 window.NOTICIAS = [
   {
     fecha: '2026-12-22', tipo: 'cuaderno',
+    titulo: 'Renovado el cuaderno D-08: Máquinas de vector soporte no lineales',
+    texto: 'Fronteras curvas sin cambiar el algoritmo: el truco del núcleo, explicado con lápiz y papel con los nervios de siete estudiantes y la luz de una escalera. Compara los núcleos polinómico, RBF y sigmoide, enseña a elegir C y γ a la vez y lee cada predicción como una votación. Con ML4legos se aplica al cáncer de mama, a los vinos y al sexo de los abulones.',
+    enlace: '#it-b4-d-08', enlaceTexto: 'Ver el cuaderno'
+  },
+  {
+    fecha: '2026-12-22', tipo: 'cuaderno',
     titulo: 'Renovado el cuaderno D-07: Máquinas de vector soporte lineales',
     texto: 'El pasillo más ancho entre dos clases, calculado con lápiz y papel para el examen de seis estudiantes: margen, vectores soporte, holguras y el precio C. Compara la pérdida hinge con la de la regresión logística y convierte puntuaciones en probabilidades con el método de Platt. Con ML4legos se aplica al cáncer de mama, a los vinos y al sexo de los abulones, y cada puntuación se descompone de forma exacta.',
     enlace: '#it-b4-d-07', enlaceTexto: 'Ver el cuaderno'
