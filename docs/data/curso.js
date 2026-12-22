@@ -367,8 +367,8 @@ window.CURSO = {
      "archivo": "Bloque 04. Aprendizaje supervisado inicial/D-08. Máquinas de vector soporte no lineales.ipynb",
      "colab": "https://colab.research.google.com/github/jmsocuellamos/Curso_ML4legos/blob/main/Bloque%2004.%20Aprendizaje%20supervisado%20inicial/D-08.%20Ma%CC%81quinas%20de%20vector%20soporte%20no%20lineales.ipynb",
      "github": "https://github.com/jmsocuellamos/Curso_ML4legos/blob/main/Bloque%2004.%20Aprendizaje%20supervisado%20inicial/D-08.%20Ma%CC%81quinas%20de%20vector%20soporte%20no%20lineales.ipynb",
-     "ml4legos": false,
-     "dificultad": null,
+     "ml4legos": true,
+     "dificultad": 3,
      "sin_extension": false
     },
     {
