@@ -9,6 +9,12 @@
 window.NOTICIAS = [
   {
     fecha: '2026-12-22', tipo: 'cuaderno',
+    titulo: 'Renovado el cuaderno D-10: Ponderación de modelos, voto y bagging',
+    texto: 'Cuándo acierta más un comité que sus miembros, y cuándo no. Con un jurado de tres personas y los diez corredores de la maratón se resuelven a mano el voto duro, el voto blando, una muestra bootstrap y un bagging de cinco árboles. Explica por qué promediar reduce la varianza y no el sesgo, y cómo validar gratis con los casos fuera de la bolsa. Con ML4legos se aplica al cáncer de mama, a la potabilidad del agua, a los vinos y a los abulones.',
+    enlace: '#it-b4-d-10', enlaceTexto: 'Ver el cuaderno'
+  },
+  {
+    fecha: '2026-12-22', tipo: 'cuaderno',
     titulo: 'Renovado el cuaderno E-03: Detección de anomalías con Isolation Forest',
     texto: 'Encontrar los casos raros sin etiquetas: ¿cuántos cortes al azar hacen falta para dejar sola a una compra de 90 €? Con ocho compras se calculan a mano los árboles de aislamiento y la puntuación de anomalía. Con ML4legos se compara con otros tres detectores, se explica por qué un vino es raro y se aplica a tumores malignos escondidos entre benignos, al fraude con tarjetas (donde raro no significa fraudulento) y a la quiebra de empresas.',
     enlace: '#it-b5-e-03', enlaceTexto: 'Ver el cuaderno'
