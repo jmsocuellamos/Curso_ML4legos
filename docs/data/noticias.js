@@ -8,6 +8,12 @@
 //   enlaceTexto: opcional; texto del enlace
 window.NOTICIAS = [
   {
+    fecha: '2026-12-22', tipo: 'paquete',
+    titulo: 'ML4legos 0.1.6: muchas menos funciones auxiliares en cada cuaderno',
+    texto: 'La nueva versión incorpora el equilibrado de muestras (<code>balance="smote"</code>), la elección del umbral por validación cruzada, los gráficos de estrella, la importancia por permutación, las curvas de validación y calibración, las regiones de decisión, el análisis discriminante regularizado, el dibujo y las reglas de los árboles, las SVM con probabilidades, el <em>bagging</em> y la detección de anomalías.',
+    enlace: 'https://jmsocuellamos.github.io/ML4legos/novedades/', enlaceTexto: 'Ver todos los cambios'
+  },
+  {
     fecha: '2026-12-21', tipo: 'cuaderno',
     titulo: 'Renovado el cuaderno D-03: Análisis discriminante lineal (LDA)',
     texto: 'La regla de Bayes, la distancia de Mahalanobis, la frontera lineal, las variables canónicas de Fisher y la contracción de la covarianza, con ejemplos resueltos paso a paso. El flujo de ML4legos se aplica a los vinos, a dos ejemplos simulados, a la potabilidad del agua (previas iguales, umbral y equilibrado con SMOTE, sobremuestreo, submuestreo y NearMiss) y al sexo de los abulones, con gráficos de estrella para caracterizar las clases y el peso de cada predictora en las funciones discriminantes.',
