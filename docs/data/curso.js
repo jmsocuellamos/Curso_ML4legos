@@ -339,12 +339,12 @@ window.CURSO = {
      "id": "d-06",
      "codigo": "D-06",
      "tipo": "cuaderno",
-     "titulo": "Algoritmo Naïve Bayes",
+     "titulo": "El algoritmo Naïve Bayes",
      "archivo": "Bloque 04. Aprendizaje supervisado inicial/D-06. Algoritmo naïve Bayes.ipynb",
      "colab": "https://colab.research.google.com/github/jmsocuellamos/Curso_ML4legos/blob/main/Bloque%2004.%20Aprendizaje%20supervisado%20inicial/D-06.%20Algoritmo%20nai%CC%88ve%20Bayes.ipynb",
      "github": "https://github.com/jmsocuellamos/Curso_ML4legos/blob/main/Bloque%2004.%20Aprendizaje%20supervisado%20inicial/D-06.%20Algoritmo%20nai%CC%88ve%20Bayes.ipynb",
-     "ml4legos": false,
-     "dificultad": null,
+     "ml4legos": true,
+     "dificultad": 2,
      "sin_extension": false
     },
     {

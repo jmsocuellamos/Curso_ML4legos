@@ -9,6 +9,12 @@
 window.NOTICIAS = [
   {
     fecha: '2026-12-22', tipo: 'cuaderno',
+    titulo: 'Renovado el cuaderno D-06: Algoritmo naïve Bayes',
+    texto: 'El teorema de Bayes contando días, el supuesto ingenuo, el suavizado y las variantes gaussiana, categórica, multinomial y Bernoulli, con ejemplos resueltos paso a paso. Muestra el precio de las predictoras redundantes: probabilidades demasiado seguras. Con ML4legos se aplica al cáncer de mama, a un filtro de spam con bolsa de palabras y al sexo de los abulones, y cada predicción se descompone de forma exacta.',
+    enlace: '#it-b4-d-06', enlaceTexto: 'Ver el cuaderno'
+  },
+  {
+    fecha: '2026-12-22', tipo: 'cuaderno',
     titulo: 'Renovado el cuaderno D-05: Algoritmo de los k vecinos más cercanos (k-NN)',
     texto: 'Vecinos, votos, distancias y ponderaciones con ejemplos resueltos paso a paso, la maldición de la dimensión y la elección de k. Introduce los valores de Shapley (SHAP), calculados primero a mano, para explicar un modelo sin coeficientes. Con ML4legos se aplica a las dos lunas, al cáncer de mama (voto corregido, SMOTE, sobremuestreo, submuestreo y NearMiss) y al sexo de los abulones, y cada predicción se explica con sus vecinos.',
     enlace: '#it-b4-d-05', enlaceTexto: 'Ver el cuaderno'
