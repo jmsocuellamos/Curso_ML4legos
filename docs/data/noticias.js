@@ -8,6 +8,12 @@
 //   enlaceTexto: opcional; texto del enlace
 window.NOTICIAS = [
   {
+    fecha: '2026-12-22', tipo: 'cuaderno',
+    titulo: 'Renovado el cuaderno D-04: Análisis discriminante no lineal (QDA y RDA)',
+    texto: 'Una covarianza para cada clase, las fronteras curvas, el compromiso entre sesgo y varianza y la regularización que conecta el QDA con el LDA, con ejemplos resueltos paso a paso. Es el primer cuaderno que usa ML4legos 0.1.6: el flujo de trabajo se aplica a dos ejemplos simulados, a la potabilidad del agua (previas iguales, umbral y equilibrado con SMOTE, sobremuestreo, submuestreo y NearMiss) y al sexo de los abulones, con importancia por permutación, selección de variables hacia delante y optimización.',
+    enlace: '#it-b4-d-04', enlaceTexto: 'Ver el cuaderno'
+  },
+  {
     fecha: '2026-12-22', tipo: 'paquete',
     titulo: 'ML4legos 0.1.6: muchas menos funciones auxiliares en cada cuaderno',
     texto: 'La nueva versión incorpora el equilibrado de muestras (<code>balance="smote"</code>), la elección del umbral por validación cruzada, los gráficos de estrella, la importancia por permutación, las curvas de validación y calibración, las regiones de decisión, el análisis discriminante regularizado, el dibujo y las reglas de los árboles, las SVM con probabilidades, el <em>bagging</em> y la detección de anomalías.',

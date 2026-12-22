@@ -315,12 +315,12 @@ window.CURSO = {
      "id": "d-04",
      "codigo": "D-04",
      "tipo": "cuaderno",
-     "titulo": "Análisis discriminante cuadrático y regularizado (QDA / RDA)",
+     "titulo": "Análisis discriminante cuadrático (QDA) y regularizado (RDA)",
      "archivo": "Bloque 04. Aprendizaje supervisado inicial/D-04. Análisis discriminante no lineal (QDA y RDA).ipynb",
      "colab": "https://colab.research.google.com/github/jmsocuellamos/Curso_ML4legos/blob/main/Bloque%2004.%20Aprendizaje%20supervisado%20inicial/D-04.%20Ana%CC%81lisis%20discriminante%20no%20lineal%20%28QDA%20y%20RDA%29.ipynb",
      "github": "https://github.com/jmsocuellamos/Curso_ML4legos/blob/main/Bloque%2004.%20Aprendizaje%20supervisado%20inicial/D-04.%20Ana%CC%81lisis%20discriminante%20no%20lineal%20%28QDA%20y%20RDA%29.ipynb",
-     "ml4legos": false,
-     "dificultad": null,
+     "ml4legos": true,
+     "dificultad": 3,
      "sin_extension": false
     },
     {
