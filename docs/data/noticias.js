@@ -15,6 +15,12 @@ window.NOTICIAS = [
   },
   {
     fecha: '2026-12-22', tipo: 'cuaderno',
+    titulo: 'Renovado el cuaderno E-02: Algoritmos de boosting',
+    texto: 'Muchos árboles pequeños en serie, cada uno corrigiendo lo que falta. Con lápiz y papel se resuelven el descenso de gradiente, tres rondas de AdaBoost, dos árboles de Gradient Boosting y las cuentas de XGBoost y CatBoost. Compara los seis algoritmos en tiempo y precisión y explica cómo elegir juntos la tasa, el número y el tamaño de los árboles. Con ML4legos se aplica al cáncer de mama, a la potabilidad del agua y al sexo de los abulones.',
+    enlace: '#it-b5-e-02', enlaceTexto: 'Ver el cuaderno'
+  },
+  {
+    fecha: '2026-12-22', tipo: 'cuaderno',
     titulo: 'Renovado el cuaderno D-09: Árboles de decisión',
     texto: 'Clasificar con preguntas encadenadas: ¿quién terminará la maratón? Con diez corredores se construye, se poda y se interpreta un árbol con lápiz y papel. Explica por qué un árbol sin límites memoriza la muestra, cómo se controla con la parada temprana y la poda, y qué limitaciones tiene. Con ML4legos se aplica al cáncer de mama, a los vinos y al sexo de los abulones, y cada modelo final se dibuja entero y se lee como una lista de reglas.',
     enlace: '#it-b4-d-09', enlaceTexto: 'Ver el cuaderno'
