@@ -9,6 +9,12 @@
 window.NOTICIAS = [
   {
     fecha: '2026-12-22', tipo: 'cuaderno',
+    titulo: 'Renovado el cuaderno D-10: Ponderación de modelos, voto y bagging',
+    texto: 'Cuándo acierta más un comité que sus miembros, y cuándo no. Con un jurado de tres personas y los diez corredores de la maratón se resuelven a mano el voto duro, el voto blando, una muestra bootstrap y un bagging de cinco árboles. Explica por qué promediar reduce la varianza y no el sesgo, y cómo validar gratis con los casos fuera de la bolsa. Con ML4legos se aplica al cáncer de mama, a la potabilidad del agua, a los vinos y a los abulones.',
+    enlace: '#it-b4-d-10', enlaceTexto: 'Ver el cuaderno'
+  },
+  {
+    fecha: '2026-12-22', tipo: 'cuaderno',
     titulo: 'Renovado el cuaderno D-09: Árboles de decisión',
     texto: 'Clasificar con preguntas encadenadas: ¿quién terminará la maratón? Con diez corredores se construye, se poda y se interpreta un árbol con lápiz y papel. Explica por qué un árbol sin límites memoriza la muestra, cómo se controla con la parada temprana y la poda, y qué limitaciones tiene. Con ML4legos se aplica al cáncer de mama, a los vinos y al sexo de los abulones, y cada modelo final se dibuja entero y se lee como una lista de reglas.',
     enlace: '#it-b4-d-09', enlaceTexto: 'Ver el cuaderno'
