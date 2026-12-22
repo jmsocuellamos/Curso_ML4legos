@@ -425,12 +425,12 @@ window.CURSO = {
      "id": "e-02",
      "codigo": "E-02",
      "tipo": "cuaderno",
-     "titulo": "Métodos de boosting",
+     "titulo": "Algoritmos de boosting",
      "archivo": "Bloque 05. Aprendizaje supervisado avanzado/E-02. Algoritmos de boosting.ipynb",
      "colab": "https://colab.research.google.com/github/jmsocuellamos/Curso_ML4legos/blob/main/Bloque%2005.%20Aprendizaje%20supervisado%20avanzado/E-02.%20Algoritmos%20de%20boosting.ipynb",
      "github": "https://github.com/jmsocuellamos/Curso_ML4legos/blob/main/Bloque%2005.%20Aprendizaje%20supervisado%20avanzado/E-02.%20Algoritmos%20de%20boosting.ipynb",
-     "ml4legos": false,
-     "dificultad": null,
+     "ml4legos": true,
+     "dificultad": 3,
      "sin_extension": false
     },
     {
