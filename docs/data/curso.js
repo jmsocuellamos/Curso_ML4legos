@@ -379,8 +379,8 @@ window.CURSO = {
      "archivo": "Bloque 04. Aprendizaje supervisado inicial/D-09. Árboles de decisión.ipynb",
      "colab": "https://colab.research.google.com/github/jmsocuellamos/Curso_ML4legos/blob/main/Bloque%2004.%20Aprendizaje%20supervisado%20inicial/D-09.%20A%CC%81rboles%20de%20decisio%CC%81n.ipynb",
      "github": "https://github.com/jmsocuellamos/Curso_ML4legos/blob/main/Bloque%2004.%20Aprendizaje%20supervisado%20inicial/D-09.%20A%CC%81rboles%20de%20decisio%CC%81n.ipynb",
-     "ml4legos": false,
-     "dificultad": null,
+     "ml4legos": true,
+     "dificultad": 3,
      "sin_extension": false
     },
     {

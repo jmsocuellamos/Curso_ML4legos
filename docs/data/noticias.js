@@ -9,6 +9,12 @@
 window.NOTICIAS = [
   {
     fecha: '2026-12-22', tipo: 'cuaderno',
+    titulo: 'Renovado el cuaderno D-09: Árboles de decisión',
+    texto: 'Clasificar con preguntas encadenadas: ¿quién terminará la maratón? Con diez corredores se construye, se poda y se interpreta un árbol con lápiz y papel. Explica por qué un árbol sin límites memoriza la muestra, cómo se controla con la parada temprana y la poda, y qué limitaciones tiene. Con ML4legos se aplica al cáncer de mama, a los vinos y al sexo de los abulones, y cada modelo final se dibuja entero y se lee como una lista de reglas.',
+    enlace: '#it-b4-d-09', enlaceTexto: 'Ver el cuaderno'
+  },
+  {
+    fecha: '2026-12-22', tipo: 'cuaderno',
     titulo: 'Renovado el cuaderno D-08: Máquinas de vector soporte no lineales',
     texto: 'Fronteras curvas sin cambiar el algoritmo: el truco del núcleo, explicado con lápiz y papel con los nervios de siete estudiantes y la luz de una escalera. Compara los núcleos polinómico, RBF y sigmoide, enseña a elegir C y γ a la vez y lee cada predicción como una votación. Con ML4legos se aplica al cáncer de mama, a los vinos y al sexo de los abulones.',
     enlace: '#it-b4-d-08', enlaceTexto: 'Ver el cuaderno'
