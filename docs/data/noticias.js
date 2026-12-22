@@ -9,6 +9,12 @@
 window.NOTICIAS = [
   {
     fecha: '2026-12-22', tipo: 'cuaderno',
+    titulo: 'Renovado el cuaderno E-03: Detección de anomalías con Isolation Forest',
+    texto: 'Encontrar los casos raros sin etiquetas: ¿cuántos cortes al azar hacen falta para dejar sola a una compra de 90 €? Con ocho compras se calculan a mano los árboles de aislamiento y la puntuación de anomalía. Con ML4legos se compara con otros tres detectores, se explica por qué un vino es raro y se aplica a tumores malignos escondidos entre benignos, al fraude con tarjetas (donde raro no significa fraudulento) y a la quiebra de empresas.',
+    enlace: '#it-b5-e-03', enlaceTexto: 'Ver el cuaderno'
+  },
+  {
+    fecha: '2026-12-22', tipo: 'cuaderno',
     titulo: 'Renovado el cuaderno E-02: Algoritmos de boosting',
     texto: 'Muchos árboles pequeños en serie, cada uno corrigiendo lo que falta. Con lápiz y papel se resuelven el descenso de gradiente, tres rondas de AdaBoost, dos árboles de Gradient Boosting y las cuentas de XGBoost y CatBoost. Compara los seis algoritmos en tiempo y precisión y explica cómo elegir juntos la tasa, el número y el tamaño de los árboles. Con ML4legos se aplica al cáncer de mama, a la potabilidad del agua y al sexo de los abulones.',
     enlace: '#it-b5-e-02', enlaceTexto: 'Ver el cuaderno'
