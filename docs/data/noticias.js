@@ -9,6 +9,12 @@
 window.NOTICIAS = [
   {
     fecha: '2026-12-22', tipo: 'cuaderno',
+    titulo: 'Renovado el cuaderno E-01: Bosques aleatorios',
+    texto: 'Doscientos árboles que votan. Explica por qué conviene esconder predictoras a cada árbol, construye a mano un bosque de cinco árboles con los corredores de la maratón y cuenta sus votos, y estudia los Extra Trees, los hiperparámetros, la estimación fuera de la bolsa y las trampas de la importancia de las predictoras. Con ML4legos se aplica al cáncer de mama, a la potabilidad del agua, a los dígitos manuscritos y al sexo de los abulones.',
+    enlace: '#it-b5-e-01', enlaceTexto: 'Ver el cuaderno'
+  },
+  {
+    fecha: '2026-12-22', tipo: 'cuaderno',
     titulo: 'Renovado el cuaderno D-09: Árboles de decisión',
     texto: 'Clasificar con preguntas encadenadas: ¿quién terminará la maratón? Con diez corredores se construye, se poda y se interpreta un árbol con lápiz y papel. Explica por qué un árbol sin límites memoriza la muestra, cómo se controla con la parada temprana y la poda, y qué limitaciones tiene. Con ML4legos se aplica al cáncer de mama, a los vinos y al sexo de los abulones, y cada modelo final se dibuja entero y se lee como una lista de reglas.',
     enlace: '#it-b4-d-09', enlaceTexto: 'Ver el cuaderno'

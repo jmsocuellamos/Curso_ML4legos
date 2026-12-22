@@ -413,12 +413,12 @@ window.CURSO = {
      "id": "e-01",
      "codigo": "E-01",
      "tipo": "cuaderno",
-     "titulo": "Bosques aleatorios (Random Forest) y alternativas",
+     "titulo": "Bosques aleatorios (Random Forest) y Extra Trees",
      "archivo": "Bloque 05. Aprendizaje supervisado avanzado/E-01. Bosques aleatorios.ipynb",
      "colab": "https://colab.research.google.com/github/jmsocuellamos/Curso_ML4legos/blob/main/Bloque%2005.%20Aprendizaje%20supervisado%20avanzado/E-01.%20Bosques%20aleatorios.ipynb",
      "github": "https://github.com/jmsocuellamos/Curso_ML4legos/blob/main/Bloque%2005.%20Aprendizaje%20supervisado%20avanzado/E-01.%20Bosques%20aleatorios.ipynb",
-     "ml4legos": false,
-     "dificultad": null,
+     "ml4legos": true,
+     "dificultad": 3,
      "sin_extension": false
     },
     {
