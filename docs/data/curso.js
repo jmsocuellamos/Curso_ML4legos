@@ -387,12 +387,12 @@ window.CURSO = {
      "id": "d-10",
      "codigo": "D-10",
      "tipo": "cuaderno",
-     "titulo": "Ponderación de modelos: Bagging inicial",
+     "titulo": "Ponderación de modelos: voto por mayoría y bagging",
      "archivo": "Bloque 04. Aprendizaje supervisado inicial/D-10. Ponderación de modelos - Bagging inicial.ipynb",
      "colab": "https://colab.research.google.com/github/jmsocuellamos/Curso_ML4legos/blob/main/Bloque%2004.%20Aprendizaje%20supervisado%20inicial/D-10.%20Ponderacio%CC%81n%20de%20modelos%20-%20Bagging%20inicial.ipynb",
      "github": "https://github.com/jmsocuellamos/Curso_ML4legos/blob/main/Bloque%2004.%20Aprendizaje%20supervisado%20inicial/D-10.%20Ponderacio%CC%81n%20de%20modelos%20-%20Bagging%20inicial.ipynb",
-     "ml4legos": false,
-     "dificultad": null,
+     "ml4legos": true,
+     "dificultad": 3,
      "sin_extension": false
     }
    ],
@@ -441,8 +441,8 @@ window.CURSO = {
      "archivo": "Bloque 05. Aprendizaje supervisado avanzado/E-03. Detección de anomalías con Isolation Forest.ipynb",
      "colab": "https://colab.research.google.com/github/jmsocuellamos/Curso_ML4legos/blob/main/Bloque%2005.%20Aprendizaje%20supervisado%20avanzado/E-03.%20Deteccio%CC%81n%20de%20anomali%CC%81as%20con%20Isolation%20Forest.ipynb",
      "github": "https://github.com/jmsocuellamos/Curso_ML4legos/blob/main/Bloque%2005.%20Aprendizaje%20supervisado%20avanzado/E-03.%20Deteccio%CC%81n%20de%20anomali%CC%81as%20con%20Isolation%20Forest.ipynb",
-     "ml4legos": false,
-     "dificultad": null,
+     "ml4legos": true,
+     "dificultad": 3,
      "sin_extension": false
     }
    ],
