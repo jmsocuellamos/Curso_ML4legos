@@ -327,12 +327,12 @@ window.CURSO = {
      "id": "d-05",
      "codigo": "D-05",
      "tipo": "cuaderno",
-     "titulo": "K vecinos más cercanos (Knn)",
+     "titulo": "El algoritmo de los k vecinos más cercanos (k-NN)",
      "archivo": "Bloque 04. Aprendizaje supervisado inicial/D-05. Algoritmo de los k vecinos más cercanos k-NN.ipynb",
      "colab": "https://colab.research.google.com/github/jmsocuellamos/Curso_ML4legos/blob/main/Bloque%2004.%20Aprendizaje%20supervisado%20inicial/D-05.%20Algoritmo%20de%20los%20k%20vecinos%20ma%CC%81s%20cercanos%20k-NN.ipynb",
      "github": "https://github.com/jmsocuellamos/Curso_ML4legos/blob/main/Bloque%2004.%20Aprendizaje%20supervisado%20inicial/D-05.%20Algoritmo%20de%20los%20k%20vecinos%20ma%CC%81s%20cercanos%20k-NN.ipynb",
-     "ml4legos": false,
-     "dificultad": null,
+     "ml4legos": true,
+     "dificultad": 2,
      "sin_extension": false
     },
     {

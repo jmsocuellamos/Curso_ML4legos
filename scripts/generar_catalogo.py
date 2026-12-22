@@ -36,6 +36,7 @@ DIFICULTAD = {
     "D-02": 2,
     "D-03": 2,
     "D-04": 3,
+    "D-05": 2,
 }
 
 # tipo "bloque": cuadernos del temario (cuentan para el progreso).
