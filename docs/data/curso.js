@@ -657,12 +657,12 @@ window.CURSO = {
      "id": "f-04",
      "codigo": "F-04",
      "tipo": "cuaderno",
-     "titulo": "Despliegue de modelos con Gradio",
+     "titulo": "Despliegue con Gradio: guía completa",
      "archivo": "Bloque 06. Complementos/F-04. Despliegue con Gradio.ipynb",
      "colab": "https://colab.research.google.com/github/jmsocuellamos/Curso_ML4legos/blob/main/Bloque%2006.%20Complementos/F-04.%20Despliegue%20con%20Gradio.ipynb",
      "github": "https://github.com/jmsocuellamos/Curso_ML4legos/blob/main/Bloque%2006.%20Complementos/F-04.%20Despliegue%20con%20Gradio.ipynb",
-     "ml4legos": false,
-     "dificultad": null,
+     "ml4legos": true,
+     "dificultad": 3,
      "sin_extension": false
     },
     {
