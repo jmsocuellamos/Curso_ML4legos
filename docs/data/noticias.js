@@ -9,6 +9,12 @@
 window.NOTICIAS = [
   {
     fecha: '2026-12-23', tipo: 'cuaderno',
+    titulo: 'Renovado el cuaderno F-03: Despliegue con Streamlit, guía completa',
+    texto: 'De un guion de Python a una aplicación publicada: qué campo elegir para cada pregunta, cómo enseñar en la página las tablas y los gráficos de ML4legos, cuándo se equivoca la caché y cómo recordar lo que hace cada persona. Se construyen, probándolas a cada paso, un clasificador automático que entrena y compara seis modelos con cualquier tabla y una consulta de tumores de tres páginas en la que una persona revisa los casos dudosos.',
+    enlace: '#it-b6-f-03', enlaceTexto: 'Ver el cuaderno'
+  },
+  {
+    fecha: '2026-12-23', tipo: 'cuaderno',
     titulo: 'Renovado el cuaderno F-02: Guía rápida para desplegar modelos',
     texto: 'Del cuaderno a una aplicación que cualquiera pueda usar. Con ML4legos se eligen cinco medidas y un umbral para clasificar tumores, se calculan a mano los motivos de una predicción y se guarda el modelo. Después, la misma aplicación se escribe tres veces, con Streamlit, Gradio y Dash, y se comprueba que las tres responden lo mismo. Incluye nueve aplicaciones listas para probar, entre ellas un laboratorio de modelos y el asistente de créditos del F-01, y explica cómo publicarlas.',
     enlace: '#it-b6-f-02', enlaceTexto: 'Ver el cuaderno'
