@@ -625,8 +625,8 @@ window.CURSO = {
      "archivo": "Bloque 06. Complementos/F-01. Ética e IA responsable.ipynb",
      "colab": "https://colab.research.google.com/github/jmsocuellamos/Curso_ML4legos/blob/main/Bloque%2006.%20Complementos/F-01.%20E%CC%81tica%20e%20IA%20responsable.ipynb",
      "github": "https://github.com/jmsocuellamos/Curso_ML4legos/blob/main/Bloque%2006.%20Complementos/F-01.%20E%CC%81tica%20e%20IA%20responsable.ipynb",
-     "ml4legos": false,
-     "dificultad": null,
+     "ml4legos": true,
+     "dificultad": 3,
      "sin_extension": false
     },
     {
