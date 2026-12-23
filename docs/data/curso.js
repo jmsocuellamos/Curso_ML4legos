@@ -625,20 +625,20 @@ window.CURSO = {
      "archivo": "Bloque 06. Complementos/F-01. Ética e IA responsable.ipynb",
      "colab": "https://colab.research.google.com/github/jmsocuellamos/Curso_ML4legos/blob/main/Bloque%2006.%20Complementos/F-01.%20E%CC%81tica%20e%20IA%20responsable.ipynb",
      "github": "https://github.com/jmsocuellamos/Curso_ML4legos/blob/main/Bloque%2006.%20Complementos/F-01.%20E%CC%81tica%20e%20IA%20responsable.ipynb",
-     "ml4legos": false,
-     "dificultad": null,
+     "ml4legos": true,
+     "dificultad": 3,
      "sin_extension": false
     },
     {
      "id": "f-02",
      "codigo": "F-02",
      "tipo": "cuaderno",
-     "titulo": "Despliegue de modelos de aprendizaje automático",
+     "titulo": "Guía rápida: despliegue de modelos de aprendizaje automático",
      "archivo": "Bloque 06. Complementos/F-02. Despliegue de modelos de aprendizaje automático.ipynb",
      "colab": "https://colab.research.google.com/github/jmsocuellamos/Curso_ML4legos/blob/main/Bloque%2006.%20Complementos/F-02.%20Despliegue%20de%20modelos%20de%20aprendizaje%20automa%CC%81tico.ipynb",
      "github": "https://github.com/jmsocuellamos/Curso_ML4legos/blob/main/Bloque%2006.%20Complementos/F-02.%20Despliegue%20de%20modelos%20de%20aprendizaje%20automa%CC%81tico.ipynb",
-     "ml4legos": false,
-     "dificultad": null,
+     "ml4legos": true,
+     "dificultad": 3,
      "sin_extension": false
     },
     {
