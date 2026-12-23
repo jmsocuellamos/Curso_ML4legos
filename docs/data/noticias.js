@@ -8,6 +8,12 @@
 //   enlaceTexto: opcional; texto del enlace
 window.NOTICIAS = [
   {
+    fecha: '2026-12-23', tipo: 'cuaderno',
+    titulo: 'Renovado el cuaderno F-01: Ética e IA responsable',
+    texto: 'Un modelo con un 92 % de aciertos puede fallar a cuatro de cada diez personas de un grupo. Con siete ejemplos resueltos a mano y el caso COMPAS enseña a medir y corregir la equidad, a proteger la privacidad y a explicar cada decisión. Con ML4legos se construye un asistente de concesión de créditos que tiene en cuenta el coste de cada error, da motivos y alternativas y nunca deniega sin que lo revise una persona.',
+    enlace: '#it-b6-f-01', enlaceTexto: 'Ver el cuaderno'
+  },
+  {
     fecha: '2026-12-22', tipo: 'cuaderno',
     titulo: 'Renovado el cuaderno E-01: Bosques aleatorios',
     texto: 'Doscientos árboles que votan. Explica por qué conviene esconder predictoras a cada árbol, construye a mano un bosque de cinco árboles con los corredores de la maratón y cuenta sus votos, y estudia los Extra Trees, los hiperparámetros, la estimación fuera de la bolsa y las trampas de la importancia de las predictoras. Con ML4legos se aplica al cáncer de mama, a la potabilidad del agua, a los dígitos manuscritos y al sexo de los abulones.',
