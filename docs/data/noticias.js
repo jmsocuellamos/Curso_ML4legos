@@ -9,6 +9,12 @@
 window.NOTICIAS = [
   {
     fecha: '2026-12-23', tipo: 'cuaderno',
+    titulo: 'Renovado el cuaderno F-05: Guía completa de Dash',
+    texto: 'Gráficos que se responden unos a otros. Explica para qué sirve cada pieza de Dash, cómo se conectan y cuánto viaja entre el navegador y el servidor, y cómo llevar a una página las tablas y los gráficos de ML4legos. Con sus modelos se construyen dos aplicaciones paso a paso: un explorador que enseña los casos que hay detrás de cada error de un clasificador, y un panel que decide a qué clientes de una compañía de teléfono conviene llamar para que no se vayan.',
+    enlace: '#it-b6-f-05', enlaceTexto: 'Ver el cuaderno'
+  },
+  {
+    fecha: '2026-12-23', tipo: 'cuaderno',
     titulo: 'Renovado el cuaderno F-04: Despliegue con Gradio',
     texto: 'Guía completa para convertir un modelo de ML4legos en una aplicación web: qué entrega y qué espera cada componente, cómo se conectan los eventos y cómo atender a varias personas a la vez. Se construyen dos aplicaciones: un lector de cifras dibujadas a mano, que falla casi siempre hasta que prepara los dibujos igual que los datos de entrenamiento, y un filtro de correo que marca las palabras que han pesado y pide ayuda en los casos dudosos.',
     enlace: '#it-b6-f-04', enlaceTexto: 'Ver el cuaderno'
