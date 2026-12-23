@@ -645,12 +645,12 @@ window.CURSO = {
      "id": "f-03",
      "codigo": "F-03",
      "tipo": "cuaderno",
-     "titulo": "Despliegue de modelos con Streamlit",
+     "titulo": "Despliegue con Streamlit: guía completa",
      "archivo": "Bloque 06. Complementos/F-03. Despliegue con Streamlit.ipynb",
      "colab": "https://colab.research.google.com/github/jmsocuellamos/Curso_ML4legos/blob/main/Bloque%2006.%20Complementos/F-03.%20Despliegue%20con%20Streamlit.ipynb",
      "github": "https://github.com/jmsocuellamos/Curso_ML4legos/blob/main/Bloque%2006.%20Complementos/F-03.%20Despliegue%20con%20Streamlit.ipynb",
-     "ml4legos": false,
-     "dificultad": null,
+     "ml4legos": true,
+     "dificultad": 3,
      "sin_extension": false
     },
     {

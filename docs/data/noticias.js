@@ -8,6 +8,12 @@
 //   enlaceTexto: opcional; texto del enlace
 window.NOTICIAS = [
   {
+    fecha: '2026-12-23', tipo: 'cuaderno',
+    titulo: 'Renovado el cuaderno F-03: Despliegue con Streamlit, guía completa',
+    texto: 'De un guion de Python a una aplicación publicada: qué campo elegir para cada pregunta, cómo enseñar en la página las tablas y los gráficos de ML4legos, cuándo se equivoca la caché y cómo recordar lo que hace cada persona. Se construyen, probándolas a cada paso, un clasificador automático que entrena y compara seis modelos con cualquier tabla y una consulta de tumores de tres páginas en la que una persona revisa los casos dudosos.',
+    enlace: '#it-b6-f-03', enlaceTexto: 'Ver el cuaderno'
+  },
+  {
     fecha: '2026-12-22', tipo: 'cuaderno',
     titulo: 'Renovado el cuaderno E-01: Bosques aleatorios',
     texto: 'Doscientos árboles que votan. Explica por qué conviene esconder predictoras a cada árbol, construye a mano un bosque de cinco árboles con los corredores de la maratón y cuenta sus votos, y estudia los Extra Trees, los hiperparámetros, la estimación fuera de la bolsa y las trampas de la importancia de las predictoras. Con ML4legos se aplica al cáncer de mama, a la potabilidad del agua, a los dígitos manuscritos y al sexo de los abulones.',
