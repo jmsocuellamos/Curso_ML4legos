@@ -669,12 +669,12 @@ window.CURSO = {
      "id": "f-05",
      "codigo": "F-05",
      "tipo": "cuaderno",
-     "titulo": "Despliegue de modelos con Dash",
+     "titulo": "Guía completa de Dash",
      "archivo": "Bloque 06. Complementos/F-05. Despliegue con Dash.ipynb",
      "colab": "https://colab.research.google.com/github/jmsocuellamos/Curso_ML4legos/blob/main/Bloque%2006.%20Complementos/F-05.%20Despliegue%20con%20Dash.ipynb",
      "github": "https://github.com/jmsocuellamos/Curso_ML4legos/blob/main/Bloque%2006.%20Complementos/F-05.%20Despliegue%20con%20Dash.ipynb",
-     "ml4legos": false,
-     "dificultad": null,
+     "ml4legos": true,
+     "dificultad": 3,
      "sin_extension": false
     }
    ],
