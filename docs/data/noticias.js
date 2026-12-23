@@ -8,6 +8,12 @@
 //   enlaceTexto: opcional; texto del enlace
 window.NOTICIAS = [
   {
+    fecha: '2026-12-23', tipo: 'cuaderno',
+    titulo: 'Renovado el cuaderno F-04: Despliegue con Gradio',
+    texto: 'Guía completa para convertir un modelo de ML4legos en una aplicación web: qué entrega y qué espera cada componente, cómo se conectan los eventos y cómo atender a varias personas a la vez. Se construyen dos aplicaciones: un lector de cifras dibujadas a mano, que falla casi siempre hasta que prepara los dibujos igual que los datos de entrenamiento, y un filtro de correo que marca las palabras que han pesado y pide ayuda en los casos dudosos.',
+    enlace: '#it-b6-f-04', enlaceTexto: 'Ver el cuaderno'
+  },
+  {
     fecha: '2026-12-22', tipo: 'cuaderno',
     titulo: 'Renovado el cuaderno E-01: Bosques aleatorios',
     texto: 'Doscientos árboles que votan. Explica por qué conviene esconder predictoras a cada árbol, construye a mano un bosque de cinco árboles con los corredores de la maratón y cuenta sus votos, y estudia los Extra Trees, los hiperparámetros, la estimación fuera de la bolsa y las trampas de la importancia de las predictoras. Con ML4legos se aplica al cáncer de mama, a la potabilidad del agua, a los dígitos manuscritos y al sexo de los abulones.',
