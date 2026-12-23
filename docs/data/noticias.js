@@ -15,6 +15,12 @@ window.NOTICIAS = [
   },
   {
     fecha: '2026-12-23', tipo: 'cuaderno',
+    titulo: 'Renovado el cuaderno F-04: Despliegue con Gradio',
+    texto: 'Guía completa para convertir un modelo de ML4legos en una aplicación web: qué entrega y qué espera cada componente, cómo se conectan los eventos y cómo atender a varias personas a la vez. Se construyen dos aplicaciones: un lector de cifras dibujadas a mano, que falla casi siempre hasta que prepara los dibujos igual que los datos de entrenamiento, y un filtro de correo que marca las palabras que han pesado y pide ayuda en los casos dudosos.',
+    enlace: '#it-b6-f-04', enlaceTexto: 'Ver el cuaderno'
+  },
+  {
+    fecha: '2026-12-23', tipo: 'cuaderno',
     titulo: 'Renovado el cuaderno F-03: Despliegue con Streamlit, guía completa',
     texto: 'De un guion de Python a una aplicación publicada: qué campo elegir para cada pregunta, cómo enseñar en la página las tablas y los gráficos de ML4legos, cuándo se equivoca la caché y cómo recordar lo que hace cada persona. Se construyen, probándolas a cada paso, un clasificador automático que entrena y compara seis modelos con cualquier tabla y una consulta de tumores de tres páginas en la que una persona revisa los casos dudosos.',
     enlace: '#it-b6-f-03', enlaceTexto: 'Ver el cuaderno'
