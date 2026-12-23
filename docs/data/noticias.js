@@ -9,6 +9,12 @@
 window.NOTICIAS = [
   {
     fecha: '2026-12-23', tipo: 'cuaderno',
+    titulo: 'Renovado el cuaderno F-02: Guía rápida para desplegar modelos',
+    texto: 'Del cuaderno a una aplicación que cualquiera pueda usar. Con ML4legos se eligen cinco medidas y un umbral para clasificar tumores, se calculan a mano los motivos de una predicción y se guarda el modelo. Después, la misma aplicación se escribe tres veces, con Streamlit, Gradio y Dash, y se comprueba que las tres responden lo mismo. Incluye nueve aplicaciones listas para probar, entre ellas un laboratorio de modelos y el asistente de créditos del F-01, y explica cómo publicarlas.',
+    enlace: '#it-b6-f-02', enlaceTexto: 'Ver el cuaderno'
+  },
+  {
+    fecha: '2026-12-23', tipo: 'cuaderno',
     titulo: 'Renovado el cuaderno F-01: Ética e IA responsable',
     texto: 'Un modelo con un 92 % de aciertos puede fallar a cuatro de cada diez personas de un grupo. Con siete ejemplos resueltos a mano y el caso COMPAS enseña a medir y corregir la equidad, a proteger la privacidad y a explicar cada decisión. Con ML4legos se construye un asistente de concesión de créditos que tiene en cuenta el coste de cada error, da motivos y alternativas y nunca deniega sin que lo revise una persona.',
     enlace: '#it-b6-f-01', enlaceTexto: 'Ver el cuaderno'
